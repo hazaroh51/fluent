@@ -2,7 +2,7 @@
   "metadata": {
     "language": "German",
     "learner_name": "Hazar",
-    "total_sessions": 21
+    "total_sessions": 22
   },
   "sessions": [
     {
@@ -843,6 +843,41 @@
       "notes": "Verb set 2 (prepositional verbs) per learner's verb-focus request. 9/10 ≥7, avg ≈ 9.1 — best vocab session so far.",
       "achievements_earned": [
         "prepositional_verbs_set1"
+      ],
+      "streak_day": 1
+    },
+    {
+      "session_id": "session-022",
+      "date": "2026-12-01",
+      "duration_minutes": 20,
+      "skills_practiced": [
+        "vocabulary"
+      ],
+      "command_used": "/fluent-vocab",
+      "exercises_completed": 20,
+      "accuracy": 0.65,
+      "score_breakdown": {
+        "vocabulary": 0.65
+      },
+      "topics_covered": [
+        "everyday_verbs",
+        "chill_flashcards",
+        "tr_de_de_tr"
+      ],
+      "breakthroughs": [
+        "Chill rapid-fire format worked well — learner asked for it",
+        "Missed verbs re-asked later (interleaving) and mostly recalled: versuchen, aufhören, mieten, bekommen, erzählen",
+        "warten auf produced with preposition unprompted"
+      ],
+      "focus_next_session": [
+        "bekommen ≠ beklemek",
+        "empfehlen spelling",
+        "mieten vs vermieten",
+        "aufhören"
+      ],
+      "notes": "Learner asked for something besides cards: chill TR↔DE verb flashcards with short feedback, and asked to re-insert missed items later in the same session — did that. Preferred format for future casual sessions.",
+      "achievements_earned": [
+        "chill_mode"
       ],
       "streak_day": 1
     }

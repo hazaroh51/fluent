@@ -1,7 +1,7 @@
 {
   "metadata": {
     "last_updated": "2026-12-01",
-    "total_patterns_tracked": 83,
+    "total_patterns_tracked": 89,
     "language": "German"
   },
   "error_patterns": {
@@ -2167,6 +2167,144 @@
           "incorrect": "konuşma kulübü",
           "correct": "der Sprachkurs = dil kursu",
           "context": "teilnehmen an card",
+          "date": "2026-12-01"
+        }
+      ],
+      "notes": ""
+    },
+    "verb_versuchen": {
+      "category": "vocabulary",
+      "subcategory": "everyday_verbs",
+      "description": "",
+      "severity": "minor",
+      "frequency": 1,
+      "mastery_level": 0,
+      "difficulty_score": 0.3,
+      "last_seen": "2026-12-01",
+      "last_occurred": "2026-12-01",
+      "next_review": "2026-12-02",
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 1,
+      "examples": [
+        {
+          "incorrect": "Trenieren",
+          "correct": "versuchen",
+          "context": "Chill verb flashcards (recalled later ✅)",
+          "date": "2026-12-01"
+        }
+      ],
+      "notes": ""
+    },
+    "verb_aufhoeren": {
+      "category": "vocabulary",
+      "subcategory": "everyday_verbs",
+      "description": "",
+      "severity": "minor",
+      "frequency": 1,
+      "mastery_level": 0,
+      "difficulty_score": 0.4,
+      "last_seen": "2026-12-01",
+      "last_occurred": "2026-12-01",
+      "next_review": "2026-12-02",
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 1,
+      "examples": [
+        {
+          "incorrect": "dinlemek",
+          "correct": "aufhören = bırakmak, durmak",
+          "context": "Chill flashcards (recalled later with hint)",
+          "date": "2026-12-01"
+        }
+      ],
+      "notes": ""
+    },
+    "mieten_vs_vermieten": {
+      "category": "vocabulary",
+      "subcategory": "verb_confusion",
+      "description": "",
+      "severity": "minor",
+      "frequency": 1,
+      "mastery_level": 0,
+      "difficulty_score": 0.3,
+      "last_seen": "2026-12-01",
+      "last_occurred": "2026-12-01",
+      "next_review": "2026-12-02",
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 1,
+      "examples": [
+        {
+          "incorrect": "vermieten (for kiralamak)",
+          "correct": "mieten (tenant) / vermieten (landlord)",
+          "context": "Chill flashcards (recalled later ✅)",
+          "date": "2026-12-01"
+        }
+      ],
+      "notes": ""
+    },
+    "bekommen_false_friend": {
+      "category": "vocabulary",
+      "subcategory": "false_friends",
+      "description": "",
+      "severity": "moderate",
+      "frequency": 1,
+      "mastery_level": 0,
+      "difficulty_score": 0.4,
+      "last_seen": "2026-12-01",
+      "last_occurred": "2026-12-01",
+      "next_review": "2026-12-02",
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 1,
+      "examples": [
+        {
+          "incorrect": "beklemek",
+          "correct": "bekommen = almak (beklemek = warten auf)",
+          "context": "Chill flashcards (recalled later ✅)",
+          "date": "2026-12-01"
+        }
+      ],
+      "notes": ""
+    },
+    "verb_erzaehlen": {
+      "category": "vocabulary",
+      "subcategory": "everyday_verbs",
+      "description": "",
+      "severity": "minor",
+      "frequency": 1,
+      "mastery_level": 0,
+      "difficulty_score": 0.4,
+      "last_seen": "2026-12-01",
+      "last_occurred": "2026-12-01",
+      "next_review": "2026-12-02",
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 1,
+      "examples": [
+        {
+          "incorrect": "erhaelten",
+          "correct": "erzählen",
+          "context": "Chill flashcards (recognized later ✅)",
+          "date": "2026-12-01"
+        }
+      ],
+      "notes": ""
+    },
+    "verb_empfehlen_spelling": {
+      "category": "spelling",
+      "subcategory": "verbs",
+      "description": "",
+      "severity": "minor",
+      "frequency": 1,
+      "mastery_level": 0,
+      "difficulty_score": 0.2,
+      "last_seen": "2026-12-01",
+      "last_occurred": "2026-12-01",
+      "next_review": "2026-12-02",
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 1,
+      "examples": [
+        {
+          "incorrect": "empfaelen",
+          "correct": "empfehlen",
+          "context": "Chill flashcards",
           "date": "2026-12-01"
         }
       ],
