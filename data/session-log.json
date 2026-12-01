@@ -2,7 +2,7 @@
   "metadata": {
     "language": "German",
     "learner_name": "Hazar",
-    "total_sessions": 20
+    "total_sessions": 21
   },
   "sessions": [
     {
@@ -812,6 +812,39 @@
         "comma_rules_mastered"
       ],
       "streak_day": 1
+    },
+    {
+      "session_id": "session-021",
+      "date": "2026-12-01",
+      "duration_minutes": 25,
+      "skills_practiced": [
+        "vocabulary"
+      ],
+      "command_used": "/fluent-vocab",
+      "exercises_completed": 10,
+      "accuracy": 0.9,
+      "score_breakdown": {
+        "vocabulary": 0.9
+      },
+      "topics_covered": [
+        "prepositional_verbs",
+        "reflexive_verbs",
+        "separable_verbs"
+      ],
+      "breakthroughs": [
+        "8 new prepositional verbs understood from context (incl. two meanings of sich beschäftigen mit and freuen auf vs über)",
+        "All 5 prepositions matched correctly in review card",
+        "Correct grammar in 'Ich bereite mich auf … vor'"
+      ],
+      "focus_next_session": [
+        "Preposition position (für + noun) vs separable prefix at end",
+        "Perfekt of prep-verbs (teilgenommen, entschieden, vorbereitet)"
+      ],
+      "notes": "Verb set 2 (prepositional verbs) per learner's verb-focus request. 9/10 ≥7, avg ≈ 9.1 — best vocab session so far.",
+      "achievements_earned": [
+        "prepositional_verbs_set1"
+      ],
+      "streak_day": 1
     }
   ],
   "milestones": [
@@ -884,6 +917,11 @@
       "date": "2026-11-26",
       "milestone": "First writing task meeting the word count",
       "session_id": "session-018"
+    },
+    {
+      "date": "2026-12-01",
+      "milestone": "Best vocabulary session so far (avg ≈ 9.1)",
+      "session_id": "session-021"
     }
   ]
 }

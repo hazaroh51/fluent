@@ -1,7 +1,7 @@
 {
   "metadata": {
     "last_updated": "2026-12-01",
-    "total_patterns_tracked": 81,
+    "total_patterns_tracked": 83,
     "language": "German"
   },
   "error_patterns": {
@@ -2121,6 +2121,52 @@
           "incorrect": "Perfekt: vergleichen",
           "correct": "verglichen (ei → i)",
           "context": "Review card 7",
+          "date": "2026-12-01"
+        }
+      ],
+      "notes": ""
+    },
+    "preposition_vs_separable_prefix": {
+      "category": "grammar",
+      "subcategory": "word_order",
+      "description": "",
+      "severity": "moderate",
+      "frequency": 1,
+      "mastery_level": 0,
+      "difficulty_score": 0.5,
+      "last_seen": "2026-12-01",
+      "last_occurred": "2026-12-01",
+      "next_review": "2026-12-02",
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 1,
+      "examples": [
+        {
+          "incorrect": "Ich interessiere mich Basketball für",
+          "correct": "Ich interessiere mich für Basketball",
+          "context": "Prep-verbs production (own sentence)",
+          "date": "2026-12-01"
+        }
+      ],
+      "notes": "Moved the preposition to the end like a separable prefix."
+    },
+    "vocab_sprachkurs": {
+      "category": "vocabulary",
+      "subcategory": "precision",
+      "description": "",
+      "severity": "minor",
+      "frequency": 1,
+      "mastery_level": 0,
+      "difficulty_score": 0.2,
+      "last_seen": "2026-12-01",
+      "last_occurred": "2026-12-01",
+      "next_review": "2026-12-02",
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 1,
+      "examples": [
+        {
+          "incorrect": "konuşma kulübü",
+          "correct": "der Sprachkurs = dil kursu",
+          "context": "teilnehmen an card",
           "date": "2026-12-01"
         }
       ],

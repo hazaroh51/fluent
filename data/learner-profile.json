@@ -17,8 +17,8 @@
   "profile_created": "2026-11-09",
   "last_updated": "2026-12-01",
   "current_streak_days": 1,
-  "total_sessions": 20,
-  "total_study_minutes": 523,
+  "total_sessions": 21,
+  "total_study_minutes": 548,
   "skills": {
     "writing": {
       "current_level": 1,
@@ -34,9 +34,9 @@
     },
     "vocabulary": {
       "current_level": 1,
-      "confidence": 69,
+      "confidence": 75,
       "last_practiced": "2026-12-01",
-      "total_practice_time": 235
+      "total_practice_time": 260
     },
     "reading": {
       "current_level": 1,
@@ -147,6 +147,12 @@
       "name": "First writing task meeting the word count",
       "earned_date": "2026-11-26",
       "description": "First writing task meeting the word count"
+    },
+    {
+      "id": "session_session-021_0_best_vocabulary_session_so_far",
+      "name": "Best vocabulary session so far (avg ≈ 9.1)",
+      "earned_date": "2026-12-01",
+      "description": "Best vocabulary session so far (avg ≈ 9.1)"
     }
   ],
   "preferences": {
