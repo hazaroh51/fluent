@@ -1,16 +1,16 @@
 {
   "metadata": {
-    "last_updated": "2026-11-26",
+    "last_updated": "2026-12-01",
     "language": "German"
   },
   "skills": {
     "writing": {
       "mastery_level": 3,
-      "confidence_score": 0.662,
-      "total_practice_time": 181,
-      "last_practiced": "2026-11-26",
-      "practice_count": 71,
-      "avg_accuracy": 0.662
+      "confidence_score": 0.688,
+      "total_practice_time": 188,
+      "last_practiced": "2026-12-01",
+      "practice_count": 74,
+      "avg_accuracy": 0.688
     },
     "speaking": {
       "mastery_level": 1,
@@ -22,11 +22,11 @@
     },
     "vocabulary": {
       "mastery_level": 2,
-      "confidence_score": 0.605,
-      "total_practice_time": 207,
-      "last_practiced": "2026-11-26",
-      "practice_count": 111,
-      "avg_accuracy": 0.605
+      "confidence_score": 0.616,
+      "total_practice_time": 235,
+      "last_practiced": "2026-12-01",
+      "practice_count": 127,
+      "avg_accuracy": 0.616
     },
     "reading": {
       "mastery_level": 1,

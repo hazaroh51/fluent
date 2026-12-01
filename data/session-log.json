@@ -2,7 +2,7 @@
   "metadata": {
     "language": "German",
     "learner_name": "Hazar",
-    "total_sessions": 19
+    "total_sessions": 20
   },
   "sessions": [
     {
@@ -767,6 +767,49 @@
       "notes": "Second session of the day (3rd including writing). 14/20 ≥7, avg ≈ 7.7. Verb-heavy as requested. Many long-standing errors fixed. Persistent: Ablaut Partizipien and comma/inversion rules.",
       "achievements_earned": [
         "passiv_plural_fixed"
+      ],
+      "streak_day": 1
+    },
+    {
+      "session_id": "session-020",
+      "date": "2026-12-01",
+      "duration_minutes": 35,
+      "skills_practiced": [
+        "vocabulary",
+        "writing"
+      ],
+      "command_used": "/fluent-review",
+      "exercises_completed": 19,
+      "accuracy": 0.789,
+      "score_breakdown": {
+        "vocabulary": 0.75,
+        "writing": 1.0
+      },
+      "topics_covered": [
+        "verb_focused_review",
+        "perfekt_ablaut",
+        "separable_reflexive",
+        "comma_rules",
+        "academic_verbs"
+      ],
+      "breakthroughs": [
+        "abgeschlossen correct first try (schließen=kapatmak trick worked)",
+        "Full sentence 'Die Forscher haben festgestellt, dass die Studierenden weniger schlafen.' perfect after saying 'I probably can't'",
+        "Two comma rules distinguished perfectly (b, c)",
+        "Dönüşlü+ayrılabilen in present + Perfekt perfect (schreibe mich … ein / mich eingeschrieben; uns ausgetauscht)",
+        "ist/sind agreement with die Zahl / die Preise correct twice",
+        "ae + st spelling of ständig correct"
+      ],
+      "focus_next_session": [
+        "gestiegen / gesunken (vowel change only)",
+        "erhalten = Infinitiv",
+        "gestellt (ge-)",
+        "verglichen",
+        "Grafikbeschreibung practice (learner skipped card 20)"
+      ],
+      "notes": "5-day gap (last 11-26). 19 cards (learner skipped final integration graph card and asked to move on). 15/19 ≥7, avg ≈ 7.7. Strong progress on reflexive/separable verbs and word order; Ablaut vowels remain the main gap.",
+      "achievements_earned": [
+        "comma_rules_mastered"
       ],
       "streak_day": 1
     }

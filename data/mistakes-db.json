@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "last_updated": "2026-11-26",
-    "total_patterns_tracked": 78,
+    "last_updated": "2026-12-01",
+    "total_patterns_tracked": 81,
     "language": "German"
   },
   "error_patterns": {
@@ -1571,14 +1571,14 @@
       "subcategory": "perfekt",
       "description": "",
       "severity": "moderate",
-      "frequency": 4,
+      "frequency": 5,
       "mastery_level": 0,
       "difficulty_score": 0.5,
-      "last_seen": "2026-11-26",
-      "last_occurred": "2026-11-26",
-      "next_review": "2026-11-27",
+      "last_seen": "2026-12-01",
+      "last_occurred": "2026-12-01",
+      "next_review": "2026-12-02",
       "consecutive_correct": 0,
-      "consecutive_incorrect": 4,
+      "consecutive_incorrect": 5,
       "examples": [
         {
           "incorrect": "erhalt / abgeschloss",
@@ -1603,9 +1603,15 @@
           "correct": "erhalten / gesunken / gestiegen",
           "context": "Review cards 5 + 11",
           "date": "2026-11-26"
+        },
+        {
+          "incorrect": "gesteigen / gesinken (×2 today)",
+          "correct": "gestiegen / gesunken",
+          "context": "Review cards 1 + 18 — aux and -en ending now correct; only vowel change missing",
+          "date": "2026-12-01"
         }
       ],
-      "notes": "Treats er- as separable (inserts ge). steigen/sinken Partizip still not stable (3rd time today)."
+      "notes": "Taught 3-form chant (steigen–stieg–gestiegen) and E/I swap visual."
     },
     "missing_finite_verb": {
       "category": "grammar",
@@ -1658,14 +1664,14 @@
       "subcategory": "perfekt",
       "description": "",
       "severity": "moderate",
-      "frequency": 2,
+      "frequency": 3,
       "mastery_level": 0,
       "difficulty_score": 0.4,
-      "last_seen": "2026-11-26",
-      "last_occurred": "2026-11-26",
-      "next_review": "2026-11-27",
+      "last_seen": "2026-12-01",
+      "last_occurred": "2026-12-01",
+      "next_review": "2026-12-02",
       "consecutive_correct": 0,
-      "consecutive_incorrect": 2,
+      "consecutive_incorrect": 3,
       "examples": [
         {
           "incorrect": "stellt (for Perfekt)",
@@ -1678,6 +1684,12 @@
           "correct": "eine Frage gestellt",
           "context": "Review card 15 (2nd time)",
           "date": "2026-11-26"
+        },
+        {
+          "incorrect": "stellt (3rd time)",
+          "correct": "gestellt (like gemacht/gelernt)",
+          "context": "Review card 4",
+          "date": "2026-12-01"
         }
       ],
       "notes": ""
@@ -2041,6 +2053,75 @@
           "correct": "Letztes Jahr habe ich Deutsch gelernt",
           "context": "Review card 20",
           "date": "2026-11-26"
+        }
+      ],
+      "notes": ""
+    },
+    "vocab_erhalten": {
+      "category": "vocabulary",
+      "subcategory": "perfekt",
+      "description": "",
+      "severity": "moderate",
+      "frequency": 1,
+      "mastery_level": 0,
+      "difficulty_score": 0.6,
+      "last_seen": "2026-12-01",
+      "last_occurred": "2026-12-01",
+      "next_review": "2026-12-02",
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 1,
+      "examples": [
+        {
+          "incorrect": "ergehaltet",
+          "correct": "erhalten (Partizip = Infinitiv)",
+          "context": "Review card 3 (3rd miss)",
+          "date": "2026-12-01"
+        }
+      ],
+      "notes": ""
+    },
+    "present_vs_partizip_vowel": {
+      "category": "grammar",
+      "subcategory": "verb_conjugation",
+      "description": "",
+      "severity": "minor",
+      "frequency": 1,
+      "mastery_level": 0,
+      "difficulty_score": 0.3,
+      "last_seen": "2026-12-01",
+      "last_occurred": "2026-12-01",
+      "next_review": "2026-12-02",
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 1,
+      "examples": [
+        {
+          "incorrect": "Die Studie bewiest",
+          "correct": "Die Studie beweist (ie only in Partizip)",
+          "context": "Review card 6",
+          "date": "2026-12-01"
+        }
+      ],
+      "notes": ""
+    },
+    "verb_vergleichen": {
+      "category": "vocabulary",
+      "subcategory": "perfekt",
+      "description": "",
+      "severity": "moderate",
+      "frequency": 1,
+      "mastery_level": 0,
+      "difficulty_score": 0.4,
+      "last_seen": "2026-12-01",
+      "last_occurred": "2026-12-01",
+      "next_review": "2026-12-02",
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 1,
+      "examples": [
+        {
+          "incorrect": "Perfekt: vergleichen",
+          "correct": "verglichen (ei → i)",
+          "context": "Review card 7",
+          "date": "2026-12-01"
         }
       ],
       "notes": ""
