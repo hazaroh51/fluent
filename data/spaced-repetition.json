@@ -1,12 +1,13 @@
 {
   "metadata": {
     "algorithm": "SM-2",
-    "last_updated": "2026-12-01",
-    "total_items_tracked": 200,
+    "last_updated": "2026-12-03",
+    "total_items_tracked": 204,
     "language": "German"
   },
   "review_queue": {
     "today": [
+      "nvv_frage_stellen",
       "nvv_einfluss_nehmen",
       "vocab_der_anstieg",
       "vocab_die_verspaetung",
@@ -20,6 +21,7 @@
       "vocab_der_grund",
       "vocab_finden_adj",
       "vocab_am_liebsten",
+      "vocab_abschliessen",
       "v2_inversion",
       "komparativ_als",
       "country_articles",
@@ -50,9 +52,11 @@
       "reading_justify_answer",
       "vocab_meiner_meinung_nach",
       "vocab_es_schwierig_finden_zu",
+      "vocab_erhalten",
       "vocab_ausbildung_bildung",
       "dass_clause_incomplete",
       "ausbildung_vs_studium",
+      "writing_length",
       "vocab_der_stau",
       "vocab_die_mensa",
       "vocab_beeinflussen",
@@ -72,14 +76,18 @@
       "mehr_vs_oefter",
       "plural_nouns",
       "speaking_short_answers",
+      "vocab_spass_machen",
       "vocab_gern_lieber_am_liebsten",
       "rule_dativ_adjective_en",
+      "spass_machen",
+      "inversion_after_nebensatz",
       "reflexive_pronoun_missing",
       "vocab_benachrichtigung",
       "vocab_das_gehirn",
       "vocab_dauern_bis",
       "rule_wer_sollte",
       "vocab_unterbrechung",
+      "rule_genitiv_plural",
       "reading_partial_answers",
       "reading_detail_tips",
       "rule_dativ_prepositions",
@@ -103,24 +111,32 @@
       "perfekt_partizip_needed",
       "vocab_hindernis_vs_problem",
       "austauschen_vs_austauchen",
+      "rule_perfekt_ge_prefixes",
       "rule_ieren_no_ge",
       "rule_partizip_t_vs_en",
       "rule_et_est_endings",
+      "partizip_irregular_en",
       "missing_finite_verb",
       "verb_conjugation_endings",
+      "perfekt_ge_missing",
+      "inversion_wrong_after_comma",
       "universitaet_spelling",
       "verb_untersuchen",
       "verb_behaupten",
+      "verb_steigen_sinken",
       "verb_zusammenfassen",
       "verb_erklaeren_verstehen",
       "vocab_der_raucher",
       "vocab_forscher_forschung",
+      "rule_beweisen_vs_bewerben",
       "vocab_untersuchen",
       "vocab_beweisen",
+      "vocab_sinken",
       "vocab_zusammenfassen",
       "vocab_erklaeren",
       "vocab_word_meaning_line",
       "rule_perfekt_definition",
+      "rule_ablaut_ei_ie_i_u",
       "phrase_zusammenfassend",
       "phrase_im_vergleich_zu",
       "infinitive_instead_of_finite",
@@ -134,63 +150,52 @@
       "vocab_schliessen",
       "rule_separable_test",
       "rule_singen_vs_sinken",
-      "tense_mismatch_perfekt"
-    ],
-    "tomorrow": [
-      "nvv_frage_stellen",
-      "vocab_abschliessen",
-      "vocab_erhalten",
-      "writing_length",
-      "vocab_spass_machen",
-      "spass_machen",
-      "inversion_after_nebensatz",
-      "rule_genitiv_plural",
-      "rule_perfekt_ge_prefixes",
-      "partizip_irregular_en",
-      "perfekt_ge_missing",
-      "inversion_wrong_after_comma",
-      "verb_steigen_sinken",
-      "rule_beweisen_vs_bewerben",
-      "vocab_sinken",
-      "rule_ablaut_ei_ie_i_u",
       "rule_two_comma_rules",
       "st_sp_spelling",
+      "tense_mismatch_perfekt",
       "rule_three_forms_steigen_sinken",
       "rule_partizip_equals_infinitiv",
       "rule_modal_keeps_separable_joined",
       "present_vs_partizip_vowel",
-      "pverb_sich_interessieren_fuer",
-      "pverb_teilnehmen_an",
-      "pverb_abhaengen_von",
       "pverb_sich_beschaeftigen_mit",
-      "pverb_sich_entscheiden_fuer",
-      "pverb_sich_vorbereiten_auf",
-      "pverb_sich_kuemmern_um",
       "pverb_sich_freuen_auf_ueber",
       "rule_preposition_position",
       "preposition_vs_separable_prefix",
       "vocab_sprachkurs",
-      "verb_versuchen",
       "verb_vergessen",
-      "verb_anfangen_aufhoeren",
       "verb_mieten_vermieten",
+      "verb_warten_auf",
+      "verb_gewinnen_verlieren",
+      "mieten_vs_vermieten",
+      "bekommen_false_friend"
+    ],
+    "tomorrow": [
+      "pverb_sich_interessieren_fuer",
+      "pverb_teilnehmen_an",
+      "pverb_abhaengen_von",
+      "pverb_sich_entscheiden_fuer",
+      "pverb_sich_vorbereiten_auf",
+      "pverb_sich_kuemmern_um",
+      "verb_versuchen",
+      "verb_anfangen_aufhoeren",
       "verb_umziehen",
       "verb_bekommen",
       "verb_verdienen",
       "verb_empfehlen",
       "verb_verbessern",
       "verb_erreichen",
-      "verb_warten_auf",
-      "verb_gewinnen_verlieren",
       "verb_erzaehlen",
       "verb_aufhoeren",
-      "mieten_vs_vermieten",
-      "bekommen_false_friend",
-      "verb_empfehlen_spelling"
+      "verb_empfehlen_spelling",
+      "verb_ankommen",
+      "verb_ausziehen_einziehen",
+      "umziehen_vs_ausziehen",
+      "erreichen_vs_ankommen"
     ],
     "this_week": [
       "nvv_wert_legen",
       "vocab_zunehmen_abnehmen",
+      "vocab_durchfallen",
       "vocab_erst_wenn",
       "separable_verb_conjugation",
       "vocab_staendig",
@@ -206,7 +211,6 @@
       "vocab_bestehen_pruefung",
       "vocab_sich_einschreiben",
       "nennen_vs_nehmen",
-      "vocab_durchfallen",
       "subject_verb_agreement",
       "es_gibt_akkusativ",
       "vocab_anbieten",
@@ -5087,17 +5091,24 @@
       "category": "prepositional_verbs",
       "difficulty": "B1",
       "created_date": "2026-12-01",
-      "due_date": "2026-12-02",
+      "due_date": "2026-12-04",
       "interval_days": 1,
-      "repetitions": 0,
-      "easiness_factor": 2.5,
-      "consecutive_correct": 0,
+      "repetitions": 1,
+      "easiness_factor": 2.6,
+      "consecutive_correct": 1,
       "consecutive_incorrect": 0,
-      "last_reviewed": "2026-12-01",
-      "last_quality": 4,
+      "last_reviewed": "2026-12-03",
+      "last_quality": 5,
       "mastery_level": 0,
-      "total_reviews": 0,
-      "priority": "high"
+      "total_reviews": 1,
+      "priority": "high",
+      "review_history": [
+        {
+          "date": "2026-12-03",
+          "quality": 5,
+          "score": 0
+        }
+      ]
     },
     "pverb_teilnehmen_an": {
       "id": "pverb_teilnehmen_an",
@@ -5107,17 +5118,24 @@
       "category": "prepositional_verbs",
       "difficulty": "B1",
       "created_date": "2026-12-01",
-      "due_date": "2026-12-02",
+      "due_date": "2026-12-04",
       "interval_days": 1,
-      "repetitions": 0,
-      "easiness_factor": 2.5,
-      "consecutive_correct": 0,
+      "repetitions": 1,
+      "easiness_factor": 2.6,
+      "consecutive_correct": 1,
       "consecutive_incorrect": 0,
-      "last_reviewed": "2026-12-01",
-      "last_quality": 4,
+      "last_reviewed": "2026-12-03",
+      "last_quality": 5,
       "mastery_level": 0,
-      "total_reviews": 0,
-      "priority": "high"
+      "total_reviews": 1,
+      "priority": "high",
+      "review_history": [
+        {
+          "date": "2026-12-03",
+          "quality": 5,
+          "score": 0
+        }
+      ]
     },
     "pverb_abhaengen_von": {
       "id": "pverb_abhaengen_von",
@@ -5127,17 +5145,24 @@
       "category": "prepositional_verbs",
       "difficulty": "B1",
       "created_date": "2026-12-01",
-      "due_date": "2026-12-02",
+      "due_date": "2026-12-04",
       "interval_days": 1,
-      "repetitions": 0,
-      "easiness_factor": 2.5,
-      "consecutive_correct": 0,
+      "repetitions": 1,
+      "easiness_factor": 2.36,
+      "consecutive_correct": 1,
       "consecutive_incorrect": 0,
-      "last_reviewed": "2026-12-01",
-      "last_quality": 5,
+      "last_reviewed": "2026-12-03",
+      "last_quality": 3,
       "mastery_level": 0,
-      "total_reviews": 0,
-      "priority": "high"
+      "total_reviews": 1,
+      "priority": "high",
+      "review_history": [
+        {
+          "date": "2026-12-03",
+          "quality": 3,
+          "score": 0
+        }
+      ]
     },
     "pverb_sich_beschaeftigen_mit": {
       "id": "pverb_sich_beschaeftigen_mit",
@@ -5167,17 +5192,24 @@
       "category": "prepositional_verbs",
       "difficulty": "B1",
       "created_date": "2026-12-01",
-      "due_date": "2026-12-02",
+      "due_date": "2026-12-04",
       "interval_days": 1,
-      "repetitions": 0,
-      "easiness_factor": 2.5,
-      "consecutive_correct": 0,
+      "repetitions": 1,
+      "easiness_factor": 2.6,
+      "consecutive_correct": 1,
       "consecutive_incorrect": 0,
-      "last_reviewed": "2026-12-01",
-      "last_quality": 4,
+      "last_reviewed": "2026-12-03",
+      "last_quality": 5,
       "mastery_level": 0,
-      "total_reviews": 0,
-      "priority": "high"
+      "total_reviews": 1,
+      "priority": "high",
+      "review_history": [
+        {
+          "date": "2026-12-03",
+          "quality": 5,
+          "score": 0
+        }
+      ]
     },
     "pverb_sich_vorbereiten_auf": {
       "id": "pverb_sich_vorbereiten_auf",
@@ -5187,17 +5219,24 @@
       "category": "prepositional_verbs",
       "difficulty": "B1",
       "created_date": "2026-12-01",
-      "due_date": "2026-12-02",
+      "due_date": "2026-12-04",
       "interval_days": 1,
-      "repetitions": 0,
-      "easiness_factor": 2.5,
-      "consecutive_correct": 0,
+      "repetitions": 1,
+      "easiness_factor": 2.6,
+      "consecutive_correct": 1,
       "consecutive_incorrect": 0,
-      "last_reviewed": "2026-12-01",
-      "last_quality": 4,
+      "last_reviewed": "2026-12-03",
+      "last_quality": 5,
       "mastery_level": 0,
-      "total_reviews": 0,
-      "priority": "high"
+      "total_reviews": 1,
+      "priority": "high",
+      "review_history": [
+        {
+          "date": "2026-12-03",
+          "quality": 5,
+          "score": 0
+        }
+      ]
     },
     "pverb_sich_kuemmern_um": {
       "id": "pverb_sich_kuemmern_um",
@@ -5207,17 +5246,24 @@
       "category": "prepositional_verbs",
       "difficulty": "B1",
       "created_date": "2026-12-01",
-      "due_date": "2026-12-02",
+      "due_date": "2026-12-04",
       "interval_days": 1,
-      "repetitions": 0,
-      "easiness_factor": 2.5,
-      "consecutive_correct": 0,
+      "repetitions": 1,
+      "easiness_factor": 2.6,
+      "consecutive_correct": 1,
       "consecutive_incorrect": 0,
-      "last_reviewed": "2026-12-01",
+      "last_reviewed": "2026-12-03",
       "last_quality": 5,
       "mastery_level": 0,
-      "total_reviews": 0,
-      "priority": "high"
+      "total_reviews": 1,
+      "priority": "high",
+      "review_history": [
+        {
+          "date": "2026-12-03",
+          "quality": 5,
+          "score": 0
+        }
+      ]
     },
     "pverb_sich_freuen_auf_ueber": {
       "id": "pverb_sich_freuen_auf_ueber",
@@ -5307,17 +5353,24 @@
       "category": "everyday_verbs",
       "difficulty": "A2",
       "created_date": "2026-12-01",
-      "due_date": "2026-12-02",
+      "due_date": "2026-12-04",
       "interval_days": 1,
       "repetitions": 0,
-      "easiness_factor": 2.5,
+      "easiness_factor": 2.18,
       "consecutive_correct": 0,
-      "consecutive_incorrect": 0,
-      "last_reviewed": "2026-12-01",
-      "last_quality": 3,
+      "consecutive_incorrect": 1,
+      "last_reviewed": "2026-12-03",
+      "last_quality": 2,
       "mastery_level": 0,
-      "total_reviews": 0,
-      "priority": "medium"
+      "total_reviews": 1,
+      "priority": "medium",
+      "review_history": [
+        {
+          "date": "2026-12-03",
+          "quality": 2,
+          "score": 0
+        }
+      ]
     },
     "verb_vergessen": {
       "id": "verb_vergessen",
@@ -5347,17 +5400,24 @@
       "category": "everyday_verbs",
       "difficulty": "A2",
       "created_date": "2026-12-01",
-      "due_date": "2026-12-02",
+      "due_date": "2026-12-04",
       "interval_days": 1,
-      "repetitions": 0,
-      "easiness_factor": 2.5,
-      "consecutive_correct": 0,
+      "repetitions": 1,
+      "easiness_factor": 2.36,
+      "consecutive_correct": 1,
       "consecutive_incorrect": 0,
-      "last_reviewed": "2026-12-01",
+      "last_reviewed": "2026-12-03",
       "last_quality": 3,
       "mastery_level": 0,
-      "total_reviews": 0,
-      "priority": "high"
+      "total_reviews": 1,
+      "priority": "high",
+      "review_history": [
+        {
+          "date": "2026-12-03",
+          "quality": 3,
+          "score": 0
+        }
+      ]
     },
     "verb_mieten_vermieten": {
       "id": "verb_mieten_vermieten",
@@ -5387,17 +5447,24 @@
       "category": "housing",
       "difficulty": "B1",
       "created_date": "2026-12-01",
-      "due_date": "2026-12-02",
+      "due_date": "2026-12-04",
       "interval_days": 1,
       "repetitions": 0,
-      "easiness_factor": 2.5,
+      "easiness_factor": 2.18,
       "consecutive_correct": 0,
-      "consecutive_incorrect": 0,
-      "last_reviewed": "2026-12-01",
-      "last_quality": 5,
+      "consecutive_incorrect": 1,
+      "last_reviewed": "2026-12-03",
+      "last_quality": 2,
       "mastery_level": 0,
-      "total_reviews": 0,
-      "priority": "medium"
+      "total_reviews": 1,
+      "priority": "medium",
+      "review_history": [
+        {
+          "date": "2026-12-03",
+          "quality": 2,
+          "score": 0
+        }
+      ]
     },
     "verb_bekommen": {
       "id": "verb_bekommen",
@@ -5407,17 +5474,24 @@
       "category": "false_friends",
       "difficulty": "A2",
       "created_date": "2026-12-01",
-      "due_date": "2026-12-02",
+      "due_date": "2026-12-04",
       "interval_days": 1,
       "repetitions": 0,
-      "easiness_factor": 2.5,
+      "easiness_factor": 2.18,
       "consecutive_correct": 0,
-      "consecutive_incorrect": 0,
-      "last_reviewed": "2026-12-01",
+      "consecutive_incorrect": 1,
+      "last_reviewed": "2026-12-03",
       "last_quality": 2,
       "mastery_level": 0,
-      "total_reviews": 0,
-      "priority": "high"
+      "total_reviews": 1,
+      "priority": "high",
+      "review_history": [
+        {
+          "date": "2026-12-03",
+          "quality": 2,
+          "score": 0
+        }
+      ]
     },
     "verb_verdienen": {
       "id": "verb_verdienen",
@@ -5427,17 +5501,24 @@
       "category": "everyday_verbs",
       "difficulty": "B1",
       "created_date": "2026-12-01",
-      "due_date": "2026-12-02",
+      "due_date": "2026-12-04",
       "interval_days": 1,
-      "repetitions": 0,
+      "repetitions": 1,
       "easiness_factor": 2.5,
-      "consecutive_correct": 0,
+      "consecutive_correct": 1,
       "consecutive_incorrect": 0,
-      "last_reviewed": "2026-12-01",
-      "last_quality": 5,
+      "last_reviewed": "2026-12-03",
+      "last_quality": 4,
       "mastery_level": 0,
-      "total_reviews": 0,
-      "priority": "medium"
+      "total_reviews": 1,
+      "priority": "medium",
+      "review_history": [
+        {
+          "date": "2026-12-03",
+          "quality": 4,
+          "score": 0
+        }
+      ]
     },
     "verb_empfehlen": {
       "id": "verb_empfehlen",
@@ -5447,17 +5528,24 @@
       "category": "everyday_verbs",
       "difficulty": "B1",
       "created_date": "2026-12-01",
-      "due_date": "2026-12-02",
+      "due_date": "2026-12-04",
       "interval_days": 1,
-      "repetitions": 0,
-      "easiness_factor": 2.5,
-      "consecutive_correct": 0,
+      "repetitions": 1,
+      "easiness_factor": 2.6,
+      "consecutive_correct": 1,
       "consecutive_incorrect": 0,
-      "last_reviewed": "2026-12-01",
-      "last_quality": 3,
+      "last_reviewed": "2026-12-03",
+      "last_quality": 5,
       "mastery_level": 0,
-      "total_reviews": 0,
-      "priority": "high"
+      "total_reviews": 1,
+      "priority": "high",
+      "review_history": [
+        {
+          "date": "2026-12-03",
+          "quality": 5,
+          "score": 0
+        }
+      ]
     },
     "verb_verbessern": {
       "id": "verb_verbessern",
@@ -5467,17 +5555,24 @@
       "category": "academic_verbs",
       "difficulty": "B1",
       "created_date": "2026-12-01",
-      "due_date": "2026-12-02",
+      "due_date": "2026-12-04",
       "interval_days": 1,
-      "repetitions": 0,
-      "easiness_factor": 2.5,
-      "consecutive_correct": 0,
+      "repetitions": 1,
+      "easiness_factor": 2.36,
+      "consecutive_correct": 1,
       "consecutive_incorrect": 0,
-      "last_reviewed": "2026-12-01",
+      "last_reviewed": "2026-12-03",
       "last_quality": 3,
       "mastery_level": 0,
-      "total_reviews": 0,
-      "priority": "medium"
+      "total_reviews": 1,
+      "priority": "medium",
+      "review_history": [
+        {
+          "date": "2026-12-03",
+          "quality": 3,
+          "score": 0
+        }
+      ]
     },
     "verb_erreichen": {
       "id": "verb_erreichen",
@@ -5487,17 +5582,24 @@
       "category": "academic_verbs",
       "difficulty": "B1",
       "created_date": "2026-12-01",
-      "due_date": "2026-12-02",
+      "due_date": "2026-12-04",
       "interval_days": 1,
       "repetitions": 0,
-      "easiness_factor": 2.5,
+      "easiness_factor": 2.18,
       "consecutive_correct": 0,
-      "consecutive_incorrect": 0,
-      "last_reviewed": "2026-12-01",
-      "last_quality": 3,
+      "consecutive_incorrect": 1,
+      "last_reviewed": "2026-12-03",
+      "last_quality": 2,
       "mastery_level": 0,
-      "total_reviews": 0,
-      "priority": "medium"
+      "total_reviews": 1,
+      "priority": "medium",
+      "review_history": [
+        {
+          "date": "2026-12-03",
+          "quality": 2,
+          "score": 0
+        }
+      ]
     },
     "verb_warten_auf": {
       "id": "verb_warten_auf",
@@ -5547,17 +5649,24 @@
       "category": "everyday_verbs",
       "difficulty": "A2",
       "created_date": "2026-12-01",
-      "due_date": "2026-12-02",
+      "due_date": "2026-12-04",
       "interval_days": 1,
-      "repetitions": 0,
-      "easiness_factor": 2.5,
-      "consecutive_correct": 0,
+      "repetitions": 1,
+      "easiness_factor": 2.6,
+      "consecutive_correct": 1,
       "consecutive_incorrect": 0,
-      "last_reviewed": "2026-12-01",
-      "last_quality": 3,
+      "last_reviewed": "2026-12-03",
+      "last_quality": 5,
       "mastery_level": 0,
-      "total_reviews": 0,
-      "priority": "medium"
+      "total_reviews": 1,
+      "priority": "medium",
+      "review_history": [
+        {
+          "date": "2026-12-03",
+          "quality": 5,
+          "score": 0
+        }
+      ]
     },
     "verb_aufhoeren": {
       "id": "verb_aufhoeren",
@@ -5567,17 +5676,24 @@
       "category": "vocabulary",
       "difficulty": "",
       "created_date": "2026-12-01",
-      "due_date": "2026-12-02",
+      "due_date": "2026-12-04",
       "interval_days": 1,
-      "repetitions": 0,
-      "easiness_factor": 2.5,
-      "consecutive_correct": 0,
-      "consecutive_incorrect": 1,
-      "last_reviewed": "2026-12-01",
-      "last_quality": 2,
+      "repetitions": 1,
+      "easiness_factor": 2.36,
+      "consecutive_correct": 1,
+      "consecutive_incorrect": 0,
+      "last_reviewed": "2026-12-03",
+      "last_quality": 3,
       "mastery_level": 0,
-      "total_reviews": 0,
-      "priority": "high"
+      "total_reviews": 1,
+      "priority": "high",
+      "review_history": [
+        {
+          "date": "2026-12-03",
+          "quality": 3,
+          "score": 0
+        }
+      ]
     },
     "mieten_vs_vermieten": {
       "id": "mieten_vs_vermieten",
@@ -5627,13 +5743,100 @@
       "category": "spelling",
       "difficulty": "",
       "created_date": "2026-12-01",
-      "due_date": "2026-12-02",
+      "due_date": "2026-12-04",
+      "interval_days": 1,
+      "repetitions": 1,
+      "easiness_factor": 2.6,
+      "consecutive_correct": 1,
+      "consecutive_incorrect": 0,
+      "last_reviewed": "2026-12-03",
+      "last_quality": 5,
+      "mastery_level": 0,
+      "total_reviews": 1,
+      "priority": "high",
+      "review_history": [
+        {
+          "date": "2026-12-03",
+          "quality": 5,
+          "score": 0
+        }
+      ]
+    },
+    "verb_ankommen": {
+      "id": "verb_ankommen",
+      "type": "vocabulary",
+      "content": "ankommen (kommt … an, ist angekommen)",
+      "answer": "varmak",
+      "category": "everyday_verbs",
+      "difficulty": "A2",
+      "created_date": "2026-12-03",
+      "due_date": "2026-12-04",
+      "interval_days": 1,
+      "repetitions": 0,
+      "easiness_factor": 2.5,
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 0,
+      "last_reviewed": "2026-12-03",
+      "last_quality": 3,
+      "mastery_level": 0,
+      "total_reviews": 0,
+      "priority": "medium"
+    },
+    "verb_ausziehen_einziehen": {
+      "id": "verb_ausziehen_einziehen",
+      "type": "vocabulary",
+      "content": "ausziehen / einziehen / umziehen (ist …gezogen)",
+      "answer": "evden çıkmak / eve yerleşmek / taşınmak",
+      "category": "housing",
+      "difficulty": "B1",
+      "created_date": "2026-12-03",
+      "due_date": "2026-12-04",
+      "interval_days": 1,
+      "repetitions": 0,
+      "easiness_factor": 2.5,
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 0,
+      "last_reviewed": "2026-12-03",
+      "last_quality": 3,
+      "mastery_level": 0,
+      "total_reviews": 0,
+      "priority": "medium"
+    },
+    "umziehen_vs_ausziehen": {
+      "id": "umziehen_vs_ausziehen",
+      "type": "error_pattern",
+      "content": "ausziehen",
+      "answer": "umziehen (aus-/ein-/umziehen)",
+      "category": "vocabulary",
+      "difficulty": "",
+      "created_date": "2026-12-03",
+      "due_date": "2026-12-04",
       "interval_days": 1,
       "repetitions": 0,
       "easiness_factor": 2.5,
       "consecutive_correct": 0,
       "consecutive_incorrect": 1,
-      "last_reviewed": "2026-12-01",
+      "last_reviewed": "2026-12-03",
+      "last_quality": 2,
+      "mastery_level": 0,
+      "total_reviews": 0,
+      "priority": "high"
+    },
+    "erreichen_vs_ankommen": {
+      "id": "erreichen_vs_ankommen",
+      "type": "error_pattern",
+      "content": "ankommen (for ulaşmak/hedef)",
+      "answer": "erreichen (goal) / ankommen (arrive)",
+      "category": "vocabulary",
+      "difficulty": "",
+      "created_date": "2026-12-03",
+      "due_date": "2026-12-04",
+      "interval_days": 1,
+      "repetitions": 0,
+      "easiness_factor": 2.5,
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 1,
+      "last_reviewed": "2026-12-03",
       "last_quality": 2,
       "mastery_level": 0,
       "total_reviews": 0,

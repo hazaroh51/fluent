@@ -2,7 +2,7 @@
   "metadata": {
     "language": "German",
     "learner_name": "Hazar",
-    "total_sessions": 22
+    "total_sessions": 23
   },
   "sessions": [
     {
@@ -879,6 +879,37 @@
       "achievements_earned": [
         "chill_mode"
       ],
+      "streak_day": 1
+    },
+    {
+      "session_id": "session-023",
+      "date": "2026-12-03",
+      "duration_minutes": 20,
+      "skills_practiced": [
+        "vocabulary"
+      ],
+      "command_used": "/fluent-review",
+      "exercises_completed": 20,
+      "accuracy": 0.8,
+      "score_breakdown": {
+        "vocabulary": 0.8
+      },
+      "topics_covered": [
+        "chill_flashcards",
+        "verb_review",
+        "prepositional_verbs"
+      ],
+      "breakthroughs": [
+        "All 4 missed verbs recalled later in the same session",
+        "All prepositional verbs from session-021 recalled (interessieren für, vorbereiten auf … vor, kümmern um, teilnehmen an, entscheiden für)"
+      ],
+      "focus_next_session": [
+        "bekommen (≠ varmak/beklemek)",
+        "versuchen (ver+suchen)",
+        "erreichen vs ankommen"
+      ],
+      "notes": "Chill-mode review of due verbs. 2-day gap (missed 12-02). 16/20 incl. hints.",
+      "achievements_earned": [],
       "streak_day": 1
     }
   ],

@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "last_updated": "2026-12-01",
+    "last_updated": "2026-12-03",
     "language": "German"
   },
   "skills": {
@@ -22,11 +22,11 @@
     },
     "vocabulary": {
       "mastery_level": 2,
-      "confidence_score": 0.637,
-      "total_practice_time": 280,
-      "last_practiced": "2026-12-01",
-      "practice_count": 157,
-      "avg_accuracy": 0.637
+      "confidence_score": 0.647,
+      "total_practice_time": 300,
+      "last_practiced": "2026-12-03",
+      "practice_count": 177,
+      "avg_accuracy": 0.647
     },
     "reading": {
       "mastery_level": 1,

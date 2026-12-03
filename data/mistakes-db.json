@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "last_updated": "2026-12-01",
-    "total_patterns_tracked": 89,
+    "last_updated": "2026-12-03",
+    "total_patterns_tracked": 91,
     "language": "German"
   },
   "error_patterns": {
@@ -2177,20 +2177,26 @@
       "subcategory": "everyday_verbs",
       "description": "",
       "severity": "minor",
-      "frequency": 1,
+      "frequency": 2,
       "mastery_level": 0,
       "difficulty_score": 0.3,
-      "last_seen": "2026-12-01",
-      "last_occurred": "2026-12-01",
-      "next_review": "2026-12-02",
+      "last_seen": "2026-12-03",
+      "last_occurred": "2026-12-03",
+      "next_review": "2026-12-04",
       "consecutive_correct": 0,
-      "consecutive_incorrect": 1,
+      "consecutive_incorrect": 2,
       "examples": [
         {
           "incorrect": "Trenieren",
           "correct": "versuchen",
           "context": "Chill verb flashcards (recalled later ✅)",
           "date": "2026-12-01"
+        },
+        {
+          "incorrect": "Treneieren (2nd time)",
+          "correct": "versuchen (ver + suchen)",
+          "context": "Chill review #4 (later ✅)",
+          "date": "2026-12-03"
         }
       ],
       "notes": ""
@@ -2246,20 +2252,26 @@
       "subcategory": "false_friends",
       "description": "",
       "severity": "moderate",
-      "frequency": 1,
+      "frequency": 2,
       "mastery_level": 0,
       "difficulty_score": 0.4,
-      "last_seen": "2026-12-01",
-      "last_occurred": "2026-12-01",
-      "next_review": "2026-12-02",
+      "last_seen": "2026-12-03",
+      "last_occurred": "2026-12-03",
+      "next_review": "2026-12-04",
       "consecutive_correct": 0,
-      "consecutive_incorrect": 1,
+      "consecutive_incorrect": 2,
       "examples": [
         {
           "incorrect": "beklemek",
           "correct": "bekommen = almak (beklemek = warten auf)",
           "context": "Chill flashcards (recalled later ✅)",
           "date": "2026-12-01"
+        },
+        {
+          "incorrect": "varmak",
+          "correct": "bekommen = almak (varmak = ankommen)",
+          "context": "Chill review #1 (later ✅ twice)",
+          "date": "2026-12-03"
         }
       ],
       "notes": ""
@@ -2306,6 +2318,52 @@
           "correct": "empfehlen",
           "context": "Chill flashcards",
           "date": "2026-12-01"
+        }
+      ],
+      "notes": ""
+    },
+    "umziehen_vs_ausziehen": {
+      "category": "vocabulary",
+      "subcategory": "verb_prefixes",
+      "description": "",
+      "severity": "minor",
+      "frequency": 1,
+      "mastery_level": 0,
+      "difficulty_score": 0.4,
+      "last_seen": "2026-12-03",
+      "last_occurred": "2026-12-03",
+      "next_review": "2026-12-04",
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 1,
+      "examples": [
+        {
+          "incorrect": "ausziehen",
+          "correct": "umziehen (aus-/ein-/umziehen)",
+          "context": "Chill review #2 (later ✅)",
+          "date": "2026-12-03"
+        }
+      ],
+      "notes": ""
+    },
+    "erreichen_vs_ankommen": {
+      "category": "vocabulary",
+      "subcategory": "verb_confusion",
+      "description": "",
+      "severity": "minor",
+      "frequency": 1,
+      "mastery_level": 0,
+      "difficulty_score": 0.4,
+      "last_seen": "2026-12-03",
+      "last_occurred": "2026-12-03",
+      "next_review": "2026-12-04",
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 1,
+      "examples": [
+        {
+          "incorrect": "ankommen (for ulaşmak/hedef)",
+          "correct": "erreichen (goal) / ankommen (arrive)",
+          "context": "Chill review #12 (later ✅)",
+          "date": "2026-12-03"
         }
       ],
       "notes": ""
