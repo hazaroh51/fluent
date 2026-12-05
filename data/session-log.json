@@ -2,7 +2,7 @@
   "metadata": {
     "language": "German",
     "learner_name": "Hazar",
-    "total_sessions": 23
+    "total_sessions": 24
   },
   "sessions": [
     {
@@ -909,6 +909,41 @@
         "erreichen vs ankommen"
       ],
       "notes": "Chill-mode review of due verbs. 2-day gap (missed 12-02). 16/20 incl. hints.",
+      "achievements_earned": [],
+      "streak_day": 1
+    },
+    {
+      "session_id": "session-024",
+      "date": "2026-12-03",
+      "duration_minutes": 25,
+      "skills_practiced": [
+        "vocabulary",
+        "writing"
+      ],
+      "command_used": "/fluent-review",
+      "exercises_completed": 14,
+      "accuracy": 0.643,
+      "score_breakdown": {
+        "vocabulary": 0.6,
+        "writing": 0.75
+      },
+      "topics_covered": [],
+      "breakthroughs": [
+        "gesunken correct first try",
+        "Wegen des schlechten Wetters — Genitiv with adjective perfect",
+        "der Ruf without hint (2nd time)",
+        "Obwohl …, gehen wir — inversion after Nebensatz correct",
+        "beweisen not confused with bewerben",
+        "verbracht correct",
+        "Asked whether unknown words can be added as cards"
+      ],
+      "focus_next_session": [
+        "eine Frage stellen (not fragen)",
+        "nennen vs nehmen",
+        "hätte in Konj. II",
+        "gestiegen"
+      ],
+      "notes": "Review on 12-03 interrupted after card 14 (learner asked about adding own words). Saved retroactively on 12-05. Learner noticed repetition of steigen/sinken — explained SR logic.",
       "achievements_earned": [],
       "streak_day": 1
     }

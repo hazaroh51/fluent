@@ -132,14 +132,14 @@
       "subcategory": "konjunktiv_ii",
       "description": "",
       "severity": "critical",
-      "frequency": 3,
+      "frequency": 4,
       "mastery_level": 0,
       "difficulty_score": 0.7,
-      "last_seen": "2026-11-11",
-      "last_occurred": "2026-11-11",
-      "next_review": "2026-11-12",
+      "last_seen": "2026-12-03",
+      "last_occurred": "2026-12-03",
+      "next_review": "2026-12-04",
       "consecutive_correct": 0,
-      "consecutive_incorrect": 3,
+      "consecutive_incorrect": 4,
       "examples": [
         {
           "incorrect": "Wenn ich mehr Zeit habe, werde ich",
@@ -158,6 +158,12 @@
           "correct": "wäre",
           "context": "Wenn ich in Deutschland ___ (sein)",
           "date": "2026-11-11"
+        },
+        {
+          "incorrect": "Wenn ich mehr Geld habe würde ich",
+          "correct": "Wenn ich mehr Geld hätte, würde ich",
+          "context": "Review 12-03 card 11",
+          "date": "2026-12-03"
         }
       ],
       "notes": "würde stable; confuses wäre/hätte."
@@ -451,14 +457,14 @@
       "subcategory": "verb_confusion",
       "description": "",
       "severity": "minor",
-      "frequency": 2,
+      "frequency": 3,
       "mastery_level": 0,
       "difficulty_score": 0.3,
-      "last_seen": "2026-11-21",
-      "last_occurred": "2026-11-21",
-      "next_review": "2026-11-22",
+      "last_seen": "2026-12-03",
+      "last_occurred": "2026-12-03",
+      "next_review": "2026-12-04",
       "consecutive_correct": 0,
-      "consecutive_incorrect": 2,
+      "consecutive_incorrect": 3,
       "examples": [
         {
           "incorrect": "nimmt = adlandırmak?",
@@ -471,6 +477,12 @@
           "correct": "Er nennt drei Gründe",
           "context": "Verb card 14",
           "date": "2026-11-21"
+        },
+        {
+          "incorrect": "Er nimmt mir drei Gründe (nennen given)",
+          "correct": "Er nennt mir drei Gründe",
+          "context": "Review 12-03 card 13",
+          "date": "2026-12-03"
         }
       ],
       "notes": "Also needs separable verb awareness (nimmt ... zu)."
@@ -752,23 +764,29 @@
       "subcategory": "nomen_verb_verbindungen",
       "description": "",
       "severity": "moderate",
-      "frequency": 1,
+      "frequency": 2,
       "mastery_level": 0,
       "difficulty_score": 0.5,
-      "last_seen": "2026-11-11",
-      "last_occurred": "2026-11-11",
-      "next_review": "2026-11-12",
+      "last_seen": "2026-12-03",
+      "last_occurred": "2026-12-03",
+      "next_review": "2026-12-04",
       "consecutive_correct": 0,
-      "consecutive_incorrect": 1,
+      "consecutive_incorrect": 2,
       "examples": [
         {
           "incorrect": "Fragen",
           "correct": "eine Frage stellen",
           "context": "Review card 11",
           "date": "2026-11-11"
+        },
+        {
+          "incorrect": "die Frage gefragt / frage viele Fragen",
+          "correct": "die Frage gestellt / stelle viele Fragen",
+          "context": "Review 12-03 cards 2 + 6 (ge- pattern now correct)",
+          "date": "2026-12-03"
         }
       ],
-      "notes": ""
+      "notes": "Rule: if 'Frage' is in the sentence → stellen."
     },
     "separable_verb_conjugation": {
       "category": "grammar",
@@ -839,14 +857,14 @@
       "subcategory": "adjective_endings",
       "description": "",
       "severity": "moderate",
-      "frequency": 2,
+      "frequency": 3,
       "mastery_level": 0,
       "difficulty_score": 0.5,
-      "last_seen": "2026-11-12",
-      "last_occurred": "2026-11-12",
-      "next_review": "2026-11-13",
+      "last_seen": "2026-12-03",
+      "last_occurred": "2026-12-03",
+      "next_review": "2026-12-04",
       "consecutive_correct": 0,
-      "consecutive_incorrect": 2,
+      "consecutive_incorrect": 3,
       "examples": [
         {
           "incorrect": "eine Gross Universiteat / mein Schwester",
@@ -859,6 +877,12 @@
           "correct": "in einer großen Stadt",
           "context": "Review card 12",
           "date": "2026-11-12"
+        },
+        {
+          "incorrect": "grosse Einfluss",
+          "correct": "großen Einfluss",
+          "context": "Review 12-03 card 10",
+          "date": "2026-12-03"
         }
       ],
       "notes": "meine Mutter / mein Vater correct."
@@ -1571,21 +1595,15 @@
       "subcategory": "perfekt",
       "description": "",
       "severity": "moderate",
-      "frequency": 5,
+      "frequency": 6,
       "mastery_level": 0,
       "difficulty_score": 0.5,
-      "last_seen": "2026-12-01",
-      "last_occurred": "2026-12-01",
-      "next_review": "2026-12-02",
+      "last_seen": "2026-12-03",
+      "last_occurred": "2026-12-03",
+      "next_review": "2026-12-04",
       "consecutive_correct": 0,
-      "consecutive_incorrect": 5,
+      "consecutive_incorrect": 6,
       "examples": [
-        {
-          "incorrect": "erhalt / abgeschloss",
-          "correct": "erhalten / abgeschlossen",
-          "context": "Verb cards 5 + 17",
-          "date": "2026-11-21"
-        },
         {
           "incorrect": "sind gesteigt / ist gesinkt",
           "correct": "sind gestiegen / ist gesunken",
@@ -1609,6 +1627,12 @@
           "correct": "gestiegen / gesunken",
           "context": "Review cards 1 + 18 — aux and -en ending now correct; only vowel change missing",
           "date": "2026-12-01"
+        },
+        {
+          "incorrect": "sind gesteigen (gesunken ✅ first time!)",
+          "correct": "sind gestiegen",
+          "context": "Review 12-03 card 4",
+          "date": "2026-12-03"
         }
       ],
       "notes": "Taught 3-form chant (steigen–stieg–gestiegen) and E/I swap visual."
@@ -1699,14 +1723,14 @@
       "subcategory": "word_formation",
       "description": "",
       "severity": "moderate",
-      "frequency": 2,
+      "frequency": 3,
       "mastery_level": 0,
       "difficulty_score": 0.5,
-      "last_seen": "2026-11-26",
-      "last_occurred": "2026-11-26",
-      "next_review": "2026-11-27",
+      "last_seen": "2026-12-03",
+      "last_occurred": "2026-12-03",
+      "next_review": "2026-12-04",
       "consecutive_correct": 0,
-      "consecutive_incorrect": 2,
+      "consecutive_incorrect": 3,
       "examples": [
         {
           "incorrect": "abschlussen",
@@ -1719,6 +1743,12 @@
           "correct": "abschließen / abgeschlossen (verb ie, Perfekt o, noun u)",
           "context": "Review card 4 — taught via schließen = kapatmak",
           "date": "2026-11-26"
+        },
+        {
+          "incorrect": "geschlossen",
+          "correct": "abgeschlossen",
+          "context": "Review 12-03 card 3 (vowel o correct, prefix missing)",
+          "date": "2026-12-03"
         }
       ],
       "notes": ""
