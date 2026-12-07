@@ -2,7 +2,7 @@
   "metadata": {
     "language": "German",
     "learner_name": "Hazar",
-    "total_sessions": 25
+    "total_sessions": 26
   },
   "sessions": [
     {
@@ -982,6 +982,26 @@
         "trainieren_defeated"
       ],
       "streak_day": 1
+    },
+    {
+      "session_id": "session-026",
+      "date": "2026-12-07",
+      "duration_minutes": 0,
+      "skills_practiced": [
+        "vocabulary"
+      ],
+      "command_used": "/fluent-vocab",
+      "exercises_completed": 0,
+      "accuracy": 0.0,
+      "score_breakdown": {},
+      "topics_covered": [],
+      "breakthroughs": [],
+      "focus_next_session": [],
+      "notes": "Learner added own words (from daily life/cooking): geduldig, Pilz, Brühe, Teig. Category 'learner_added' — include them in upcoming reviews/chill rounds.",
+      "achievements_earned": [
+        "first_own_words"
+      ],
+      "streak_day": 1
     }
   ],
   "milestones": [
@@ -1059,6 +1079,11 @@
       "date": "2026-12-01",
       "milestone": "Best vocabulary session so far (avg ≈ 9.1)",
       "session_id": "session-021"
+    },
+    {
+      "date": "2026-12-07",
+      "milestone": "First learner-added vocabulary cards",
+      "session_id": "session-026"
     }
   ]
 }

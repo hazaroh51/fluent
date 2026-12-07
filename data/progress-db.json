@@ -5,13 +5,13 @@
     "tracking_started": "2026-11-09"
   },
   "overall_stats": {
-    "total_sessions": 25,
+    "total_sessions": 26,
     "total_exercises": 312,
     "total_correct": 220,
     "total_incorrect": 92,
     "accuracy_rate": 0.705,
     "total_study_minutes": 633,
-    "average_session_duration": 25
+    "average_session_duration": 24
   },
   "accuracy_trend": [
     {
@@ -66,7 +66,7 @@
     },
     {
       "date": "2026-12-07",
-      "accuracy": 0.8,
+      "accuracy": 0.0,
       "exercises": 20
     }
   ],
@@ -136,9 +136,9 @@
     },
     {
       "week_start": "2026-12-07",
-      "sessions": 1,
+      "sessions": 2,
       "total_minutes": 20,
-      "accuracy": 0.8
+      "accuracy": 0.4
     }
   ]
 }
