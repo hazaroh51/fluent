@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "last_updated": "2026-12-03",
-    "total_patterns_tracked": 91,
+    "last_updated": "2026-12-07",
+    "total_patterns_tracked": 92,
     "language": "German"
   },
   "error_patterns": {
@@ -1428,20 +1428,26 @@
       "subcategory": "singular_plural",
       "description": "",
       "severity": "minor",
-      "frequency": 1,
+      "frequency": 2,
       "mastery_level": 0,
       "difficulty_score": 0.3,
-      "last_seen": "2026-11-14",
-      "last_occurred": "2026-11-14",
-      "next_review": "2026-11-15",
+      "last_seen": "2026-12-07",
+      "last_occurred": "2026-12-07",
+      "next_review": "2026-12-08",
       "consecutive_correct": 0,
-      "consecutive_incorrect": 1,
+      "consecutive_incorrect": 2,
       "examples": [
         {
           "incorrect": "eine Fragen stellen",
           "correct": "eine Frage stellen",
           "context": "Review card 1 (2nd time)",
           "date": "2026-11-14"
+        },
+        {
+          "incorrect": "eine Fragen stellen",
+          "correct": "eine Frage stellen",
+          "context": "Chill vocab #3 (stellen now correct!)",
+          "date": "2026-12-07"
         }
       ],
       "notes": "Dativ dem Professor + structure correct."
@@ -1994,14 +2000,14 @@
       "subcategory": "keyboard",
       "description": "",
       "severity": "minor",
-      "frequency": 2,
+      "frequency": 3,
       "mastery_level": 0,
       "difficulty_score": 0.1,
-      "last_seen": "2026-11-26",
-      "last_occurred": "2026-11-26",
-      "next_review": "2026-11-27",
+      "last_seen": "2026-12-07",
+      "last_occurred": "2026-12-07",
+      "next_review": "2026-12-08",
       "consecutive_correct": 0,
-      "consecutive_incorrect": 2,
+      "consecutive_incorrect": 3,
       "examples": [
         {
           "incorrect": "erkleart",
@@ -2014,6 +2020,12 @@
           "correct": "Wohnheimplätze / Plätze / mögliche / genug",
           "context": "Grafikbeschreibung #1",
           "date": "2026-11-26"
+        },
+        {
+          "incorrect": "steandig",
+          "correct": "staendig / ständig",
+          "context": "Chill vocab #1",
+          "date": "2026-12-07"
         }
       ],
       "notes": ""
@@ -2207,14 +2219,14 @@
       "subcategory": "everyday_verbs",
       "description": "",
       "severity": "minor",
-      "frequency": 2,
+      "frequency": 3,
       "mastery_level": 0,
       "difficulty_score": 0.3,
-      "last_seen": "2026-12-03",
-      "last_occurred": "2026-12-03",
-      "next_review": "2026-12-04",
+      "last_seen": "2026-12-07",
+      "last_occurred": "2026-12-07",
+      "next_review": "2026-12-08",
       "consecutive_correct": 0,
-      "consecutive_incorrect": 2,
+      "consecutive_incorrect": 3,
       "examples": [
         {
           "incorrect": "Trenieren",
@@ -2227,6 +2239,12 @@
           "correct": "versuchen (ver + suchen)",
           "context": "Chill review #4 (later ✅)",
           "date": "2026-12-03"
+        },
+        {
+          "incorrect": "trenieren (3rd time) → fersuchen → versuchen",
+          "correct": "versuchen (ver- always written with v, sounds f)",
+          "context": "Chill vocab #9, #14, #20 — finally correct at #20",
+          "date": "2026-12-07"
         }
       ],
       "notes": ""
@@ -2394,6 +2412,29 @@
           "correct": "erreichen (goal) / ankommen (arrive)",
           "context": "Chill review #12 (later ✅)",
           "date": "2026-12-03"
+        }
+      ],
+      "notes": ""
+    },
+    "vocab_einsam": {
+      "category": "vocabulary",
+      "subcategory": "adjectives",
+      "description": "",
+      "severity": "minor",
+      "frequency": 1,
+      "mastery_level": 0,
+      "difficulty_score": 0.4,
+      "last_seen": "2026-12-07",
+      "last_occurred": "2026-12-07",
+      "next_review": "2026-12-08",
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 1,
+      "examples": [
+        {
+          "incorrect": "(not recalled even with hint)",
+          "correct": "einsam",
+          "context": "Chill vocab #13 (✅ at #16)",
+          "date": "2026-12-07"
         }
       ],
       "notes": ""

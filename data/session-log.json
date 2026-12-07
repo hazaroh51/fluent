@@ -2,7 +2,7 @@
   "metadata": {
     "language": "German",
     "learner_name": "Hazar",
-    "total_sessions": 24
+    "total_sessions": 25
   },
   "sessions": [
     {
@@ -945,6 +945,42 @@
       ],
       "notes": "Review on 12-03 interrupted after card 14 (learner asked about adding own words). Saved retroactively on 12-05. Learner noticed repetition of steigen/sinken — explained SR logic.",
       "achievements_earned": [],
+      "streak_day": 1
+    },
+    {
+      "session_id": "session-025",
+      "date": "2026-12-07",
+      "duration_minutes": 20,
+      "skills_practiced": [
+        "vocabulary"
+      ],
+      "command_used": "/fluent-review",
+      "exercises_completed": 20,
+      "accuracy": 0.8,
+      "score_breakdown": {
+        "vocabulary": 0.8
+      },
+      "topics_covered": [
+        "chill_flashcards",
+        "vocab_review",
+        "nouns_and_verbs"
+      ],
+      "breakthroughs": [
+        "versuchen finally correct after 3 sessions of 'trainieren'",
+        "eine Frage stellen — verb now correct (only plural slip)",
+        "erhalten produced without hint",
+        "einsam recalled on second try"
+      ],
+      "focus_next_session": [
+        "versuchen (keep reinforcing)",
+        "eine Frage (singular)",
+        "einsam",
+        "ständig (ae order)"
+      ],
+      "notes": "Chill vocab review (nouns + verbs), 4-day gap (last 12-03). Learner asks for hints frequently — hint-assisted recall counts as quality 3. 16/20 incl. hints.",
+      "achievements_earned": [
+        "trainieren_defeated"
+      ],
       "streak_day": 1
     }
   ],
