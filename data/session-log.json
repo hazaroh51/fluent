@@ -2,7 +2,7 @@
   "metadata": {
     "language": "German",
     "learner_name": "Hazar",
-    "total_sessions": 26
+    "total_sessions": 27
   },
   "sessions": [
     {
@@ -1001,6 +1001,39 @@
       "achievements_earned": [
         "first_own_words"
       ],
+      "streak_day": 1
+    },
+    {
+      "session_id": "session-027",
+      "date": "2026-12-07",
+      "duration_minutes": 20,
+      "skills_practiced": [
+        "vocabulary"
+      ],
+      "command_used": "/fluent-review",
+      "exercises_completed": 20,
+      "accuracy": 0.75,
+      "score_breakdown": {
+        "vocabulary": 0.75
+      },
+      "topics_covered": [
+        "chill_flashcards",
+        "learner_added_words",
+        "word_formation_suffixes"
+      ],
+      "breakthroughs": [
+        "All 4 learner-added words practiced (Brühe without hint, Pilz with article)",
+        "die Ursache, die Zulassung with articles, no hint",
+        "anfangen/aufhören both correct",
+        "Learner tried guesses before hints more often"
+      ],
+      "focus_next_session": [
+        "geduldig (TR→DE)",
+        "verbessern",
+        "noun/verb/adjective forms (Vergleich/vergleichen, Sucht/süchtig)"
+      ],
+      "notes": "Chill round 3 with learner's own words included early. 15/20 incl. hints.",
+      "achievements_earned": [],
       "streak_day": 1
     }
   ],

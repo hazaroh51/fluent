@@ -1,7 +1,7 @@
 {
   "metadata": {
     "last_updated": "2026-12-07",
-    "total_patterns_tracked": 92,
+    "total_patterns_tracked": 96,
     "language": "German"
   },
   "error_patterns": {
@@ -2434,6 +2434,98 @@
           "incorrect": "(not recalled even with hint)",
           "correct": "einsam",
           "context": "Chill vocab #13 (✅ at #16)",
+          "date": "2026-12-07"
+        }
+      ],
+      "notes": ""
+    },
+    "noun_vs_verb_form": {
+      "category": "vocabulary",
+      "subcategory": "word_formation",
+      "description": "",
+      "severity": "minor",
+      "frequency": 1,
+      "mastery_level": 0,
+      "difficulty_score": 0.4,
+      "last_seen": "2026-12-07",
+      "last_occurred": "2026-12-07",
+      "next_review": "2026-12-08",
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 1,
+      "examples": [
+        {
+          "incorrect": "vergleich (verb) / bestanden (infinitive) / dakik (noun) / bağımlılık (adj)",
+          "correct": "vergleichen / bestehen / die Pünktlichkeit / süchtig",
+          "context": "Chill #2, #10, #11, #13 — gives the related form instead of the asked one",
+          "date": "2026-12-07"
+        }
+      ],
+      "notes": "Taught suffixes: -en (verb), -keit/-heit (noun, -lik), -ig (adj)."
+    },
+    "verb_verbessern": {
+      "category": "vocabulary",
+      "subcategory": "verbs",
+      "description": "",
+      "severity": "minor",
+      "frequency": 1,
+      "mastery_level": 0,
+      "difficulty_score": 0.4,
+      "last_seen": "2026-12-07",
+      "last_occurred": "2026-12-07",
+      "next_review": "2026-12-08",
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 1,
+      "examples": [
+        {
+          "incorrect": "onaylamak",
+          "correct": "verbessern = iyileştirmek (✅ on re-ask)",
+          "context": "Chill #9",
+          "date": "2026-12-07"
+        }
+      ],
+      "notes": ""
+    },
+    "user_geduldig": {
+      "category": "vocabulary",
+      "subcategory": "learner_added",
+      "description": "",
+      "severity": "minor",
+      "frequency": 1,
+      "mastery_level": 0,
+      "difficulty_score": 0.3,
+      "last_seen": "2026-12-07",
+      "last_occurred": "2026-12-07",
+      "next_review": "2026-12-08",
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 1,
+      "examples": [
+        {
+          "incorrect": "(not recalled TR→DE)",
+          "correct": "geduldig",
+          "context": "Chill #16 (hint: Geduld + -ig)",
+          "date": "2026-12-07"
+        }
+      ],
+      "notes": ""
+    },
+    "user_der_pilz_spelling": {
+      "category": "spelling",
+      "subcategory": "learner_added",
+      "description": "",
+      "severity": "minor",
+      "frequency": 1,
+      "mastery_level": 0,
+      "difficulty_score": 0.2,
+      "last_seen": "2026-12-07",
+      "last_occurred": "2026-12-07",
+      "next_review": "2026-12-08",
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 1,
+      "examples": [
+        {
+          "incorrect": "der Piltz",
+          "correct": "der Pilz",
+          "context": "Chill #18",
           "date": "2026-12-07"
         }
       ],
