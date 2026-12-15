@@ -2,7 +2,7 @@
   "metadata": {
     "algorithm": "SM-2",
     "last_updated": "2026-12-15",
-    "total_items_tracked": 229,
+    "total_items_tracked": 238,
     "language": "German"
   },
   "review_queue": {
@@ -188,13 +188,11 @@
       "pverb_sich_freuen_auf_ueber",
       "verb_bekommen",
       "verb_erreichen",
-      "new_der_vermieter",
       "new_die_nebenkosten",
       "new_braten",
       "new_beantragen",
       "new_die_anmeldung",
       "new_das_gewuerz",
-      "new_betonen",
       "new_anmeldung_spelling",
       "new_meldebescheinigung",
       "rule_nehmen_vs_bekommen",
@@ -203,7 +201,16 @@
       "erst_wenn_structure",
       "nehmen_vs_bekommen",
       "comma_before_dass_position",
-      "aux_conjugation_perfekt"
+      "aux_conjugation_perfekt",
+      "new_die_kaution",
+      "new_schneiden",
+      "new_die_zwiebel",
+      "new_aufraeumen",
+      "new_das_formular",
+      "new_die_behoerde",
+      "new_behandeln",
+      "rule_ei_vs_ie_sound",
+      "new_formular_spelling"
     ],
     "this_week": [
       "nvv_entscheidung_treffen",
@@ -224,7 +231,9 @@
       "verb_umziehen",
       "user_der_pilz",
       "user_die_bruehe",
-      "user_der_teig"
+      "user_der_teig",
+      "new_der_vermieter",
+      "new_betonen"
     ],
     "later": [
       "vocab_sich_bewerben",
@@ -870,12 +879,12 @@
       "repetitions": 0,
       "easiness_factor": 1.3,
       "consecutive_correct": 0,
-      "consecutive_incorrect": 1,
+      "consecutive_incorrect": 2,
       "last_reviewed": "2026-12-15",
       "last_quality": 2,
       "mastery_level": 0,
-      "total_reviews": 6,
-      "priority": "medium",
+      "total_reviews": 7,
+      "priority": "high",
       "review_history": [
         {
           "date": "2026-11-14",
@@ -900,6 +909,11 @@
         {
           "date": "2026-12-03",
           "quality": 3,
+          "score": 0
+        },
+        {
+          "date": "2026-12-15",
+          "quality": 2,
           "score": 0
         },
         {
@@ -4593,13 +4607,13 @@
       "due_date": "2026-12-16",
       "interval_days": 1,
       "repetitions": 0,
-      "easiness_factor": 1.36,
+      "easiness_factor": 1.3,
       "consecutive_correct": 0,
-      "consecutive_incorrect": 1,
+      "consecutive_incorrect": 2,
       "last_reviewed": "2026-12-15",
-      "last_quality": 1,
+      "last_quality": 0,
       "mastery_level": 0,
-      "total_reviews": 4,
+      "total_reviews": 5,
       "priority": "high",
       "review_history": [
         {
@@ -4620,6 +4634,11 @@
         {
           "date": "2026-12-15",
           "quality": 1,
+          "score": 0
+        },
+        {
+          "date": "2026-12-15",
+          "quality": 0,
           "score": 0
         }
       ]
@@ -4983,13 +5002,13 @@
       "due_date": "2026-12-16",
       "interval_days": 1,
       "repetitions": 0,
-      "easiness_factor": 1.5,
+      "easiness_factor": 1.3,
       "consecutive_correct": 0,
-      "consecutive_incorrect": 1,
+      "consecutive_incorrect": 2,
       "last_reviewed": "2026-12-15",
       "last_quality": 1,
       "mastery_level": 0,
-      "total_reviews": 3,
+      "total_reviews": 4,
       "priority": "high",
       "review_history": [
         {
@@ -5000,6 +5019,11 @@
         {
           "date": "2026-12-03",
           "quality": 3,
+          "score": 0
+        },
+        {
+          "date": "2026-12-15",
+          "quality": 1,
           "score": 0
         },
         {
@@ -5707,18 +5731,23 @@
       "due_date": "2026-12-16",
       "interval_days": 1,
       "repetitions": 0,
-      "easiness_factor": 1.96,
+      "easiness_factor": 1.64,
       "consecutive_correct": 0,
-      "consecutive_incorrect": 1,
+      "consecutive_incorrect": 2,
       "last_reviewed": "2026-12-15",
-      "last_quality": 1,
+      "last_quality": 2,
       "mastery_level": 0,
-      "total_reviews": 1,
+      "total_reviews": 2,
       "priority": "high",
       "review_history": [
         {
           "date": "2026-12-15",
           "quality": 1,
+          "score": 0
+        },
+        {
+          "date": "2026-12-15",
+          "quality": 2,
           "score": 0
         }
       ]
@@ -6591,21 +6620,26 @@
       "category": "housing",
       "difficulty": "B1",
       "created_date": "2026-12-15",
-      "due_date": "2026-12-16",
-      "interval_days": 1,
-      "repetitions": 1,
-      "easiness_factor": 2.5,
-      "consecutive_correct": 1,
+      "due_date": "2026-12-21",
+      "interval_days": 6,
+      "repetitions": 2,
+      "easiness_factor": 2.6,
+      "consecutive_correct": 2,
       "consecutive_incorrect": 0,
       "last_reviewed": "2026-12-15",
-      "last_quality": 4,
-      "mastery_level": 0,
-      "total_reviews": 1,
+      "last_quality": 5,
+      "mastery_level": 1,
+      "total_reviews": 2,
       "priority": "medium",
       "review_history": [
         {
           "date": "2026-12-15",
           "quality": 4,
+          "score": 0
+        },
+        {
+          "date": "2026-12-15",
+          "quality": 5,
           "score": 0
         }
       ]
@@ -6739,21 +6773,26 @@
       "category": "academic_verbs",
       "difficulty": "B2",
       "created_date": "2026-12-15",
-      "due_date": "2026-12-16",
-      "interval_days": 1,
-      "repetitions": 1,
-      "easiness_factor": 2.5,
-      "consecutive_correct": 1,
+      "due_date": "2026-12-21",
+      "interval_days": 6,
+      "repetitions": 2,
+      "easiness_factor": 2.6,
+      "consecutive_correct": 2,
       "consecutive_incorrect": 0,
       "last_reviewed": "2026-12-15",
-      "last_quality": 4,
-      "mastery_level": 0,
-      "total_reviews": 1,
+      "last_quality": 5,
+      "mastery_level": 1,
+      "total_reviews": 2,
       "priority": "high",
       "review_history": [
         {
           "date": "2026-12-15",
           "quality": 4,
+          "score": 0
+        },
+        {
+          "date": "2026-12-15",
+          "quality": 5,
           "score": 0
         }
       ]
@@ -6924,6 +6963,186 @@
       "content": "Ich bin … umgezogen, haben den Vermieter kennengelert (3rd part missing)",
       "answer": "Ich bin … umgezogen, habe den Vermieter kennengelernt und die Anmeldung beantragt",
       "category": "grammar",
+      "difficulty": "",
+      "created_date": "2026-12-15",
+      "due_date": "2026-12-16",
+      "interval_days": 1,
+      "repetitions": 0,
+      "easiness_factor": 2.5,
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 1,
+      "last_reviewed": "2026-12-15",
+      "last_quality": 2,
+      "mastery_level": 0,
+      "total_reviews": 0,
+      "priority": "high"
+    },
+    "new_die_kaution": {
+      "id": "new_die_kaution",
+      "type": "vocabulary",
+      "content": "die Kaution",
+      "answer": "depozito",
+      "category": "housing",
+      "difficulty": "B1",
+      "created_date": "2026-12-15",
+      "due_date": "2026-12-16",
+      "interval_days": 1,
+      "repetitions": 0,
+      "easiness_factor": 2.5,
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 0,
+      "last_reviewed": "2026-12-15",
+      "last_quality": 4,
+      "mastery_level": 0,
+      "total_reviews": 0,
+      "priority": "medium"
+    },
+    "new_schneiden": {
+      "id": "new_schneiden",
+      "type": "vocabulary",
+      "content": "schneiden (hat geschnitten)",
+      "answer": "kesmek",
+      "category": "kitchen",
+      "difficulty": "A2",
+      "created_date": "2026-12-15",
+      "due_date": "2026-12-16",
+      "interval_days": 1,
+      "repetitions": 0,
+      "easiness_factor": 2.5,
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 0,
+      "last_reviewed": "2026-12-15",
+      "last_quality": 4,
+      "mastery_level": 0,
+      "total_reviews": 0,
+      "priority": "medium"
+    },
+    "new_die_zwiebel": {
+      "id": "new_die_zwiebel",
+      "type": "vocabulary",
+      "content": "die Zwiebel, die Zwiebeln",
+      "answer": "soğan",
+      "category": "kitchen",
+      "difficulty": "A2",
+      "created_date": "2026-12-15",
+      "due_date": "2026-12-16",
+      "interval_days": 1,
+      "repetitions": 0,
+      "easiness_factor": 2.5,
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 0,
+      "last_reviewed": "2026-12-15",
+      "last_quality": 5,
+      "mastery_level": 0,
+      "total_reviews": 0,
+      "priority": "low"
+    },
+    "new_aufraeumen": {
+      "id": "new_aufraeumen",
+      "type": "vocabulary",
+      "content": "aufräumen (räumt … auf, hat aufgeräumt) vs putzen",
+      "answer": "toplamak, düzenlemek (vs temizlemek)",
+      "category": "home",
+      "difficulty": "A2",
+      "created_date": "2026-12-15",
+      "due_date": "2026-12-16",
+      "interval_days": 1,
+      "repetitions": 0,
+      "easiness_factor": 2.5,
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 0,
+      "last_reviewed": "2026-12-15",
+      "last_quality": 5,
+      "mastery_level": 0,
+      "total_reviews": 0,
+      "priority": "medium"
+    },
+    "new_das_formular": {
+      "id": "new_das_formular",
+      "type": "vocabulary",
+      "content": "das Formular / ein Formular ausfüllen",
+      "answer": "form / form doldurmak",
+      "category": "official",
+      "difficulty": "A2",
+      "created_date": "2026-12-15",
+      "due_date": "2026-12-16",
+      "interval_days": 1,
+      "repetitions": 0,
+      "easiness_factor": 2.5,
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 0,
+      "last_reviewed": "2026-12-15",
+      "last_quality": 4,
+      "mastery_level": 0,
+      "total_reviews": 0,
+      "priority": "medium"
+    },
+    "new_die_behoerde": {
+      "id": "new_die_behoerde",
+      "type": "vocabulary",
+      "content": "die Behörde (Bürgeramt, Ausländerbehörde, Finanzamt)",
+      "answer": "resmi daire, kurum",
+      "category": "official",
+      "difficulty": "B1",
+      "created_date": "2026-12-15",
+      "due_date": "2026-12-16",
+      "interval_days": 1,
+      "repetitions": 0,
+      "easiness_factor": 2.5,
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 0,
+      "last_reviewed": "2026-12-15",
+      "last_quality": 5,
+      "mastery_level": 0,
+      "total_reviews": 0,
+      "priority": "medium"
+    },
+    "new_behandeln": {
+      "id": "new_behandeln",
+      "type": "vocabulary",
+      "content": "behandeln (hat behandelt) — Der Text behandelt … / Der Arzt behandelt …",
+      "answer": "ele almak / tedavi etmek",
+      "category": "academic_verbs",
+      "difficulty": "B1",
+      "created_date": "2026-12-15",
+      "due_date": "2026-12-16",
+      "interval_days": 1,
+      "repetitions": 0,
+      "easiness_factor": 2.5,
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 0,
+      "last_reviewed": "2026-12-15",
+      "last_quality": 4,
+      "mastery_level": 0,
+      "total_reviews": 0,
+      "priority": "high"
+    },
+    "rule_ei_vs_ie_sound": {
+      "id": "rule_ei_vs_ie_sound",
+      "type": "grammar_rule",
+      "content": "ei = 'ay' (steigen, schneiden, Ei) / ie = long 'ii' (gestiegen, Zwiebel, Bier)",
+      "answer": "ay sesi → ei, uzun ii sesi → ie",
+      "category": "orthography",
+      "difficulty": "A1",
+      "created_date": "2026-12-15",
+      "due_date": "2026-12-16",
+      "interval_days": 1,
+      "repetitions": 0,
+      "easiness_factor": 2.5,
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 0,
+      "last_reviewed": "2026-12-15",
+      "last_quality": 2,
+      "mastery_level": 0,
+      "total_reviews": 0,
+      "priority": "high"
+    },
+    "new_formular_spelling": {
+      "id": "new_formular_spelling",
+      "type": "error_pattern",
+      "content": "das Formula",
+      "answer": "das Formular",
+      "category": "spelling",
       "difficulty": "",
       "created_date": "2026-12-15",
       "due_date": "2026-12-16",

@@ -1,7 +1,7 @@
 {
   "metadata": {
     "last_updated": "2026-12-15",
-    "total_patterns_tracked": 106,
+    "total_patterns_tracked": 107,
     "language": "German"
   },
   "error_patterns": {
@@ -1601,21 +1601,15 @@
       "subcategory": "perfekt",
       "description": "",
       "severity": "moderate",
-      "frequency": 7,
+      "frequency": 8,
       "mastery_level": 0,
       "difficulty_score": 0.5,
       "last_seen": "2026-12-15",
       "last_occurred": "2026-12-15",
       "next_review": "2026-12-16",
       "consecutive_correct": 0,
-      "consecutive_incorrect": 7,
+      "consecutive_incorrect": 8,
       "examples": [
-        {
-          "incorrect": "gesteigt / gesinkt",
-          "correct": "gestiegen / gesunken",
-          "context": "Grafikbeschreibung #1 (same error as earlier today)",
-          "date": "2026-11-26"
-        },
         {
           "incorrect": "ergehalt / gesungen (for gesunken) / gesteigt",
           "correct": "erhalten / gesunken / gestiegen",
@@ -1639,9 +1633,15 @@
           "correct": "gestiegen / gesunken",
           "context": "Review 12-15 #4 — gestiegen still not stable (6th miss); gesunken ok on retype",
           "date": "2026-12-15"
+        },
+        {
+          "incorrect": "gesteigen (×3 today, also 'ge steig en', phonetic 'geştiigen')",
+          "correct": "gestiegen",
+          "context": "Chill round 6 #2, #20",
+          "date": "2026-12-15"
         }
       ],
-      "notes": "Story mnemonic: 'İE!' 😱 for gestiegen, 'Uuu' 😔 for gesunken."
+      "notes": "Root cause: ei vs ie spelling. Taught sound rule: 'ay' → ei, long 'ii' → ie. Learner applied it correctly to schneiden and Zwiebel, but not to gestiegen (habit). Start next session with gestiegen."
     },
     "missing_finite_verb": {
       "category": "grammar",
@@ -1735,14 +1735,14 @@
       "subcategory": "word_formation",
       "description": "",
       "severity": "moderate",
-      "frequency": 4,
+      "frequency": 5,
       "mastery_level": 0,
       "difficulty_score": 0.5,
       "last_seen": "2026-12-15",
       "last_occurred": "2026-12-15",
       "next_review": "2026-12-16",
       "consecutive_correct": 0,
-      "consecutive_incorrect": 4,
+      "consecutive_incorrect": 5,
       "examples": [
         {
           "incorrect": "abschlussen",
@@ -1766,6 +1766,12 @@
           "incorrect": "hat sein Studium geschlossen (2nd time ab- missing)",
           "correct": "abgeschlossen",
           "context": "Review 12-15 #1 — mnemonic: AB-schluss / AB-itur / AB-schließen",
+          "date": "2026-12-15"
+        },
+        {
+          "incorrect": "abschlossen",
+          "correct": "abschließen / abgeschlossen",
+          "context": "Chill round 6 #6 (ab- now remembered)",
           "date": "2026-12-15"
         }
       ],
@@ -2727,19 +2733,25 @@
       "subcategory": "prepositional_verbs",
       "description": "",
       "severity": "minor",
-      "frequency": 1,
+      "frequency": 2,
       "mastery_level": 0,
       "difficulty_score": 0.4,
       "last_seen": "2026-12-15",
       "last_occurred": "2026-12-15",
       "next_review": "2026-12-16",
       "consecutive_correct": 0,
-      "consecutive_incorrect": 1,
+      "consecutive_incorrect": 2,
       "examples": [
         {
           "incorrect": "(could not find)",
           "correct": "sich freuen auf (future)",
           "context": "Review 12-15 #17",
+          "date": "2026-12-15"
+        },
+        {
+          "incorrect": "memnun olmak",
+          "correct": "sich freuen auf = dört gözle beklemek",
+          "context": "Chill round 6 #9",
           "date": "2026-12-15"
         }
       ],
@@ -2786,6 +2798,29 @@
           "incorrect": "Ich bin … umgezogen, haben den Vermieter kennengelert (3rd part missing)",
           "correct": "Ich bin … umgezogen, habe den Vermieter kennengelernt und die Anmeldung beantragt",
           "context": "Review 12-15 #20",
+          "date": "2026-12-15"
+        }
+      ],
+      "notes": ""
+    },
+    "new_formular_spelling": {
+      "category": "spelling",
+      "subcategory": "new_words",
+      "description": "",
+      "severity": "minor",
+      "frequency": 1,
+      "mastery_level": 0,
+      "difficulty_score": 0.2,
+      "last_seen": "2026-12-15",
+      "last_occurred": "2026-12-15",
+      "next_review": "2026-12-16",
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 1,
+      "examples": [
+        {
+          "incorrect": "das Formula",
+          "correct": "das Formular",
+          "context": "Chill round 6 #16",
           "date": "2026-12-15"
         }
       ],

@@ -2,7 +2,7 @@
   "metadata": {
     "language": "German",
     "learner_name": "Hazar",
-    "total_sessions": 30
+    "total_sessions": 31
   },
   "sessions": [
     {
@@ -1148,6 +1148,43 @@
         "nehmen vs bekommen"
       ],
       "notes": "Normal review after chill round 5 (learner requested). 14/20 ≥7, avg ≈ 7.4. Strong on Konj. II, comma rules, prep-verbs; weak on Ablaut Partizipien and Passiv plural (regression).",
+      "achievements_earned": [],
+      "streak_day": 1
+    },
+    {
+      "session_id": "session-031",
+      "date": "2026-12-15",
+      "duration_minutes": 25,
+      "skills_practiced": [
+        "vocabulary"
+      ],
+      "command_used": "/fluent-vocab",
+      "exercises_completed": 20,
+      "accuracy": 0.75,
+      "score_breakdown": {
+        "vocabulary": 0.75
+      },
+      "topics_covered": [
+        "chill_flashcards",
+        "new_words_mixed",
+        "kitchen",
+        "housing",
+        "official",
+        "ei_ie_spelling"
+      ],
+      "breakthroughs": [
+        "All 7 new words guessed/understood; Kaution, Zwiebel, Behörde, schneiden recalled with articles/spelling",
+        "Applied ei/ie sound rule correctly to schneiden and Zwiebel",
+        "behandeln: both meanings recalled",
+        "betonen correct (and distinguished from Ruf)"
+      ],
+      "focus_next_session": [
+        "START with gestiegen (ei/ie)",
+        "abschließen mastar",
+        "sich freuen auf",
+        "das Formular"
+      ],
+      "notes": "Chill round 6. 15/20. Discovered root cause of the gestiegen problem: ei/ie spelling confusion → taught pronunciation rule. Learner joked with phonetic Turkish spelling ('ge şt ii gen') — kept chill, didn't push further.",
       "achievements_earned": [],
       "streak_day": 1
     }
