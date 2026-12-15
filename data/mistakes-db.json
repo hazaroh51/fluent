@@ -1,7 +1,7 @@
 {
   "metadata": {
     "last_updated": "2026-12-15",
-    "total_patterns_tracked": 98,
+    "total_patterns_tracked": 100,
     "language": "German"
   },
   "error_patterns": {
@@ -2450,14 +2450,14 @@
       "subcategory": "word_formation",
       "description": "",
       "severity": "minor",
-      "frequency": 2,
+      "frequency": 3,
       "mastery_level": 0,
       "difficulty_score": 0.4,
       "last_seen": "2026-12-15",
       "last_occurred": "2026-12-15",
       "next_review": "2026-12-16",
       "consecutive_correct": 0,
-      "consecutive_incorrect": 2,
+      "consecutive_incorrect": 3,
       "examples": [
         {
           "incorrect": "vergleich (verb) / bestanden (infinitive) / dakik (noun) / bağımlılık (adj)",
@@ -2469,6 +2469,12 @@
           "incorrect": "dakik / verbesser",
           "correct": "dakiklik (Pünktlichkeit) / verbessern",
           "context": "Chill round 4 #15, #16",
+          "date": "2026-12-15"
+        },
+        {
+          "incorrect": "beantragen = başvuru formu",
+          "correct": "beantragen (verb) / der Antrag (noun = form)",
+          "context": "Chill round 5",
           "date": "2026-12-15"
         }
       ],
@@ -2584,6 +2590,52 @@
           "incorrect": "tanışmak",
           "correct": "…ile ilgilenmek (✅ on re-ask)",
           "context": "Chill round 4 #17",
+          "date": "2026-12-15"
+        }
+      ],
+      "notes": ""
+    },
+    "new_betonen": {
+      "category": "vocabulary",
+      "subcategory": "academic_verbs",
+      "description": "",
+      "severity": "minor",
+      "frequency": 1,
+      "mastery_level": 0,
+      "difficulty_score": 0.4,
+      "last_seen": "2026-12-15",
+      "last_occurred": "2026-12-15",
+      "next_review": "2026-12-16",
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 1,
+      "examples": [
+        {
+          "incorrect": "duyuru",
+          "correct": "betonen = vurgulamak (✅ on re-ask)",
+          "context": "Chill round 5 new word",
+          "date": "2026-12-15"
+        }
+      ],
+      "notes": ""
+    },
+    "new_anmeldung_spelling": {
+      "category": "spelling",
+      "subcategory": "new_words",
+      "description": "",
+      "severity": "minor",
+      "frequency": 1,
+      "mastery_level": 0,
+      "difficulty_score": 0.3,
+      "last_seen": "2026-12-15",
+      "last_occurred": "2026-12-15",
+      "next_review": "2026-12-16",
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 1,
+      "examples": [
+        {
+          "incorrect": "anlemdung (no article)",
+          "correct": "die Anmeldung",
+          "context": "Chill round 5",
           "date": "2026-12-15"
         }
       ],

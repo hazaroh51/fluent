@@ -2,7 +2,7 @@
   "metadata": {
     "language": "German",
     "learner_name": "Hazar",
-    "total_sessions": 28
+    "total_sessions": 29
   },
   "sessions": [
     {
@@ -1066,6 +1066,44 @@
       ],
       "notes": "Chill round 4 after 8-day gap (container was replaced; all data intact on main). 13/20 incl. hints.",
       "achievements_earned": [],
+      "streak_day": 1
+    },
+    {
+      "session_id": "session-029",
+      "date": "2026-12-15",
+      "duration_minutes": 20,
+      "skills_practiced": [
+        "vocabulary"
+      ],
+      "command_used": "/fluent-vocab",
+      "exercises_completed": 20,
+      "accuracy": 0.85,
+      "score_breakdown": {
+        "vocabulary": 0.85
+      },
+      "topics_covered": [
+        "chill_flashcards",
+        "new_words_mixed",
+        "housing",
+        "official_matters",
+        "kitchen",
+        "academic_verbs"
+      ],
+      "breakthroughs": [
+        "First chill round with ~40% new words — 6 of 7 new words guessed correctly from context/word parts",
+        "staendig typed with correct ae order for the first time",
+        "erreichen and verbessern correct without hint"
+      ],
+      "focus_next_session": [
+        "betonen",
+        "beantragen vs der Antrag",
+        "die Anmeldung (spelling + article)",
+        "braten (v/b typo)"
+      ],
+      "notes": "New chill format (~60% review / ~40% new). New words from housing/official/kitchen/academic. 17/20.",
+      "achievements_earned": [
+        "ae_typing_fixed"
+      ],
       "streak_day": 1
     }
   ],
