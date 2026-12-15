@@ -2,7 +2,7 @@
   "metadata": {
     "language": "German",
     "learner_name": "Hazar",
-    "total_sessions": 27
+    "total_sessions": 28
   },
   "sessions": [
     {
@@ -1033,6 +1033,38 @@
         "noun/verb/adjective forms (Vergleich/vergleichen, Sucht/süchtig)"
       ],
       "notes": "Chill round 3 with learner's own words included early. 15/20 incl. hints.",
+      "achievements_earned": [],
+      "streak_day": 1
+    },
+    {
+      "session_id": "session-028",
+      "date": "2026-12-15",
+      "duration_minutes": 20,
+      "skills_practiced": [
+        "vocabulary"
+      ],
+      "command_used": "/fluent-review",
+      "exercises_completed": 20,
+      "accuracy": 0.65,
+      "score_breakdown": {
+        "vocabulary": 0.65
+      },
+      "topics_covered": [
+        "chill_flashcards",
+        "vocab_review",
+        "learner_added_words"
+      ],
+      "breakthroughs": [
+        "8-day gap yet versuchen, bekommen, einsam, der Stau, der Teig, der Pilz recalled with no hint",
+        "All 4 learner-added words recalled"
+      ],
+      "focus_next_session": [
+        "erreichen",
+        "ständig (ae typing)",
+        "sich kümmern um",
+        "-keit nouns / verb -n ending"
+      ],
+      "notes": "Chill round 4 after 8-day gap (container was replaced; all data intact on main). 13/20 incl. hints.",
       "achievements_earned": [],
       "streak_day": 1
     }
