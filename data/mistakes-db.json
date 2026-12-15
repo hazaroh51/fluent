@@ -1,7 +1,7 @@
 {
   "metadata": {
     "last_updated": "2026-12-15",
-    "total_patterns_tracked": 100,
+    "total_patterns_tracked": 106,
     "language": "German"
   },
   "error_patterns": {
@@ -1601,21 +1601,15 @@
       "subcategory": "perfekt",
       "description": "",
       "severity": "moderate",
-      "frequency": 6,
+      "frequency": 7,
       "mastery_level": 0,
       "difficulty_score": 0.5,
-      "last_seen": "2026-12-03",
-      "last_occurred": "2026-12-03",
-      "next_review": "2026-12-04",
+      "last_seen": "2026-12-15",
+      "last_occurred": "2026-12-15",
+      "next_review": "2026-12-16",
       "consecutive_correct": 0,
-      "consecutive_incorrect": 6,
+      "consecutive_incorrect": 7,
       "examples": [
-        {
-          "incorrect": "sind gesteigt / ist gesinkt",
-          "correct": "sind gestiegen / ist gesunken",
-          "context": "Verb review card 2 (auxiliaries sind/ist correct!)",
-          "date": "2026-11-26"
-        },
         {
           "incorrect": "gesteigt / gesinkt",
           "correct": "gestiegen / gesunken",
@@ -1639,9 +1633,15 @@
           "correct": "sind gestiegen",
           "context": "Review 12-03 card 4",
           "date": "2026-12-03"
+        },
+        {
+          "incorrect": "ist gesteigen / sind gestunken → gesteigen / gesunken → gestlegen",
+          "correct": "gestiegen / gesunken",
+          "context": "Review 12-15 #4 — gestiegen still not stable (6th miss); gesunken ok on retype",
+          "date": "2026-12-15"
         }
       ],
-      "notes": "Taught 3-form chant (steigen–stieg–gestiegen) and E/I swap visual."
+      "notes": "Story mnemonic: 'İE!' 😱 for gestiegen, 'Uuu' 😔 for gesunken."
     },
     "missing_finite_verb": {
       "category": "grammar",
@@ -1694,14 +1694,14 @@
       "subcategory": "perfekt",
       "description": "",
       "severity": "moderate",
-      "frequency": 3,
+      "frequency": 4,
       "mastery_level": 0,
       "difficulty_score": 0.4,
-      "last_seen": "2026-12-01",
-      "last_occurred": "2026-12-01",
-      "next_review": "2026-12-02",
+      "last_seen": "2026-12-15",
+      "last_occurred": "2026-12-15",
+      "next_review": "2026-12-16",
       "consecutive_correct": 0,
-      "consecutive_incorrect": 3,
+      "consecutive_incorrect": 4,
       "examples": [
         {
           "incorrect": "stellt (for Perfekt)",
@@ -1720,6 +1720,12 @@
           "correct": "gestellt (like gemacht/gelernt)",
           "context": "Review card 4",
           "date": "2026-12-01"
+        },
+        {
+          "incorrect": "eine gute Frage stellt / ein gute Frage",
+          "correct": "eine gute Frage gestellt",
+          "context": "Review 12-15 #5 (stellen chosen correctly!)",
+          "date": "2026-12-15"
         }
       ],
       "notes": ""
@@ -1729,14 +1735,14 @@
       "subcategory": "word_formation",
       "description": "",
       "severity": "moderate",
-      "frequency": 3,
+      "frequency": 4,
       "mastery_level": 0,
       "difficulty_score": 0.5,
-      "last_seen": "2026-12-03",
-      "last_occurred": "2026-12-03",
-      "next_review": "2026-12-04",
+      "last_seen": "2026-12-15",
+      "last_occurred": "2026-12-15",
+      "next_review": "2026-12-16",
       "consecutive_correct": 0,
-      "consecutive_incorrect": 3,
+      "consecutive_incorrect": 4,
       "examples": [
         {
           "incorrect": "abschlussen",
@@ -1755,6 +1761,12 @@
           "correct": "abgeschlossen",
           "context": "Review 12-03 card 3 (vowel o correct, prefix missing)",
           "date": "2026-12-03"
+        },
+        {
+          "incorrect": "hat sein Studium geschlossen (2nd time ab- missing)",
+          "correct": "abgeschlossen",
+          "context": "Review 12-15 #1 — mnemonic: AB-schluss / AB-itur / AB-schließen",
+          "date": "2026-12-15"
         }
       ],
       "notes": ""
@@ -2636,6 +2648,144 @@
           "incorrect": "anlemdung (no article)",
           "correct": "die Anmeldung",
           "context": "Chill round 5",
+          "date": "2026-12-15"
+        }
+      ],
+      "notes": ""
+    },
+    "erst_wenn_structure": {
+      "category": "grammar",
+      "subcategory": "word_order",
+      "description": "",
+      "severity": "critical",
+      "frequency": 1,
+      "mastery_level": 0,
+      "difficulty_score": 0.6,
+      "last_seen": "2026-12-15",
+      "last_occurred": "2026-12-15",
+      "next_review": "2026-12-16",
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 1,
+      "examples": [
+        {
+          "incorrect": "Erst wenn, kann man Deutsch lernt, Kann Man in der Deutschland …",
+          "correct": "Erst wenn man Deutsch lernt, kann man in Deutschland …",
+          "context": "Review 12-15 #6",
+          "date": "2026-12-15"
+        }
+      ],
+      "notes": ""
+    },
+    "nehmen_vs_bekommen": {
+      "category": "vocabulary",
+      "subcategory": "verb_choice",
+      "description": "",
+      "severity": "moderate",
+      "frequency": 1,
+      "mastery_level": 0,
+      "difficulty_score": 0.4,
+      "last_seen": "2026-12-15",
+      "last_occurred": "2026-12-15",
+      "next_review": "2026-12-16",
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 1,
+      "examples": [
+        {
+          "incorrect": "meine Meldebescheinigung genohmen",
+          "correct": "bekommen / erhalten (receive) vs nehmen (take)",
+          "context": "Review 12-15 #7",
+          "date": "2026-12-15"
+        }
+      ],
+      "notes": ""
+    },
+    "rule_passiv_plural_werden": {
+      "category": "grammar",
+      "subcategory": "passiv",
+      "description": "",
+      "severity": "critical",
+      "frequency": 1,
+      "mastery_level": 0,
+      "difficulty_score": 0.6,
+      "last_seen": "2026-12-15",
+      "last_occurred": "2026-12-15",
+      "next_review": "2026-12-16",
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 1,
+      "examples": [
+        {
+          "incorrect": "Viele Sprachkurse wird anbieten",
+          "correct": "Viele Sprachkurse werden angeboten",
+          "context": "Review 12-15 #9 (regression; correct on retype)",
+          "date": "2026-12-15"
+        }
+      ],
+      "notes": ""
+    },
+    "pverb_sich_freuen_auf_ueber": {
+      "category": "vocabulary",
+      "subcategory": "prepositional_verbs",
+      "description": "",
+      "severity": "minor",
+      "frequency": 1,
+      "mastery_level": 0,
+      "difficulty_score": 0.4,
+      "last_seen": "2026-12-15",
+      "last_occurred": "2026-12-15",
+      "next_review": "2026-12-16",
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 1,
+      "examples": [
+        {
+          "incorrect": "(could not find)",
+          "correct": "sich freuen auf (future)",
+          "context": "Review 12-15 #17",
+          "date": "2026-12-15"
+        }
+      ],
+      "notes": ""
+    },
+    "comma_before_dass_position": {
+      "category": "grammar",
+      "subcategory": "punctuation",
+      "description": "",
+      "severity": "minor",
+      "frequency": 1,
+      "mastery_level": 0,
+      "difficulty_score": 0.3,
+      "last_seen": "2026-12-15",
+      "last_occurred": "2026-12-15",
+      "next_review": "2026-12-16",
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 1,
+      "examples": [
+        {
+          "incorrect": "betont dass, der schlafen wichtig ist",
+          "correct": "betont, dass der Schlaf wichtig ist",
+          "context": "Review 12-15 #19",
+          "date": "2026-12-15"
+        }
+      ],
+      "notes": ""
+    },
+    "aux_conjugation_perfekt": {
+      "category": "grammar",
+      "subcategory": "perfekt",
+      "description": "",
+      "severity": "moderate",
+      "frequency": 1,
+      "mastery_level": 0,
+      "difficulty_score": 0.5,
+      "last_seen": "2026-12-15",
+      "last_occurred": "2026-12-15",
+      "next_review": "2026-12-16",
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 1,
+      "examples": [
+        {
+          "incorrect": "Ich bin … umgezogen, haben den Vermieter kennengelert (3rd part missing)",
+          "correct": "Ich bin … umgezogen, habe den Vermieter kennengelernt und die Anmeldung beantragt",
+          "context": "Review 12-15 #20",
           "date": "2026-12-15"
         }
       ],

@@ -2,7 +2,7 @@
   "metadata": {
     "language": "German",
     "learner_name": "Hazar",
-    "total_sessions": 29
+    "total_sessions": 30
   },
   "sessions": [
     {
@@ -1105,6 +1105,51 @@
         "ae_typing_fixed"
       ],
       "streak_day": 1
+    },
+    {
+      "session_id": "session-030",
+      "date": "2026-12-15",
+      "duration_minutes": 35,
+      "skills_practiced": [
+        "vocabulary",
+        "writing"
+      ],
+      "command_used": "/fluent-review",
+      "exercises_completed": 20,
+      "accuracy": 0.7,
+      "score_breakdown": {
+        "vocabulary": 0.667,
+        "writing": 0.75
+      },
+      "topics_covered": [
+        "verb_focused_review",
+        "konjunktiv_ii",
+        "perfekt",
+        "passiv",
+        "prepositional_verbs",
+        "comma_rules",
+        "new_words_reuse"
+      ],
+      "breakthroughs": [
+        "Konjunktiv II hätte/wäre/würde — all four correct",
+        "nennen/nehmen both correct",
+        "ich bereite mich jeden Tag auf die DSH vor — perfect",
+        "Two comma rules perfect again",
+        "hat sich beworben / hat beantragt — distinguished same day as learned",
+        "Same-day new words (Vermieter, Nebenkosten, Anmeldung, betonen) used with articles/in sentences",
+        "ae typing correct (haengt)"
+      ],
+      "focus_next_session": [
+        "gestiegen (6th miss!)",
+        "abgeschlossen (ab-)",
+        "gestellt",
+        "Passiv plural werden + Partizip",
+        "erst wenn structure",
+        "nehmen vs bekommen"
+      ],
+      "notes": "Normal review after chill round 5 (learner requested). 14/20 ≥7, avg ≈ 7.4. Strong on Konj. II, comma rules, prep-verbs; weak on Ablaut Partizipien and Passiv plural (regression).",
+      "achievements_earned": [],
+      "streak_day": 1
     }
   ],
   "milestones": [
@@ -1187,6 +1232,11 @@
       "date": "2026-12-07",
       "milestone": "First learner-added vocabulary cards",
       "session_id": "session-026"
+    },
+    {
+      "date": "2026-12-15",
+      "milestone": "30 sessions completed",
+      "session_id": "session-030"
     }
   ]
 }

@@ -17,14 +17,14 @@
   "profile_created": "2026-11-09",
   "last_updated": "2026-12-15",
   "current_streak_days": 1,
-  "total_sessions": 29,
-  "total_study_minutes": 693,
+  "total_sessions": 30,
+  "total_study_minutes": 728,
   "skills": {
     "writing": {
       "current_level": 1,
-      "confidence": 82,
-      "last_practiced": "2026-12-03",
-      "total_practice_time": 195
+      "confidence": 80,
+      "last_practiced": "2026-12-15",
+      "total_practice_time": 210
     },
     "speaking": {
       "current_level": 1,
@@ -34,9 +34,9 @@
     },
     "vocabulary": {
       "current_level": 1,
-      "confidence": 75,
+      "confidence": 72,
       "last_practiced": "2026-12-15",
-      "total_practice_time": 398
+      "total_practice_time": 418
     },
     "reading": {
       "current_level": 1,
@@ -159,6 +159,12 @@
       "name": "First learner-added vocabulary cards",
       "earned_date": "2026-12-07",
       "description": "First learner-added vocabulary cards"
+    },
+    {
+      "id": "session_session-030_0_30_sessions_completed",
+      "name": "30 sessions completed",
+      "earned_date": "2026-12-15",
+      "description": "30 sessions completed"
     }
   ],
   "preferences": {
