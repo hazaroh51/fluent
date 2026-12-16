@@ -2,7 +2,7 @@
   "metadata": {
     "language": "German",
     "learner_name": "Hazar",
-    "total_sessions": 31
+    "total_sessions": 32
   },
   "sessions": [
     {
@@ -1187,6 +1187,47 @@
       "notes": "Chill round 6. 15/20. Discovered root cause of the gestiegen problem: ei/ie spelling confusion → taught pronunciation rule. Learner joked with phonetic Turkish spelling ('ge şt ii gen') — kept chill, didn't push further.",
       "achievements_earned": [],
       "streak_day": 1
+    },
+    {
+      "session_id": "session-032",
+      "date": "2026-12-16",
+      "duration_minutes": 20,
+      "skills_practiced": [
+        "vocabulary"
+      ],
+      "command_used": "/fluent-vocab",
+      "exercises_completed": 20,
+      "accuracy": 0.95,
+      "score_breakdown": {
+        "vocabulary": 0.95
+      },
+      "topics_covered": [
+        "chill_flashcards",
+        "new_words_mixed",
+        "official",
+        "housing",
+        "kitchen",
+        "academic_verbs",
+        "ei_ie_spelling"
+      ],
+      "breakthroughs": [
+        "gestiegen written correctly for the FIRST time (8th attempt) — ei/ie rule clicked",
+        "19/20 — best chill round",
+        "All 5 new words learned and recalled with articles",
+        "ei words correct: schneiden, unterschreiben, Heizung",
+        "First two-day streak"
+      ],
+      "focus_next_session": [
+        "gestiegen (confirm it sticks)",
+        "hinweisen auf",
+        "der Topf"
+      ],
+      "notes": "Consecutive day → streak 2. Chill round 7, 19/20. Learner asked for hints twice on new words; nudged to guess first.",
+      "achievements_earned": [
+        "gestiegen_conquered",
+        "streak_2_days"
+      ],
+      "streak_day": 2
     }
   ],
   "milestones": [
@@ -1274,6 +1315,16 @@
       "date": "2026-12-15",
       "milestone": "30 sessions completed",
       "session_id": "session-030"
+    },
+    {
+      "date": "2026-12-16",
+      "milestone": "First 2-day streak",
+      "session_id": "session-032"
+    },
+    {
+      "date": "2026-12-16",
+      "milestone": "gestiegen finally correct",
+      "session_id": "session-032"
     }
   ]
 }

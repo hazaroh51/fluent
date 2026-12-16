@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "last_updated": "2026-12-15",
+    "last_updated": "2026-12-16",
     "total_patterns_tracked": 107,
     "language": "German"
   },
@@ -1601,21 +1601,15 @@
       "subcategory": "perfekt",
       "description": "",
       "severity": "moderate",
-      "frequency": 8,
+      "frequency": 9,
       "mastery_level": 0,
       "difficulty_score": 0.5,
-      "last_seen": "2026-12-15",
-      "last_occurred": "2026-12-15",
-      "next_review": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "last_occurred": "2026-12-16",
+      "next_review": "2026-12-17",
       "consecutive_correct": 0,
-      "consecutive_incorrect": 8,
+      "consecutive_incorrect": 9,
       "examples": [
-        {
-          "incorrect": "ergehalt / gesungen (for gesunken) / gesteigt",
-          "correct": "erhalten / gesunken / gestiegen",
-          "context": "Review cards 5 + 11",
-          "date": "2026-11-26"
-        },
         {
           "incorrect": "gesteigen / gesinken (×2 today)",
           "correct": "gestiegen / gesunken",
@@ -1639,9 +1633,15 @@
           "correct": "gestiegen",
           "context": "Chill round 6 #2, #20",
           "date": "2026-12-15"
+        },
+        {
+          "incorrect": "gesteigen (card 1) → gestiegen ✅ (card 20)",
+          "correct": "gestiegen",
+          "context": "Chill round 7 — first correct gestiegen after 7 misses",
+          "date": "2026-12-16"
         }
       ],
-      "notes": "Root cause: ei vs ie spelling. Taught sound rule: 'ay' → ei, long 'ii' → ie. Learner applied it correctly to schneiden and Zwiebel, but not to gestiegen (habit). Start next session with gestiegen."
+      "notes": "Also gave fallback for DSH: haben zugenommen / abgenommen."
     },
     "missing_finite_verb": {
       "category": "grammar",

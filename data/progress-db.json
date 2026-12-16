@@ -1,16 +1,16 @@
 {
   "metadata": {
-    "last_updated": "2026-12-15",
+    "last_updated": "2026-12-16",
     "language": "German",
     "tracking_started": "2026-11-09"
   },
   "overall_stats": {
-    "total_sessions": 31,
-    "total_exercises": 412,
-    "total_correct": 294,
-    "total_incorrect": 118,
-    "accuracy_rate": 0.714,
-    "total_study_minutes": 753,
+    "total_sessions": 32,
+    "total_exercises": 432,
+    "total_correct": 313,
+    "total_incorrect": 119,
+    "accuracy_rate": 0.725,
+    "total_study_minutes": 773,
     "average_session_duration": 24
   },
   "accuracy_trend": [
@@ -73,6 +73,11 @@
       "date": "2026-12-15",
       "accuracy": 0.75,
       "exercises": 80
+    },
+    {
+      "date": "2026-12-16",
+      "accuracy": 0.95,
+      "exercises": 20
     }
   ],
   "skill_progress": {
@@ -93,12 +98,12 @@
       "incorrect_count": 6
     },
     "vocabulary": {
-      "sessions": 23,
-      "accuracy": 0.671,
-      "last_practiced": "2026-12-15",
-      "exercises_completed": 299,
-      "correct_count": 215,
-      "incorrect_count": 84
+      "sessions": 24,
+      "accuracy": 0.683,
+      "last_practiced": "2026-12-16",
+      "exercises_completed": 319,
+      "correct_count": 234,
+      "incorrect_count": 85
     },
     "reading": {
       "sessions": 2,
@@ -147,9 +152,9 @@
     },
     {
       "week_start": "2026-12-14",
-      "sessions": 4,
-      "total_minutes": 100,
-      "accuracy": 0.737
+      "sessions": 5,
+      "total_minutes": 120,
+      "accuracy": 0.78
     }
   ]
 }
