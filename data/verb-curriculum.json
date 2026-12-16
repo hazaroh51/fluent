@@ -126,8 +126,8 @@
       "verb": "aufstehen",
       "perfekt": "ist aufgestanden",
       "tr": "(yataktan) kalkmak",
-      "introduced": false,
-      "introduced_on": null
+      "introduced": true,
+      "introduced_on": "2026-12-16"
     },
     {
       "level": "A2",
@@ -206,8 +206,8 @@
       "verb": "sich beschweren über",
       "perfekt": "hat sich beschwert",
       "tr": "…den şikâyet etmek",
-      "introduced": false,
-      "introduced_on": null
+      "introduced": true,
+      "introduced_on": "2026-12-16"
     },
     {
       "level": "B1",
@@ -262,8 +262,8 @@
       "verb": "vorschlagen",
       "perfekt": "hat vorgeschlagen",
       "tr": "önermek",
-      "introduced": false,
-      "introduced_on": null
+      "introduced": true,
+      "introduced_on": "2026-12-16"
     },
     {
       "level": "B1",
@@ -286,8 +286,8 @@
       "verb": "ausgeben",
       "perfekt": "hat ausgegeben",
       "tr": "(para) harcamak",
-      "introduced": false,
-      "introduced_on": null
+      "introduced": true,
+      "introduced_on": "2026-12-16"
     },
     {
       "level": "B1",
@@ -390,8 +390,8 @@
       "verb": "berücksichtigen",
       "perfekt": "hat berücksichtigt",
       "tr": "dikkate almak",
-      "introduced": false,
-      "introduced_on": null
+      "introduced": true,
+      "introduced_on": "2026-12-16"
     },
     {
       "level": "B2",

@@ -22,11 +22,11 @@
     },
     "vocabulary": {
       "mastery_level": 3,
-      "confidence_score": 0.692,
-      "total_practice_time": 488,
+      "confidence_score": 0.694,
+      "total_practice_time": 513,
       "last_practiced": "2026-12-16",
-      "practice_count": 339,
-      "avg_accuracy": 0.692
+      "practice_count": 359,
+      "avg_accuracy": 0.694
     },
     "reading": {
       "mastery_level": 1,

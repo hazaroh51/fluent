@@ -2,7 +2,7 @@
   "metadata": {
     "language": "German",
     "learner_name": "Hazar",
-    "total_sessions": 33
+    "total_sessions": 34
   },
   "sessions": [
     {
@@ -1263,6 +1263,38 @@
       "achievements_earned": [
         "verb_curriculum_started"
       ],
+      "streak_day": 2
+    },
+    {
+      "session_id": "session-034",
+      "date": "2026-12-16",
+      "duration_minutes": 25,
+      "skills_practiced": [
+        "vocabulary"
+      ],
+      "command_used": "/fluent-vocab",
+      "exercises_completed": 20,
+      "accuracy": 0.75,
+      "score_breakdown": {
+        "vocabulary": 0.75
+      },
+      "topics_covered": [
+        "chill_flashcards",
+        "verb_curriculum"
+      ],
+      "breakthroughs": [
+        "berücksichtigen (B2) built from parts",
+        "rufe … an — separable verb split correctly in sentence",
+        "aufstehen, ausgeben, sich beschweren über learned on first sight"
+      ],
+      "focus_next_session": [
+        "vorschlagen",
+        "berücksichtigen",
+        "sich gewöhnen AN",
+        "hinweisen auf vs betonen"
+      ],
+      "notes": "Chill round 9 with 5 curriculum verbs (10/68 total). 15/20.",
+      "achievements_earned": [],
       "streak_day": 2
     }
   ],

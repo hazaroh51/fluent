@@ -2,7 +2,7 @@
   "metadata": {
     "algorithm": "SM-2",
     "last_updated": "2026-12-16",
-    "total_items_tracked": 251,
+    "total_items_tracked": 259,
     "language": "German"
   },
   "review_queue": {
@@ -202,13 +202,11 @@
       "rule_ablaut_ei_ie_i_u",
       "pverb_sich_freuen_auf_ueber",
       "new_beantragen",
-      "new_die_kaution",
       "new_schneiden",
       "new_die_zwiebel",
       "new_aufraeumen",
       "new_das_formular",
       "new_die_behoerde",
-      "new_behandeln",
       "new_der_termin",
       "new_unterschreiben",
       "new_die_heizung",
@@ -221,7 +219,15 @@
       "cv_sich_gewoehnen_an",
       "cv_verursachen",
       "cv_kuendigen",
-      "cv_erinnern_spelling"
+      "cv_erinnern_spelling",
+      "cv_aufstehen",
+      "cv_vorschlagen",
+      "cv_sich_beschweren_ueber",
+      "cv_beruecksichtigen",
+      "cv_ausgeben",
+      "vocab_der_hinweis",
+      "hinweisen_vs_betonen",
+      "cv_berucksichtigen"
     ],
     "this_week": [
       "nvv_entscheidung_treffen",
@@ -246,6 +252,8 @@
       "user_der_teig",
       "new_der_vermieter",
       "new_betonen",
+      "new_die_kaution",
+      "new_behandeln",
       "rule_ei_vs_ie_sound"
     ],
     "later": [
@@ -7033,18 +7041,23 @@
       "category": "housing",
       "difficulty": "B1",
       "created_date": "2026-12-15",
-      "due_date": "2026-12-17",
-      "interval_days": 1,
-      "repetitions": 1,
-      "easiness_factor": 2.6,
-      "consecutive_correct": 1,
+      "due_date": "2026-12-22",
+      "interval_days": 6,
+      "repetitions": 2,
+      "easiness_factor": 2.7,
+      "consecutive_correct": 2,
       "consecutive_incorrect": 0,
       "last_reviewed": "2026-12-16",
       "last_quality": 5,
-      "mastery_level": 0,
-      "total_reviews": 1,
+      "mastery_level": 1,
+      "total_reviews": 2,
       "priority": "medium",
       "review_history": [
+        {
+          "date": "2026-12-16",
+          "quality": 5,
+          "score": 0
+        },
         {
           "date": "2026-12-16",
           "quality": 5,
@@ -7195,21 +7208,26 @@
       "category": "academic_verbs",
       "difficulty": "B1",
       "created_date": "2026-12-15",
-      "due_date": "2026-12-17",
-      "interval_days": 1,
-      "repetitions": 1,
-      "easiness_factor": 2.5,
-      "consecutive_correct": 1,
+      "due_date": "2026-12-22",
+      "interval_days": 6,
+      "repetitions": 2,
+      "easiness_factor": 2.6,
+      "consecutive_correct": 2,
       "consecutive_incorrect": 0,
       "last_reviewed": "2026-12-16",
-      "last_quality": 4,
-      "mastery_level": 0,
-      "total_reviews": 1,
+      "last_quality": 5,
+      "mastery_level": 1,
+      "total_reviews": 2,
       "priority": "high",
       "review_history": [
         {
           "date": "2026-12-16",
           "quality": 4,
+          "score": 0
+        },
+        {
+          "date": "2026-12-16",
+          "quality": 5,
           "score": 0
         }
       ]
@@ -7330,15 +7348,22 @@
       "created_date": "2026-12-16",
       "due_date": "2026-12-17",
       "interval_days": 1,
-      "repetitions": 0,
-      "easiness_factor": 2.5,
-      "consecutive_correct": 0,
+      "repetitions": 1,
+      "easiness_factor": 2.6,
+      "consecutive_correct": 1,
       "consecutive_incorrect": 0,
       "last_reviewed": "2026-12-16",
       "last_quality": 5,
       "mastery_level": 0,
-      "total_reviews": 0,
-      "priority": "medium"
+      "total_reviews": 1,
+      "priority": "medium",
+      "review_history": [
+        {
+          "date": "2026-12-16",
+          "quality": 5,
+          "score": 0
+        }
+      ]
     },
     "new_der_topf": {
       "id": "new_der_topf",
@@ -7377,15 +7402,22 @@
       "created_date": "2026-12-16",
       "due_date": "2026-12-17",
       "interval_days": 1,
-      "repetitions": 0,
-      "easiness_factor": 2.5,
-      "consecutive_correct": 0,
+      "repetitions": 1,
+      "easiness_factor": 2.36,
+      "consecutive_correct": 1,
       "consecutive_incorrect": 0,
       "last_reviewed": "2026-12-16",
       "last_quality": 3,
       "mastery_level": 0,
-      "total_reviews": 0,
-      "priority": "high"
+      "total_reviews": 1,
+      "priority": "high",
+      "review_history": [
+        {
+          "date": "2026-12-16",
+          "quality": 3,
+          "score": 0
+        }
+      ]
     },
     "rule_zunehmen_fallback": {
       "id": "rule_zunehmen_fallback",
@@ -7417,15 +7449,22 @@
       "created_date": "2026-12-16",
       "due_date": "2026-12-17",
       "interval_days": 1,
-      "repetitions": 0,
-      "easiness_factor": 2.5,
-      "consecutive_correct": 0,
+      "repetitions": 1,
+      "easiness_factor": 2.6,
+      "consecutive_correct": 1,
       "consecutive_incorrect": 0,
       "last_reviewed": "2026-12-16",
       "last_quality": 5,
       "mastery_level": 0,
-      "total_reviews": 0,
-      "priority": "medium"
+      "total_reviews": 1,
+      "priority": "medium",
+      "review_history": [
+        {
+          "date": "2026-12-16",
+          "quality": 5,
+          "score": 0
+        }
+      ]
     },
     "cv_sich_erinnern_an": {
       "id": "cv_sich_erinnern_an",
@@ -7457,15 +7496,22 @@
       "created_date": "2026-12-16",
       "due_date": "2026-12-17",
       "interval_days": 1,
-      "repetitions": 0,
-      "easiness_factor": 2.5,
-      "consecutive_correct": 0,
+      "repetitions": 1,
+      "easiness_factor": 2.6,
+      "consecutive_correct": 1,
       "consecutive_incorrect": 0,
       "last_reviewed": "2026-12-16",
-      "last_quality": 4,
+      "last_quality": 5,
       "mastery_level": 0,
-      "total_reviews": 0,
-      "priority": "medium"
+      "total_reviews": 1,
+      "priority": "medium",
+      "review_history": [
+        {
+          "date": "2026-12-16",
+          "quality": 5,
+          "score": 0
+        }
+      ]
     },
     "cv_sich_gewoehnen_an": {
       "id": "cv_sich_gewoehnen_an",
@@ -7478,14 +7524,21 @@
       "due_date": "2026-12-17",
       "interval_days": 1,
       "repetitions": 0,
-      "easiness_factor": 2.5,
+      "easiness_factor": 2.18,
       "consecutive_correct": 0,
-      "consecutive_incorrect": 0,
+      "consecutive_incorrect": 1,
       "last_reviewed": "2026-12-16",
-      "last_quality": 5,
+      "last_quality": 2,
       "mastery_level": 0,
-      "total_reviews": 0,
-      "priority": "high"
+      "total_reviews": 1,
+      "priority": "high",
+      "review_history": [
+        {
+          "date": "2026-12-16",
+          "quality": 2,
+          "score": 0
+        }
+      ]
     },
     "cv_verursachen": {
       "id": "cv_verursachen",
@@ -7517,15 +7570,22 @@
       "created_date": "2026-12-16",
       "due_date": "2026-12-17",
       "interval_days": 1,
-      "repetitions": 0,
-      "easiness_factor": 2.5,
-      "consecutive_correct": 0,
+      "repetitions": 1,
+      "easiness_factor": 2.6,
+      "consecutive_correct": 1,
       "consecutive_incorrect": 0,
       "last_reviewed": "2026-12-16",
-      "last_quality": 4,
+      "last_quality": 5,
       "mastery_level": 0,
-      "total_reviews": 0,
-      "priority": "high"
+      "total_reviews": 1,
+      "priority": "high",
+      "review_history": [
+        {
+          "date": "2026-12-16",
+          "quality": 5,
+          "score": 0
+        }
+      ]
     },
     "cv_erinnern_spelling": {
       "id": "cv_erinnern_spelling",
@@ -7533,6 +7593,166 @@
       "content": "sich errinern an",
       "answer": "sich erinnern an",
       "category": "spelling",
+      "difficulty": "",
+      "created_date": "2026-12-16",
+      "due_date": "2026-12-17",
+      "interval_days": 1,
+      "repetitions": 0,
+      "easiness_factor": 2.5,
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 1,
+      "last_reviewed": "2026-12-16",
+      "last_quality": 2,
+      "mastery_level": 0,
+      "total_reviews": 0,
+      "priority": "high"
+    },
+    "cv_aufstehen": {
+      "id": "cv_aufstehen",
+      "type": "vocabulary",
+      "content": "aufstehen (steht … auf, ist aufgestanden)",
+      "answer": "(yataktan) kalkmak",
+      "category": "verb_curriculum_A2",
+      "difficulty": "A2",
+      "created_date": "2026-12-16",
+      "due_date": "2026-12-17",
+      "interval_days": 1,
+      "repetitions": 0,
+      "easiness_factor": 2.5,
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 0,
+      "last_reviewed": "2026-12-16",
+      "last_quality": 5,
+      "mastery_level": 0,
+      "total_reviews": 0,
+      "priority": "medium"
+    },
+    "cv_vorschlagen": {
+      "id": "cv_vorschlagen",
+      "type": "vocabulary",
+      "content": "vorschlagen (schlägt … vor, hat vorgeschlagen) / der Vorschlag",
+      "answer": "önermek / öneri",
+      "category": "verb_curriculum_B1",
+      "difficulty": "B1",
+      "created_date": "2026-12-16",
+      "due_date": "2026-12-17",
+      "interval_days": 1,
+      "repetitions": 0,
+      "easiness_factor": 2.5,
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 0,
+      "last_reviewed": "2026-12-16",
+      "last_quality": 1,
+      "mastery_level": 0,
+      "total_reviews": 0,
+      "priority": "high"
+    },
+    "cv_sich_beschweren_ueber": {
+      "id": "cv_sich_beschweren_ueber",
+      "type": "vocabulary",
+      "content": "sich beschweren über + Akk. (bei + Person) (hat sich beschwert)",
+      "answer": "…den şikâyet etmek",
+      "category": "verb_curriculum_B1",
+      "difficulty": "B1",
+      "created_date": "2026-12-16",
+      "due_date": "2026-12-17",
+      "interval_days": 1,
+      "repetitions": 0,
+      "easiness_factor": 2.5,
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 0,
+      "last_reviewed": "2026-12-16",
+      "last_quality": 5,
+      "mastery_level": 0,
+      "total_reviews": 0,
+      "priority": "medium"
+    },
+    "cv_beruecksichtigen": {
+      "id": "cv_beruecksichtigen",
+      "type": "vocabulary",
+      "content": "berücksichtigen (hat berücksichtigt) — be+Rück+sicht+igen",
+      "answer": "dikkate almak, göz önünde bulundurmak",
+      "category": "verb_curriculum_B2",
+      "difficulty": "B2",
+      "created_date": "2026-12-16",
+      "due_date": "2026-12-17",
+      "interval_days": 1,
+      "repetitions": 0,
+      "easiness_factor": 2.5,
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 0,
+      "last_reviewed": "2026-12-16",
+      "last_quality": 2,
+      "mastery_level": 0,
+      "total_reviews": 0,
+      "priority": "high"
+    },
+    "cv_ausgeben": {
+      "id": "cv_ausgeben",
+      "type": "vocabulary",
+      "content": "ausgeben für + Akk. (gibt … aus, hat ausgegeben) ↔ sparen",
+      "answer": "(para) harcamak",
+      "category": "verb_curriculum_B1",
+      "difficulty": "B1",
+      "created_date": "2026-12-16",
+      "due_date": "2026-12-17",
+      "interval_days": 1,
+      "repetitions": 0,
+      "easiness_factor": 2.5,
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 0,
+      "last_reviewed": "2026-12-16",
+      "last_quality": 5,
+      "mastery_level": 0,
+      "total_reviews": 0,
+      "priority": "medium"
+    },
+    "vocab_der_hinweis": {
+      "id": "vocab_der_hinweis",
+      "type": "vocabulary",
+      "content": "der Hinweis",
+      "answer": "ipucu, uyarı",
+      "category": "academic_nouns",
+      "difficulty": "B1",
+      "created_date": "2026-12-16",
+      "due_date": "2026-12-17",
+      "interval_days": 1,
+      "repetitions": 0,
+      "easiness_factor": 2.5,
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 0,
+      "last_reviewed": "2026-12-16",
+      "last_quality": 3,
+      "mastery_level": 0,
+      "total_reviews": 0,
+      "priority": "low"
+    },
+    "hinweisen_vs_betonen": {
+      "id": "hinweisen_vs_betonen",
+      "type": "error_pattern",
+      "content": "hinweisen auf = vurgulamak",
+      "answer": "hinweisen auf = dikkat çekmek (betonen = vurgulamak)",
+      "category": "vocabulary",
+      "difficulty": "",
+      "created_date": "2026-12-16",
+      "due_date": "2026-12-17",
+      "interval_days": 1,
+      "repetitions": 0,
+      "easiness_factor": 2.5,
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 1,
+      "last_reviewed": "2026-12-16",
+      "last_quality": 2,
+      "mastery_level": 0,
+      "total_reviews": 0,
+      "priority": "high"
+    },
+    "cv_berucksichtigen": {
+      "id": "cv_berucksichtigen",
+      "type": "error_pattern",
+      "content": "(unknown; built from parts on re-ask)",
+      "answer": "berücksichtigen = dikkate almak",
+      "category": "vocabulary",
       "difficulty": "",
       "created_date": "2026-12-16",
       "due_date": "2026-12-17",
