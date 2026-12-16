@@ -2,7 +2,7 @@
   "metadata": {
     "language": "German",
     "learner_name": "Hazar",
-    "total_sessions": 32
+    "total_sessions": 33
   },
   "sessions": [
     {
@@ -1228,6 +1228,42 @@
         "streak_2_days"
       ],
       "streak_day": 2
+    },
+    {
+      "session_id": "session-033",
+      "date": "2026-12-16",
+      "duration_minutes": 25,
+      "skills_practiced": [
+        "vocabulary"
+      ],
+      "command_used": "/fluent-vocab",
+      "exercises_completed": 20,
+      "accuracy": 0.9,
+      "score_breakdown": {
+        "vocabulary": 0.9
+      },
+      "topics_covered": [
+        "chill_flashcards",
+        "verb_curriculum_start",
+        "housing",
+        "official"
+      ],
+      "breakthroughs": [
+        "gestiegen correct twice in one day",
+        "gesunken correct without hint",
+        "First curriculum verbs introduced (A2/B1/B2) — all recalled later in the round",
+        "verursachen (B2) recalled from Ursache family"
+      ],
+      "focus_next_session": [
+        "beantragen (verb) vs Antrag (noun)",
+        "sich erinnern an spelling",
+        "anrufen in sentence (ruft … an)"
+      ],
+      "notes": "Learner requested A2/B1/B2 verbs in cards → created data/verb-curriculum.json (68 verbs); introduced first 5. Chill round 8: 18/20.",
+      "achievements_earned": [
+        "verb_curriculum_started"
+      ],
+      "streak_day": 2
     }
   ],
   "milestones": [
@@ -1325,6 +1361,11 @@
       "date": "2026-12-16",
       "milestone": "gestiegen finally correct",
       "session_id": "session-032"
+    },
+    {
+      "date": "2026-12-16",
+      "milestone": "Verb curriculum started (5/68)",
+      "session_id": "session-033"
     }
   ]
 }

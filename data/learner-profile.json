@@ -17,8 +17,8 @@
   "profile_created": "2026-11-09",
   "last_updated": "2026-12-16",
   "current_streak_days": 2,
-  "total_sessions": 32,
-  "total_study_minutes": 773,
+  "total_sessions": 33,
+  "total_study_minutes": 798,
   "skills": {
     "writing": {
       "current_level": 1,
@@ -34,9 +34,9 @@
     },
     "vocabulary": {
       "current_level": 1,
-      "confidence": 80,
+      "confidence": 83,
       "last_practiced": "2026-12-16",
-      "total_practice_time": 463
+      "total_practice_time": 488
     },
     "reading": {
       "current_level": 1,
@@ -177,6 +177,12 @@
       "name": "gestiegen finally correct",
       "earned_date": "2026-12-16",
       "description": "gestiegen finally correct"
+    },
+    {
+      "id": "session_session-033_0_verb_curriculum_started_5_68",
+      "name": "Verb curriculum started (5/68)",
+      "earned_date": "2026-12-16",
+      "description": "Verb curriculum started (5/68)"
     }
   ],
   "preferences": {

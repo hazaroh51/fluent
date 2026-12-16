@@ -134,8 +134,8 @@
       "verb": "anrufen",
       "perfekt": "hat angerufen",
       "tr": "telefon etmek",
-      "introduced": false,
-      "introduced_on": null
+      "introduced": true,
+      "introduced_on": "2026-12-16"
     },
     {
       "level": "A2",
@@ -190,16 +190,16 @@
       "verb": "sich erinnern an",
       "perfekt": "hat sich erinnert",
       "tr": "…i hatırlamak",
-      "introduced": false,
-      "introduced_on": null
+      "introduced": true,
+      "introduced_on": "2026-12-16"
     },
     {
       "level": "B1",
       "verb": "sich gewöhnen an",
       "perfekt": "hat sich gewöhnt",
       "tr": "…e alışmak",
-      "introduced": false,
-      "introduced_on": null
+      "introduced": true,
+      "introduced_on": "2026-12-16"
     },
     {
       "level": "B1",
@@ -310,8 +310,8 @@
       "verb": "kündigen",
       "perfekt": "hat gekündigt",
       "tr": "(sözleşmeyi) feshetmek, istifa etmek",
-      "introduced": false,
-      "introduced_on": null
+      "introduced": true,
+      "introduced_on": "2026-12-16"
     },
     {
       "level": "B1",
@@ -470,8 +470,8 @@
       "verb": "verursachen",
       "perfekt": "hat verursacht",
       "tr": "neden olmak",
-      "introduced": false,
-      "introduced_on": null
+      "introduced": true,
+      "introduced_on": "2026-12-16"
     },
     {
       "level": "B2",

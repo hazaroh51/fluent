@@ -2,7 +2,7 @@
   "metadata": {
     "algorithm": "SM-2",
     "last_updated": "2026-12-16",
-    "total_items_tracked": 244,
+    "total_items_tracked": 251,
     "language": "German"
   },
   "review_queue": {
@@ -129,7 +129,6 @@
       "rule_beweisen_vs_bewerben",
       "vocab_untersuchen",
       "vocab_beweisen",
-      "vocab_sinken",
       "vocab_zusammenfassen",
       "vocab_erklaeren",
       "vocab_word_meaning_line",
@@ -185,7 +184,6 @@
       "user_der_pilz_spelling",
       "new_die_nebenkosten",
       "new_braten",
-      "new_beantragen",
       "new_die_anmeldung",
       "new_das_gewuerz",
       "new_anmeldung_spelling",
@@ -197,27 +195,33 @@
       "nehmen_vs_bekommen",
       "comma_before_dass_position",
       "aux_conjugation_perfekt",
-      "new_die_zwiebel",
       "new_formular_spelling"
     ],
     "tomorrow": [
       "vocab_mit_etw_umgehen",
-      "verb_steigen_sinken",
       "rule_ablaut_ei_ie_i_u",
       "pverb_sich_freuen_auf_ueber",
+      "new_beantragen",
       "new_die_kaution",
       "new_schneiden",
+      "new_die_zwiebel",
       "new_aufraeumen",
       "new_das_formular",
       "new_die_behoerde",
       "new_behandeln",
-      "rule_ei_vs_ie_sound",
       "new_der_termin",
       "new_unterschreiben",
       "new_die_heizung",
       "new_der_topf",
       "new_hinweisen_auf",
-      "rule_zunehmen_fallback"
+      "rule_zunehmen_fallback",
+      "new_der_muell",
+      "cv_sich_erinnern_an",
+      "cv_anrufen",
+      "cv_sich_gewoehnen_an",
+      "cv_verursachen",
+      "cv_kuendigen",
+      "cv_erinnern_spelling"
     ],
     "this_week": [
       "nvv_entscheidung_treffen",
@@ -229,6 +233,8 @@
       "vocab_der_stau",
       "rule_es_gaebe",
       "verb_vergleichen",
+      "verb_steigen_sinken",
+      "vocab_sinken",
       "rule_two_comma_rules",
       "pverb_sich_interessieren_fuer",
       "pverb_teilnehmen_an",
@@ -239,7 +245,8 @@
       "user_die_bruehe",
       "user_der_teig",
       "new_der_vermieter",
-      "new_betonen"
+      "new_betonen",
+      "rule_ei_vs_ie_sound"
     ],
     "later": [
       "vocab_sich_bewerben",
@@ -4615,16 +4622,16 @@
       "category": "graph_verbs",
       "difficulty": "B1",
       "created_date": "2026-11-21",
-      "due_date": "2026-12-17",
-      "interval_days": 1,
-      "repetitions": 1,
-      "easiness_factor": 1.3,
-      "consecutive_correct": 1,
+      "due_date": "2026-12-22",
+      "interval_days": 6,
+      "repetitions": 2,
+      "easiness_factor": 1.4,
+      "consecutive_correct": 2,
       "consecutive_incorrect": 0,
       "last_reviewed": "2026-12-16",
-      "last_quality": 3,
-      "mastery_level": 0,
-      "total_reviews": 6,
+      "last_quality": 5,
+      "mastery_level": 1,
+      "total_reviews": 7,
       "priority": "high",
       "review_history": [
         {
@@ -4655,6 +4662,11 @@
         {
           "date": "2026-12-16",
           "quality": 3,
+          "score": 0
+        },
+        {
+          "date": "2026-12-16",
+          "quality": 5,
           "score": 0
         }
       ]
@@ -4884,16 +4896,16 @@
       "category": "vocabulary",
       "difficulty": "",
       "created_date": "2026-11-21",
-      "due_date": "2026-12-04",
-      "interval_days": 1,
-      "repetitions": 1,
-      "easiness_factor": 1.74,
-      "consecutive_correct": 1,
+      "due_date": "2026-12-22",
+      "interval_days": 6,
+      "repetitions": 2,
+      "easiness_factor": 1.84,
+      "consecutive_correct": 2,
       "consecutive_incorrect": 0,
-      "last_reviewed": "2026-12-03",
+      "last_reviewed": "2026-12-16",
       "last_quality": 5,
-      "mastery_level": 0,
-      "total_reviews": 3,
+      "mastery_level": 1,
+      "total_reviews": 4,
       "priority": "high",
       "review_history": [
         {
@@ -4908,6 +4920,11 @@
         },
         {
           "date": "2026-12-03",
+          "quality": 5,
+          "score": 0
+        },
+        {
+          "date": "2026-12-16",
           "quality": 5,
           "score": 0
         }
@@ -6725,21 +6742,26 @@
       "category": "official",
       "difficulty": "B1",
       "created_date": "2026-12-15",
-      "due_date": "2026-12-16",
+      "due_date": "2026-12-17",
       "interval_days": 1,
-      "repetitions": 1,
-      "easiness_factor": 2.6,
-      "consecutive_correct": 1,
-      "consecutive_incorrect": 0,
-      "last_reviewed": "2026-12-15",
-      "last_quality": 5,
+      "repetitions": 0,
+      "easiness_factor": 2.28,
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 1,
+      "last_reviewed": "2026-12-16",
+      "last_quality": 2,
       "mastery_level": 0,
-      "total_reviews": 1,
+      "total_reviews": 2,
       "priority": "high",
       "review_history": [
         {
           "date": "2026-12-15",
           "quality": 5,
+          "score": 0
+        },
+        {
+          "date": "2026-12-16",
+          "quality": 2,
           "score": 0
         }
       ]
@@ -7065,17 +7087,24 @@
       "category": "kitchen",
       "difficulty": "A2",
       "created_date": "2026-12-15",
-      "due_date": "2026-12-16",
+      "due_date": "2026-12-17",
       "interval_days": 1,
-      "repetitions": 0,
-      "easiness_factor": 2.5,
-      "consecutive_correct": 0,
+      "repetitions": 1,
+      "easiness_factor": 2.36,
+      "consecutive_correct": 1,
       "consecutive_incorrect": 0,
-      "last_reviewed": "2026-12-15",
-      "last_quality": 5,
+      "last_reviewed": "2026-12-16",
+      "last_quality": 3,
       "mastery_level": 0,
-      "total_reviews": 0,
-      "priority": "low"
+      "total_reviews": 1,
+      "priority": "low",
+      "review_history": [
+        {
+          "date": "2026-12-16",
+          "quality": 3,
+          "score": 0
+        }
+      ]
     },
     "new_aufraeumen": {
       "id": "new_aufraeumen",
@@ -7193,21 +7222,26 @@
       "category": "orthography",
       "difficulty": "A1",
       "created_date": "2026-12-15",
-      "due_date": "2026-12-17",
-      "interval_days": 1,
-      "repetitions": 1,
-      "easiness_factor": 2.5,
-      "consecutive_correct": 1,
+      "due_date": "2026-12-22",
+      "interval_days": 6,
+      "repetitions": 2,
+      "easiness_factor": 2.6,
+      "consecutive_correct": 2,
       "consecutive_incorrect": 0,
       "last_reviewed": "2026-12-16",
-      "last_quality": 4,
-      "mastery_level": 0,
-      "total_reviews": 1,
+      "last_quality": 5,
+      "mastery_level": 1,
+      "total_reviews": 2,
       "priority": "high",
       "review_history": [
         {
           "date": "2026-12-16",
           "quality": 4,
+          "score": 0
+        },
+        {
+          "date": "2026-12-16",
+          "quality": 5,
           "score": 0
         }
       ]
@@ -7242,15 +7276,22 @@
       "created_date": "2026-12-16",
       "due_date": "2026-12-17",
       "interval_days": 1,
-      "repetitions": 0,
-      "easiness_factor": 2.5,
-      "consecutive_correct": 0,
+      "repetitions": 1,
+      "easiness_factor": 2.6,
+      "consecutive_correct": 1,
       "consecutive_incorrect": 0,
       "last_reviewed": "2026-12-16",
       "last_quality": 5,
       "mastery_level": 0,
-      "total_reviews": 0,
-      "priority": "medium"
+      "total_reviews": 1,
+      "priority": "medium",
+      "review_history": [
+        {
+          "date": "2026-12-16",
+          "quality": 5,
+          "score": 0
+        }
+      ]
     },
     "new_unterschreiben": {
       "id": "new_unterschreiben",
@@ -7262,15 +7303,22 @@
       "created_date": "2026-12-16",
       "due_date": "2026-12-17",
       "interval_days": 1,
-      "repetitions": 0,
-      "easiness_factor": 2.5,
-      "consecutive_correct": 0,
+      "repetitions": 1,
+      "easiness_factor": 2.6,
+      "consecutive_correct": 1,
       "consecutive_incorrect": 0,
       "last_reviewed": "2026-12-16",
       "last_quality": 5,
       "mastery_level": 0,
-      "total_reviews": 0,
-      "priority": "medium"
+      "total_reviews": 1,
+      "priority": "medium",
+      "review_history": [
+        {
+          "date": "2026-12-16",
+          "quality": 5,
+          "score": 0
+        }
+      ]
     },
     "new_die_heizung": {
       "id": "new_die_heizung",
@@ -7302,15 +7350,22 @@
       "created_date": "2026-12-16",
       "due_date": "2026-12-17",
       "interval_days": 1,
-      "repetitions": 0,
-      "easiness_factor": 2.5,
-      "consecutive_correct": 0,
+      "repetitions": 1,
+      "easiness_factor": 2.6,
+      "consecutive_correct": 1,
       "consecutive_incorrect": 0,
       "last_reviewed": "2026-12-16",
-      "last_quality": 4,
+      "last_quality": 5,
       "mastery_level": 0,
-      "total_reviews": 0,
-      "priority": "low"
+      "total_reviews": 1,
+      "priority": "low",
+      "review_history": [
+        {
+          "date": "2026-12-16",
+          "quality": 5,
+          "score": 0
+        }
+      ]
     },
     "new_hinweisen_auf": {
       "id": "new_hinweisen_auf",
@@ -7351,6 +7406,146 @@
       "mastery_level": 0,
       "total_reviews": 0,
       "priority": "medium"
+    },
+    "new_der_muell": {
+      "id": "new_der_muell",
+      "type": "vocabulary",
+      "content": "der Müll / die Mülltrennung (Gelbe/Blaue/Bio-Tonne, Restmüll)",
+      "answer": "çöp / çöp ayrıştırma",
+      "category": "home",
+      "difficulty": "A2",
+      "created_date": "2026-12-16",
+      "due_date": "2026-12-17",
+      "interval_days": 1,
+      "repetitions": 0,
+      "easiness_factor": 2.5,
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 0,
+      "last_reviewed": "2026-12-16",
+      "last_quality": 5,
+      "mastery_level": 0,
+      "total_reviews": 0,
+      "priority": "medium"
+    },
+    "cv_sich_erinnern_an": {
+      "id": "cv_sich_erinnern_an",
+      "type": "vocabulary",
+      "content": "sich erinnern an + Akk. (hat sich erinnert)",
+      "answer": "…i hatırlamak",
+      "category": "verb_curriculum_B1",
+      "difficulty": "B1",
+      "created_date": "2026-12-16",
+      "due_date": "2026-12-17",
+      "interval_days": 1,
+      "repetitions": 0,
+      "easiness_factor": 2.5,
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 0,
+      "last_reviewed": "2026-12-16",
+      "last_quality": 4,
+      "mastery_level": 0,
+      "total_reviews": 0,
+      "priority": "high"
+    },
+    "cv_anrufen": {
+      "id": "cv_anrufen",
+      "type": "vocabulary",
+      "content": "anrufen (ruft … an, hat angerufen) ≠ suchen",
+      "answer": "(telefonla) aramak (≠ bir şeyi aramak)",
+      "category": "verb_curriculum_A2",
+      "difficulty": "A2",
+      "created_date": "2026-12-16",
+      "due_date": "2026-12-17",
+      "interval_days": 1,
+      "repetitions": 0,
+      "easiness_factor": 2.5,
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 0,
+      "last_reviewed": "2026-12-16",
+      "last_quality": 4,
+      "mastery_level": 0,
+      "total_reviews": 0,
+      "priority": "medium"
+    },
+    "cv_sich_gewoehnen_an": {
+      "id": "cv_sich_gewoehnen_an",
+      "type": "vocabulary",
+      "content": "sich gewöhnen an + Akk. (hat sich gewöhnt) / Daran muss man sich gewöhnen.",
+      "answer": "…e alışmak",
+      "category": "verb_curriculum_B1",
+      "difficulty": "B1",
+      "created_date": "2026-12-16",
+      "due_date": "2026-12-17",
+      "interval_days": 1,
+      "repetitions": 0,
+      "easiness_factor": 2.5,
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 0,
+      "last_reviewed": "2026-12-16",
+      "last_quality": 5,
+      "mastery_level": 0,
+      "total_reviews": 0,
+      "priority": "high"
+    },
+    "cv_verursachen": {
+      "id": "cv_verursachen",
+      "type": "vocabulary",
+      "content": "verursachen (hat verursacht) ← die Ursache",
+      "answer": "neden olmak, yol açmak",
+      "category": "verb_curriculum_B2",
+      "difficulty": "B2",
+      "created_date": "2026-12-16",
+      "due_date": "2026-12-17",
+      "interval_days": 1,
+      "repetitions": 0,
+      "easiness_factor": 2.5,
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 0,
+      "last_reviewed": "2026-12-16",
+      "last_quality": 4,
+      "mastery_level": 0,
+      "total_reviews": 0,
+      "priority": "high"
+    },
+    "cv_kuendigen": {
+      "id": "cv_kuendigen",
+      "type": "vocabulary",
+      "content": "kündigen (hat gekündigt) — Wohnung / Job / Vertrag",
+      "answer": "feshetmek, sona erdirmek (işte: istifa etmek)",
+      "category": "verb_curriculum_B1",
+      "difficulty": "B1",
+      "created_date": "2026-12-16",
+      "due_date": "2026-12-17",
+      "interval_days": 1,
+      "repetitions": 0,
+      "easiness_factor": 2.5,
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 0,
+      "last_reviewed": "2026-12-16",
+      "last_quality": 4,
+      "mastery_level": 0,
+      "total_reviews": 0,
+      "priority": "high"
+    },
+    "cv_erinnern_spelling": {
+      "id": "cv_erinnern_spelling",
+      "type": "error_pattern",
+      "content": "sich errinern an",
+      "answer": "sich erinnern an",
+      "category": "spelling",
+      "difficulty": "",
+      "created_date": "2026-12-16",
+      "due_date": "2026-12-17",
+      "interval_days": 1,
+      "repetitions": 0,
+      "easiness_factor": 2.5,
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 1,
+      "last_reviewed": "2026-12-16",
+      "last_quality": 2,
+      "mastery_level": 0,
+      "total_reviews": 0,
+      "priority": "high"
     }
   },
   "daily_limits": {

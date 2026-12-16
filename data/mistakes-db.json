@@ -1,7 +1,7 @@
 {
   "metadata": {
     "last_updated": "2026-12-16",
-    "total_patterns_tracked": 107,
+    "total_patterns_tracked": 109,
     "language": "German"
   },
   "error_patterns": {
@@ -2822,6 +2822,52 @@
           "correct": "das Formular",
           "context": "Chill round 6 #16",
           "date": "2026-12-15"
+        }
+      ],
+      "notes": ""
+    },
+    "new_beantragen": {
+      "category": "vocabulary",
+      "subcategory": "word_formation",
+      "description": "",
+      "severity": "minor",
+      "frequency": 1,
+      "mastery_level": 0,
+      "difficulty_score": 0.4,
+      "last_seen": "2026-12-16",
+      "last_occurred": "2026-12-16",
+      "next_review": "2026-12-17",
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 1,
+      "examples": [
+        {
+          "incorrect": "başvuru formu (2nd time)",
+          "correct": "beantragen = (resmi) başvurmak; der Antrag = başvuru formu",
+          "context": "Chill round 8 #8 (✅ on re-ask with hint)",
+          "date": "2026-12-16"
+        }
+      ],
+      "notes": "Rule: -en ending → verb → translate with -mak/-mek."
+    },
+    "cv_erinnern_spelling": {
+      "category": "spelling",
+      "subcategory": "new_words",
+      "description": "",
+      "severity": "minor",
+      "frequency": 1,
+      "mastery_level": 0,
+      "difficulty_score": 0.2,
+      "last_seen": "2026-12-16",
+      "last_occurred": "2026-12-16",
+      "next_review": "2026-12-17",
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 1,
+      "examples": [
+        {
+          "incorrect": "sich errinern an",
+          "correct": "sich erinnern an",
+          "context": "Chill round 8 #10",
+          "date": "2026-12-16"
         }
       ],
       "notes": ""
