@@ -1,0 +1,549 @@
+{
+  "description": "Core verb curriculum (learner request 2026-12-16). Introduce 4-6 per chill round, interleaving levels (A2→B1→B2 rotation). When introduced, add to SR via new_vocabulary (item_id 'cv_<slug>') and set introduced=true with date.",
+  "verbs": [
+    {
+      "level": "A2",
+      "verb": "helfen",
+      "perfekt": "hat geholfen",
+      "tr": "yardım etmek (+Dat.)",
+      "introduced": false,
+      "introduced_on": null
+    },
+    {
+      "level": "A2",
+      "verb": "brauchen",
+      "perfekt": "hat gebraucht",
+      "tr": "ihtiyaç duymak",
+      "introduced": false,
+      "introduced_on": null
+    },
+    {
+      "level": "A2",
+      "verb": "bezahlen",
+      "perfekt": "hat bezahlt",
+      "tr": "ödemek",
+      "introduced": false,
+      "introduced_on": null
+    },
+    {
+      "level": "A2",
+      "verb": "kaufen / verkaufen",
+      "perfekt": "hat gekauft / verkauft",
+      "tr": "satın almak / satmak",
+      "introduced": false,
+      "introduced_on": null
+    },
+    {
+      "level": "A2",
+      "verb": "öffnen",
+      "perfekt": "hat geöffnet",
+      "tr": "açmak",
+      "introduced": false,
+      "introduced_on": null
+    },
+    {
+      "level": "A2",
+      "verb": "schließen",
+      "perfekt": "hat geschlossen",
+      "tr": "kapatmak",
+      "introduced": false,
+      "introduced_on": null
+    },
+    {
+      "level": "A2",
+      "verb": "bringen",
+      "perfekt": "hat gebracht",
+      "tr": "getirmek",
+      "introduced": false,
+      "introduced_on": null
+    },
+    {
+      "level": "A2",
+      "verb": "zeigen",
+      "perfekt": "hat gezeigt",
+      "tr": "göstermek",
+      "introduced": false,
+      "introduced_on": null
+    },
+    {
+      "level": "A2",
+      "verb": "glauben",
+      "perfekt": "hat geglaubt",
+      "tr": "inanmak, sanmak",
+      "introduced": false,
+      "introduced_on": null
+    },
+    {
+      "level": "A2",
+      "verb": "wissen",
+      "perfekt": "hat gewusst",
+      "tr": "bilmek (bilgi)",
+      "introduced": false,
+      "introduced_on": null
+    },
+    {
+      "level": "A2",
+      "verb": "kennen",
+      "perfekt": "hat gekannt",
+      "tr": "tanımak, bilmek (kişi/yer)",
+      "introduced": false,
+      "introduced_on": null
+    },
+    {
+      "level": "A2",
+      "verb": "fahren",
+      "perfekt": "ist gefahren",
+      "tr": "(araçla) gitmek, sürmek",
+      "introduced": false,
+      "introduced_on": null
+    },
+    {
+      "level": "A2",
+      "verb": "laufen",
+      "perfekt": "ist gelaufen",
+      "tr": "yürümek, koşmak",
+      "introduced": false,
+      "introduced_on": null
+    },
+    {
+      "level": "A2",
+      "verb": "bleiben",
+      "perfekt": "ist geblieben",
+      "tr": "kalmak",
+      "introduced": false,
+      "introduced_on": null
+    },
+    {
+      "level": "A2",
+      "verb": "einkaufen",
+      "perfekt": "hat eingekauft",
+      "tr": "alışveriş yapmak",
+      "introduced": false,
+      "introduced_on": null
+    },
+    {
+      "level": "A2",
+      "verb": "aufstehen",
+      "perfekt": "ist aufgestanden",
+      "tr": "(yataktan) kalkmak",
+      "introduced": false,
+      "introduced_on": null
+    },
+    {
+      "level": "A2",
+      "verb": "anrufen",
+      "perfekt": "hat angerufen",
+      "tr": "telefon etmek",
+      "introduced": false,
+      "introduced_on": null
+    },
+    {
+      "level": "A2",
+      "verb": "mitbringen",
+      "perfekt": "hat mitgebracht",
+      "tr": "yanında getirmek",
+      "introduced": false,
+      "introduced_on": null
+    },
+    {
+      "level": "A2",
+      "verb": "benutzen",
+      "perfekt": "hat benutzt",
+      "tr": "kullanmak",
+      "introduced": false,
+      "introduced_on": null
+    },
+    {
+      "level": "A2",
+      "verb": "suchen",
+      "perfekt": "hat gesucht",
+      "tr": "aramak",
+      "introduced": false,
+      "introduced_on": null
+    },
+    {
+      "level": "A2",
+      "verb": "finden",
+      "perfekt": "hat gefunden",
+      "tr": "bulmak",
+      "introduced": false,
+      "introduced_on": null
+    },
+    {
+      "level": "A2",
+      "verb": "antworten",
+      "perfekt": "hat geantwortet",
+      "tr": "cevap vermek (+Dat.)",
+      "introduced": false,
+      "introduced_on": null
+    },
+    {
+      "level": "A2",
+      "verb": "reparieren",
+      "perfekt": "hat repariert",
+      "tr": "tamir etmek",
+      "introduced": false,
+      "introduced_on": null
+    },
+    {
+      "level": "B1",
+      "verb": "sich erinnern an",
+      "perfekt": "hat sich erinnert",
+      "tr": "…i hatırlamak",
+      "introduced": false,
+      "introduced_on": null
+    },
+    {
+      "level": "B1",
+      "verb": "sich gewöhnen an",
+      "perfekt": "hat sich gewöhnt",
+      "tr": "…e alışmak",
+      "introduced": false,
+      "introduced_on": null
+    },
+    {
+      "level": "B1",
+      "verb": "sich beschweren über",
+      "perfekt": "hat sich beschwert",
+      "tr": "…den şikâyet etmek",
+      "introduced": false,
+      "introduced_on": null
+    },
+    {
+      "level": "B1",
+      "verb": "sich bedanken für",
+      "perfekt": "hat sich bedankt",
+      "tr": "…için teşekkür etmek",
+      "introduced": false,
+      "introduced_on": null
+    },
+    {
+      "level": "B1",
+      "verb": "sich verabreden",
+      "perfekt": "hat sich verabredet",
+      "tr": "buluşma ayarlamak",
+      "introduced": false,
+      "introduced_on": null
+    },
+    {
+      "level": "B1",
+      "verb": "sich entschuldigen",
+      "perfekt": "hat sich entschuldigt",
+      "tr": "özür dilemek",
+      "introduced": false,
+      "introduced_on": null
+    },
+    {
+      "level": "B1",
+      "verb": "sich ärgern über",
+      "perfekt": "hat sich geärgert",
+      "tr": "…e kızmak",
+      "introduced": false,
+      "introduced_on": null
+    },
+    {
+      "level": "B1",
+      "verb": "überzeugen",
+      "perfekt": "hat überzeugt",
+      "tr": "ikna etmek",
+      "introduced": false,
+      "introduced_on": null
+    },
+    {
+      "level": "B1",
+      "verb": "überlegen",
+      "perfekt": "hat überlegt",
+      "tr": "düşünüp taşınmak",
+      "introduced": false,
+      "introduced_on": null
+    },
+    {
+      "level": "B1",
+      "verb": "vorschlagen",
+      "perfekt": "hat vorgeschlagen",
+      "tr": "önermek",
+      "introduced": false,
+      "introduced_on": null
+    },
+    {
+      "level": "B1",
+      "verb": "ablehnen",
+      "perfekt": "hat abgelehnt",
+      "tr": "reddetmek",
+      "introduced": false,
+      "introduced_on": null
+    },
+    {
+      "level": "B1",
+      "verb": "annehmen",
+      "perfekt": "hat angenommen",
+      "tr": "kabul etmek; varsaymak",
+      "introduced": false,
+      "introduced_on": null
+    },
+    {
+      "level": "B1",
+      "verb": "ausgeben",
+      "perfekt": "hat ausgegeben",
+      "tr": "(para) harcamak",
+      "introduced": false,
+      "introduced_on": null
+    },
+    {
+      "level": "B1",
+      "verb": "sparen",
+      "perfekt": "hat gespart",
+      "tr": "biriktirmek, tasarruf etmek",
+      "introduced": false,
+      "introduced_on": null
+    },
+    {
+      "level": "B1",
+      "verb": "leihen",
+      "perfekt": "hat geliehen",
+      "tr": "ödünç vermek/almak",
+      "introduced": false,
+      "introduced_on": null
+    },
+    {
+      "level": "B1",
+      "verb": "kündigen",
+      "perfekt": "hat gekündigt",
+      "tr": "(sözleşmeyi) feshetmek, istifa etmek",
+      "introduced": false,
+      "introduced_on": null
+    },
+    {
+      "level": "B1",
+      "verb": "verlängern",
+      "perfekt": "hat verlängert",
+      "tr": "uzatmak",
+      "introduced": false,
+      "introduced_on": null
+    },
+    {
+      "level": "B1",
+      "verb": "erledigen",
+      "perfekt": "hat erledigt",
+      "tr": "halletmek",
+      "introduced": false,
+      "introduced_on": null
+    },
+    {
+      "level": "B1",
+      "verb": "sich lohnen",
+      "perfekt": "hat sich gelohnt",
+      "tr": "değmek",
+      "introduced": false,
+      "introduced_on": null
+    },
+    {
+      "level": "B1",
+      "verb": "schaffen",
+      "perfekt": "hat geschafft",
+      "tr": "başarmak",
+      "introduced": false,
+      "introduced_on": null
+    },
+    {
+      "level": "B1",
+      "verb": "entwickeln",
+      "perfekt": "hat entwickelt",
+      "tr": "geliştirmek",
+      "introduced": false,
+      "introduced_on": null
+    },
+    {
+      "level": "B1",
+      "verb": "erfahren",
+      "perfekt": "hat erfahren",
+      "tr": "öğrenmek (haber almak)",
+      "introduced": false,
+      "introduced_on": null
+    },
+    {
+      "level": "B1",
+      "verb": "verlassen",
+      "perfekt": "hat verlassen",
+      "tr": "terk etmek, ayrılmak",
+      "introduced": false,
+      "introduced_on": null
+    },
+    {
+      "level": "B1",
+      "verb": "vermeiden",
+      "perfekt": "hat vermieden",
+      "tr": "kaçınmak",
+      "introduced": false,
+      "introduced_on": null
+    },
+    {
+      "level": "B1",
+      "verb": "verhindern",
+      "perfekt": "hat verhindert",
+      "tr": "önlemek",
+      "introduced": false,
+      "introduced_on": null
+    },
+    {
+      "level": "B2",
+      "verb": "berücksichtigen",
+      "perfekt": "hat berücksichtigt",
+      "tr": "dikkate almak",
+      "introduced": false,
+      "introduced_on": null
+    },
+    {
+      "level": "B2",
+      "verb": "beitragen zu",
+      "perfekt": "hat beigetragen",
+      "tr": "…e katkıda bulunmak",
+      "introduced": false,
+      "introduced_on": null
+    },
+    {
+      "level": "B2",
+      "verb": "bestätigen",
+      "perfekt": "hat bestätigt",
+      "tr": "onaylamak, doğrulamak",
+      "introduced": false,
+      "introduced_on": null
+    },
+    {
+      "level": "B2",
+      "verb": "bezweifeln",
+      "perfekt": "hat bezweifelt",
+      "tr": "şüphe etmek",
+      "introduced": false,
+      "introduced_on": null
+    },
+    {
+      "level": "B2",
+      "verb": "erfordern",
+      "perfekt": "hat erfordert",
+      "tr": "gerektirmek",
+      "introduced": false,
+      "introduced_on": null
+    },
+    {
+      "level": "B2",
+      "verb": "ermöglichen",
+      "perfekt": "hat ermöglicht",
+      "tr": "mümkün kılmak",
+      "introduced": false,
+      "introduced_on": null
+    },
+    {
+      "level": "B2",
+      "verb": "fördern",
+      "perfekt": "hat gefördert",
+      "tr": "desteklemek, teşvik etmek",
+      "introduced": false,
+      "introduced_on": null
+    },
+    {
+      "level": "B2",
+      "verb": "gelten als",
+      "perfekt": "hat gegolten",
+      "tr": "…olarak kabul edilmek",
+      "introduced": false,
+      "introduced_on": null
+    },
+    {
+      "level": "B2",
+      "verb": "herausfinden",
+      "perfekt": "hat herausgefunden",
+      "tr": "ortaya çıkarmak, bulmak",
+      "introduced": false,
+      "introduced_on": null
+    },
+    {
+      "level": "B2",
+      "verb": "sich auswirken auf",
+      "perfekt": "hat sich ausgewirkt",
+      "tr": "…i etkilemek",
+      "introduced": false,
+      "introduced_on": null
+    },
+    {
+      "level": "B2",
+      "verb": "verursachen",
+      "perfekt": "hat verursacht",
+      "tr": "neden olmak",
+      "introduced": false,
+      "introduced_on": null
+    },
+    {
+      "level": "B2",
+      "verb": "voraussetzen",
+      "perfekt": "hat vorausgesetzt",
+      "tr": "şart koşmak, varsaymak",
+      "introduced": false,
+      "introduced_on": null
+    },
+    {
+      "level": "B2",
+      "verb": "zurückführen auf",
+      "perfekt": "hat zurückgeführt",
+      "tr": "(nedenini) …e bağlamak",
+      "introduced": false,
+      "introduced_on": null
+    },
+    {
+      "level": "B2",
+      "verb": "sich herausstellen",
+      "perfekt": "hat sich herausgestellt",
+      "tr": "ortaya çıkmak (anlaşılmak)",
+      "introduced": false,
+      "introduced_on": null
+    },
+    {
+      "level": "B2",
+      "verb": "überwiegen",
+      "perfekt": "hat überwogen",
+      "tr": "ağır basmak",
+      "introduced": false,
+      "introduced_on": null
+    },
+    {
+      "level": "B2",
+      "verb": "verdeutlichen",
+      "perfekt": "hat verdeutlicht",
+      "tr": "açıklığa kavuşturmak",
+      "introduced": false,
+      "introduced_on": null
+    },
+    {
+      "level": "B2",
+      "verb": "umsetzen",
+      "perfekt": "hat umgesetzt",
+      "tr": "uygulamaya koymak",
+      "introduced": false,
+      "introduced_on": null
+    },
+    {
+      "level": "B2",
+      "verb": "bewältigen",
+      "perfekt": "hat bewältigt",
+      "tr": "üstesinden gelmek",
+      "introduced": false,
+      "introduced_on": null
+    },
+    {
+      "level": "B2",
+      "verb": "erwähnen",
+      "perfekt": "hat erwähnt",
+      "tr": "bahsetmek",
+      "introduced": false,
+      "introduced_on": null
+    },
+    {
+      "level": "B2",
+      "verb": "vertreten",
+      "perfekt": "hat vertreten",
+      "tr": "(görüş) savunmak, temsil etmek",
+      "introduced": false,
+      "introduced_on": null
+    }
+  ]
+}

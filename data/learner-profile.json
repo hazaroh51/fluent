@@ -196,6 +196,7 @@
     "ae_typing_note": "Learner often types 'ea' instead of 'ae' for ä (heatte, weare, steandig) — remind gently: a first, then e.",
     "scaffolding_note": "When learner says 'yapamam/yapamadım' on production tasks, split into steps or give a fill-in template — he then usually succeeds. Encourage confidence.",
     "casual_vocab_format": "Learner likes 'chill mode': rapid TR↔DE verb flashcards, alternating direction, very short feedback (meaning + Perfekt + 1 example), and missed items re-inserted a few cards later in the same session.",
-    "chill_mode_mix": "(2026-12-15) Chill rounds: ~60% due review + ~40% NEW words (6-8 per round), mixed themes chosen by tutor (kitchen/food, home & daily life in Duisburg, Behörde/official, DSH academic). Introduce each new word first (meaning + example), quiz it a few cards later. Add new words to SR via new_vocabulary at session end."
+    "chill_mode_mix": "(2026-12-15) Chill rounds: ~60% due review + ~40% NEW words (6-8 per round), mixed themes chosen by tutor (kitchen/food, home & daily life in Duisburg, Behörde/official, DSH academic). Introduce each new word first (meaning + example), quiz it a few cards later. Add new words to SR via new_vocabulary at session end.",
+    "verb_curriculum": "Learner asked (2026-12-16) to add A2/B1/B2 verbs to the cards. List in data/verb-curriculum.json (68 verbs). In each chill round introduce 4-6 not-yet-introduced verbs (rotate levels), add them to SR at session end, mark introduced=true."
   }
 }
