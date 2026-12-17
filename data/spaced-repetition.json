@@ -2,7 +2,7 @@
   "metadata": {
     "algorithm": "SM-2",
     "last_updated": "2026-12-17",
-    "total_items_tracked": 266,
+    "total_items_tracked": 271,
     "language": "German"
   },
   "review_queue": {
@@ -205,15 +205,11 @@
       "new_das_formular",
       "new_die_behoerde",
       "new_formular_spelling",
-      "new_der_termin",
       "new_unterschreiben",
       "new_der_topf",
       "rule_zunehmen_fallback",
       "new_der_muell",
-      "cv_sich_erinnern_an",
       "cv_anrufen",
-      "cv_verursachen",
-      "cv_kuendigen",
       "cv_erinnern_spelling",
       "vocab_der_hinweis",
       "hinweisen_vs_betonen",
@@ -221,7 +217,10 @@
     ],
     "tomorrow": [
       "nvv_entscheidung_treffen",
+      "cv_sich_erinnern_an",
       "cv_sich_gewoehnen_an",
+      "cv_verursachen",
+      "cv_kuendigen",
       "cv_aufstehen",
       "cv_vorschlagen",
       "cv_sich_beschweren_ueber",
@@ -233,7 +232,12 @@
       "cv_ermoeglichen",
       "cv_ueberzeugen",
       "vocab_aufwachen",
-      "aufstehen_vs_aufwachen"
+      "aufstehen_vs_aufwachen",
+      "cv_schaffen",
+      "cv_zeigen",
+      "cv_leihen",
+      "cv_foerdern",
+      "cv_verlaengern"
     ],
     "this_week": [
       "nvv_frage_stellen",
@@ -257,9 +261,9 @@
       "user_der_teig",
       "new_der_vermieter",
       "new_betonen",
-      "new_die_kaution",
       "new_behandeln",
       "rule_ei_vs_ie_sound",
+      "new_der_termin",
       "new_die_heizung",
       "new_hinweisen_auf"
     ],
@@ -278,7 +282,8 @@
       "verb_beweisen",
       "pverb_abhaengen_von",
       "verb_verbessern",
-      "user_geduldig"
+      "user_geduldig",
+      "new_die_kaution"
     ]
   },
   "items": {
@@ -7048,16 +7053,16 @@
       "category": "housing",
       "difficulty": "B1",
       "created_date": "2026-12-15",
-      "due_date": "2026-12-22",
-      "interval_days": 6,
-      "repetitions": 2,
-      "easiness_factor": 2.7,
-      "consecutive_correct": 2,
+      "due_date": "2027-01-03",
+      "interval_days": 17,
+      "repetitions": 3,
+      "easiness_factor": 2.8,
+      "consecutive_correct": 3,
       "consecutive_incorrect": 0,
-      "last_reviewed": "2026-12-16",
+      "last_reviewed": "2026-12-17",
       "last_quality": 5,
-      "mastery_level": 1,
-      "total_reviews": 2,
+      "mastery_level": 2,
+      "total_reviews": 3,
       "priority": "medium",
       "review_history": [
         {
@@ -7067,6 +7072,11 @@
         },
         {
           "date": "2026-12-16",
+          "quality": 5,
+          "score": 0
+        },
+        {
+          "date": "2026-12-17",
           "quality": 5,
           "score": 0
         }
@@ -7299,20 +7309,25 @@
       "category": "official",
       "difficulty": "A2",
       "created_date": "2026-12-16",
-      "due_date": "2026-12-17",
-      "interval_days": 1,
-      "repetitions": 1,
-      "easiness_factor": 2.6,
-      "consecutive_correct": 1,
+      "due_date": "2026-12-23",
+      "interval_days": 6,
+      "repetitions": 2,
+      "easiness_factor": 2.7,
+      "consecutive_correct": 2,
       "consecutive_incorrect": 0,
-      "last_reviewed": "2026-12-16",
+      "last_reviewed": "2026-12-17",
       "last_quality": 5,
-      "mastery_level": 0,
-      "total_reviews": 1,
+      "mastery_level": 1,
+      "total_reviews": 2,
       "priority": "medium",
       "review_history": [
         {
           "date": "2026-12-16",
+          "quality": 5,
+          "score": 0
+        },
+        {
+          "date": "2026-12-17",
           "quality": 5,
           "score": 0
         }
@@ -7491,17 +7506,24 @@
       "category": "verb_curriculum_B1",
       "difficulty": "B1",
       "created_date": "2026-12-16",
-      "due_date": "2026-12-17",
+      "due_date": "2026-12-18",
       "interval_days": 1,
-      "repetitions": 0,
-      "easiness_factor": 2.5,
-      "consecutive_correct": 0,
+      "repetitions": 1,
+      "easiness_factor": 2.6,
+      "consecutive_correct": 1,
       "consecutive_incorrect": 0,
-      "last_reviewed": "2026-12-16",
-      "last_quality": 4,
+      "last_reviewed": "2026-12-17",
+      "last_quality": 5,
       "mastery_level": 0,
-      "total_reviews": 0,
-      "priority": "high"
+      "total_reviews": 1,
+      "priority": "high",
+      "review_history": [
+        {
+          "date": "2026-12-17",
+          "quality": 5,
+          "score": 0
+        }
+      ]
     },
     "cv_anrufen": {
       "id": "cv_anrufen",
@@ -7570,17 +7592,24 @@
       "category": "verb_curriculum_B2",
       "difficulty": "B2",
       "created_date": "2026-12-16",
-      "due_date": "2026-12-17",
+      "due_date": "2026-12-18",
       "interval_days": 1,
-      "repetitions": 0,
-      "easiness_factor": 2.5,
-      "consecutive_correct": 0,
+      "repetitions": 1,
+      "easiness_factor": 2.6,
+      "consecutive_correct": 1,
       "consecutive_incorrect": 0,
-      "last_reviewed": "2026-12-16",
-      "last_quality": 4,
+      "last_reviewed": "2026-12-17",
+      "last_quality": 5,
       "mastery_level": 0,
-      "total_reviews": 0,
-      "priority": "high"
+      "total_reviews": 1,
+      "priority": "high",
+      "review_history": [
+        {
+          "date": "2026-12-17",
+          "quality": 5,
+          "score": 0
+        }
+      ]
     },
     "cv_kuendigen": {
       "id": "cv_kuendigen",
@@ -7590,21 +7619,26 @@
       "category": "verb_curriculum_B1",
       "difficulty": "B1",
       "created_date": "2026-12-16",
-      "due_date": "2026-12-17",
+      "due_date": "2026-12-18",
       "interval_days": 1,
-      "repetitions": 1,
-      "easiness_factor": 2.6,
-      "consecutive_correct": 1,
-      "consecutive_incorrect": 0,
-      "last_reviewed": "2026-12-16",
-      "last_quality": 5,
+      "repetitions": 0,
+      "easiness_factor": 2.28,
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 1,
+      "last_reviewed": "2026-12-17",
+      "last_quality": 2,
       "mastery_level": 0,
-      "total_reviews": 1,
+      "total_reviews": 2,
       "priority": "high",
       "review_history": [
         {
           "date": "2026-12-16",
           "quality": 5,
+          "score": 0
+        },
+        {
+          "date": "2026-12-17",
+          "quality": 2,
           "score": 0
         }
       ]
@@ -7666,19 +7700,24 @@
       "created_date": "2026-12-16",
       "due_date": "2026-12-18",
       "interval_days": 1,
-      "repetitions": 0,
-      "easiness_factor": 1.96,
-      "consecutive_correct": 0,
-      "consecutive_incorrect": 1,
+      "repetitions": 1,
+      "easiness_factor": 2.06,
+      "consecutive_correct": 1,
+      "consecutive_incorrect": 0,
       "last_reviewed": "2026-12-17",
-      "last_quality": 1,
+      "last_quality": 5,
       "mastery_level": 0,
-      "total_reviews": 1,
+      "total_reviews": 2,
       "priority": "high",
       "review_history": [
         {
           "date": "2026-12-17",
           "quality": 1,
+          "score": 0
+        },
+        {
+          "date": "2026-12-17",
+          "quality": 5,
           "score": 0
         }
       ]
@@ -7834,15 +7873,22 @@
       "created_date": "2026-12-17",
       "due_date": "2026-12-18",
       "interval_days": 1,
-      "repetitions": 0,
-      "easiness_factor": 2.5,
-      "consecutive_correct": 0,
+      "repetitions": 1,
+      "easiness_factor": 2.6,
+      "consecutive_correct": 1,
       "consecutive_incorrect": 0,
       "last_reviewed": "2026-12-17",
       "last_quality": 5,
       "mastery_level": 0,
-      "total_reviews": 0,
-      "priority": "medium"
+      "total_reviews": 1,
+      "priority": "medium",
+      "review_history": [
+        {
+          "date": "2026-12-17",
+          "quality": 5,
+          "score": 0
+        }
+      ]
     },
     "cv_bezahlen": {
       "id": "cv_bezahlen",
@@ -7894,15 +7940,22 @@
       "created_date": "2026-12-17",
       "due_date": "2026-12-18",
       "interval_days": 1,
-      "repetitions": 0,
-      "easiness_factor": 2.5,
-      "consecutive_correct": 0,
+      "repetitions": 1,
+      "easiness_factor": 2.6,
+      "consecutive_correct": 1,
       "consecutive_incorrect": 0,
       "last_reviewed": "2026-12-17",
-      "last_quality": 4,
+      "last_quality": 5,
       "mastery_level": 0,
-      "total_reviews": 0,
-      "priority": "high"
+      "total_reviews": 1,
+      "priority": "high",
+      "review_history": [
+        {
+          "date": "2026-12-17",
+          "quality": 5,
+          "score": 0
+        }
+      ]
     },
     "cv_ueberzeugen": {
       "id": "cv_ueberzeugen",
@@ -7914,15 +7967,22 @@
       "created_date": "2026-12-17",
       "due_date": "2026-12-18",
       "interval_days": 1,
-      "repetitions": 0,
-      "easiness_factor": 2.5,
-      "consecutive_correct": 0,
+      "repetitions": 1,
+      "easiness_factor": 2.6,
+      "consecutive_correct": 1,
       "consecutive_incorrect": 0,
       "last_reviewed": "2026-12-17",
-      "last_quality": 4,
+      "last_quality": 5,
       "mastery_level": 0,
-      "total_reviews": 0,
-      "priority": "high"
+      "total_reviews": 1,
+      "priority": "high",
+      "review_history": [
+        {
+          "date": "2026-12-17",
+          "quality": 5,
+          "score": 0
+        }
+      ]
     },
     "vocab_aufwachen": {
       "id": "vocab_aufwachen",
@@ -7960,6 +8020,106 @@
       "consecutive_incorrect": 1,
       "last_reviewed": "2026-12-17",
       "last_quality": 2,
+      "mastery_level": 0,
+      "total_reviews": 0,
+      "priority": "high"
+    },
+    "cv_schaffen": {
+      "id": "cv_schaffen",
+      "type": "vocabulary",
+      "content": "schaffen (hat geschafft) — Du schaffst das! / Geschafft!",
+      "answer": "başarmak, üstesinden gelmek",
+      "category": "verb_curriculum_B1",
+      "difficulty": "B1",
+      "created_date": "2026-12-17",
+      "due_date": "2026-12-18",
+      "interval_days": 1,
+      "repetitions": 0,
+      "easiness_factor": 2.5,
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 0,
+      "last_reviewed": "2026-12-17",
+      "last_quality": 5,
+      "mastery_level": 0,
+      "total_reviews": 0,
+      "priority": "medium"
+    },
+    "cv_zeigen": {
+      "id": "cv_zeigen",
+      "type": "vocabulary",
+      "content": "zeigen (hat gezeigt) — Die Grafik zeigt, dass …",
+      "answer": "göstermek",
+      "category": "verb_curriculum_A2",
+      "difficulty": "A2",
+      "created_date": "2026-12-17",
+      "due_date": "2026-12-18",
+      "interval_days": 1,
+      "repetitions": 0,
+      "easiness_factor": 2.5,
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 0,
+      "last_reviewed": "2026-12-17",
+      "last_quality": 5,
+      "mastery_level": 0,
+      "total_reviews": 0,
+      "priority": "low"
+    },
+    "cv_leihen": {
+      "id": "cv_leihen",
+      "type": "vocabulary",
+      "content": "leihen (hat geliehen) / sich etw. leihen / ausleihen",
+      "answer": "ödünç vermek / ödünç almak / (kütüphaneden) ödünç almak",
+      "category": "verb_curriculum_B1",
+      "difficulty": "B1",
+      "created_date": "2026-12-17",
+      "due_date": "2026-12-18",
+      "interval_days": 1,
+      "repetitions": 0,
+      "easiness_factor": 2.5,
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 0,
+      "last_reviewed": "2026-12-17",
+      "last_quality": 3,
+      "mastery_level": 0,
+      "total_reviews": 0,
+      "priority": "high"
+    },
+    "cv_foerdern": {
+      "id": "cv_foerdern",
+      "type": "vocabulary",
+      "content": "fördern (hat gefördert) / die Förderung / BAföG",
+      "answer": "desteklemek, teşvik etmek / destek",
+      "category": "verb_curriculum_B2",
+      "difficulty": "B2",
+      "created_date": "2026-12-17",
+      "due_date": "2026-12-18",
+      "interval_days": 1,
+      "repetitions": 0,
+      "easiness_factor": 2.5,
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 0,
+      "last_reviewed": "2026-12-17",
+      "last_quality": 2,
+      "mastery_level": 0,
+      "total_reviews": 0,
+      "priority": "high"
+    },
+    "cv_verlaengern": {
+      "id": "cv_verlaengern",
+      "type": "vocabulary",
+      "content": "verlängern (hat verlängert) — Visum / Aufenthaltserlaubnis verlängern",
+      "answer": "uzatmak — vize / oturma izni uzatmak",
+      "category": "verb_curriculum_B1",
+      "difficulty": "B1",
+      "created_date": "2026-12-17",
+      "due_date": "2026-12-18",
+      "interval_days": 1,
+      "repetitions": 0,
+      "easiness_factor": 2.5,
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 0,
+      "last_reviewed": "2026-12-17",
+      "last_quality": 4,
       "mastery_level": 0,
       "total_reviews": 0,
       "priority": "high"

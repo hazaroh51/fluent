@@ -1,7 +1,7 @@
 {
   "metadata": {
     "last_updated": "2026-12-17",
-    "total_patterns_tracked": 114,
+    "total_patterns_tracked": 117,
     "language": "German"
   },
   "error_patterns": {
@@ -2018,14 +2018,14 @@
       "subcategory": "keyboard",
       "description": "",
       "severity": "minor",
-      "frequency": 4,
+      "frequency": 5,
       "mastery_level": 0,
       "difficulty_score": 0.1,
-      "last_seen": "2026-12-15",
-      "last_occurred": "2026-12-15",
-      "next_review": "2026-12-16",
+      "last_seen": "2026-12-17",
+      "last_occurred": "2026-12-17",
+      "next_review": "2026-12-18",
       "consecutive_correct": 0,
-      "consecutive_incorrect": 4,
+      "consecutive_incorrect": 5,
       "examples": [
         {
           "incorrect": "erkleart",
@@ -2050,6 +2050,12 @@
           "correct": "staendig / ständig",
           "context": "Chill round 4 #8, #20 — persistent ea/ae swap",
           "date": "2026-12-15"
+        },
+        {
+          "incorrect": "verleangern",
+          "correct": "verlaengern / verlängern",
+          "context": "Chill round 11 #16",
+          "date": "2026-12-17"
         }
       ],
       "notes": "Meaning known; only typing order. Handwriting in exam will use ä."
@@ -2988,6 +2994,75 @@
           "incorrect": "uyanmak kalkmak",
           "correct": "aufstehen = kalkmak / aufwachen = uyanmak",
           "context": "Chill round 10 #15",
+          "date": "2026-12-17"
+        }
+      ],
+      "notes": ""
+    },
+    "cv_foerdern": {
+      "category": "vocabulary",
+      "subcategory": "verb_curriculum",
+      "description": "",
+      "severity": "minor",
+      "frequency": 1,
+      "mastery_level": 0,
+      "difficulty_score": 0.5,
+      "last_seen": "2026-12-17",
+      "last_occurred": "2026-12-17",
+      "next_review": "2026-12-18",
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 1,
+      "examples": [
+        {
+          "incorrect": "(not found even with hints)",
+          "correct": "fördern = desteklemek, teşvik etmek",
+          "context": "Chill round 11 #7 (✅ at #12)",
+          "date": "2026-12-17"
+        }
+      ],
+      "notes": ""
+    },
+    "cv_leihen": {
+      "category": "vocabulary",
+      "subcategory": "verb_curriculum",
+      "description": "",
+      "severity": "minor",
+      "frequency": 1,
+      "mastery_level": 0,
+      "difficulty_score": 0.4,
+      "last_seen": "2026-12-17",
+      "last_occurred": "2026-12-17",
+      "next_review": "2026-12-18",
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 1,
+      "examples": [
+        {
+          "incorrect": "(TR→DE not recalled)",
+          "correct": "leihen (✅ at #20)",
+          "context": "Chill round 11 #14",
+          "date": "2026-12-17"
+        }
+      ],
+      "notes": ""
+    },
+    "cv_kuendigen": {
+      "category": "vocabulary",
+      "subcategory": "verb_curriculum",
+      "description": "",
+      "severity": "minor",
+      "frequency": 1,
+      "mastery_level": 0,
+      "difficulty_score": 0.3,
+      "last_seen": "2026-12-17",
+      "last_occurred": "2026-12-17",
+      "next_review": "2026-12-18",
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 1,
+      "examples": [
+        {
+          "incorrect": "kesmek",
+          "correct": "feshetmek / istifa etmek (kesmek = schneiden)",
+          "context": "Chill round 11 #15 (✂️ emoji misled)",
           "date": "2026-12-17"
         }
       ],

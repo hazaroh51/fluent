@@ -17,8 +17,8 @@
   "profile_created": "2026-11-09",
   "last_updated": "2026-12-17",
   "current_streak_days": 3,
-  "total_sessions": 35,
-  "total_study_minutes": 848,
+  "total_sessions": 36,
+  "total_study_minutes": 873,
   "skills": {
     "writing": {
       "current_level": 1,
@@ -34,9 +34,9 @@
     },
     "vocabulary": {
       "current_level": 1,
-      "confidence": 82,
+      "confidence": 83,
       "last_practiced": "2026-12-17",
-      "total_practice_time": 538
+      "total_practice_time": 563
     },
     "reading": {
       "current_level": 1,

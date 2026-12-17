@@ -2,7 +2,7 @@
   "metadata": {
     "language": "German",
     "learner_name": "Hazar",
-    "total_sessions": 35
+    "total_sessions": 36
   },
   "sessions": [
     {
@@ -1329,6 +1329,40 @@
       "achievements_earned": [
         "chill_round_10",
         "streak_3_days"
+      ],
+      "streak_day": 3
+    },
+    {
+      "session_id": "session-036",
+      "date": "2026-12-17",
+      "duration_minutes": 25,
+      "skills_practiced": [
+        "vocabulary"
+      ],
+      "command_used": "/fluent-vocab",
+      "exercises_completed": 20,
+      "accuracy": 0.85,
+      "score_breakdown": {
+        "vocabulary": 0.85
+      },
+      "topics_covered": [
+        "chill_flashcards",
+        "verb_curriculum"
+      ],
+      "breakthroughs": [
+        "vorschlagen finally correct (6th attempt) — 'snake' defeated",
+        "fördern recalled without hint 5 cards after not knowing it",
+        "ermöglichen, überzeugen, verursachen, sich erinnern an all recalled with no hint"
+      ],
+      "focus_next_session": [
+        "leihen",
+        "fördern",
+        "kündigen (≠ schneiden)",
+        "verlängern (ae)"
+      ],
+      "notes": "Chill round 11, same day as round 10 (12-17). 17/20. Curriculum 20/68.",
+      "achievements_earned": [
+        "vorschlagen_conquered"
       ],
       "streak_day": 3
     }

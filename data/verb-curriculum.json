@@ -62,8 +62,8 @@
       "verb": "zeigen",
       "perfekt": "hat gezeigt",
       "tr": "göstermek",
-      "introduced": false,
-      "introduced_on": null
+      "introduced": true,
+      "introduced_on": "2026-12-17"
     },
     {
       "level": "A2",
@@ -302,8 +302,8 @@
       "verb": "leihen",
       "perfekt": "hat geliehen",
       "tr": "ödünç vermek/almak",
-      "introduced": false,
-      "introduced_on": null
+      "introduced": true,
+      "introduced_on": "2026-12-17"
     },
     {
       "level": "B1",
@@ -318,8 +318,8 @@
       "verb": "verlängern",
       "perfekt": "hat verlängert",
       "tr": "uzatmak",
-      "introduced": false,
-      "introduced_on": null
+      "introduced": true,
+      "introduced_on": "2026-12-17"
     },
     {
       "level": "B1",
@@ -342,8 +342,8 @@
       "verb": "schaffen",
       "perfekt": "hat geschafft",
       "tr": "başarmak",
-      "introduced": false,
-      "introduced_on": null
+      "introduced": true,
+      "introduced_on": "2026-12-17"
     },
     {
       "level": "B1",
@@ -438,8 +438,8 @@
       "verb": "fördern",
       "perfekt": "hat gefördert",
       "tr": "desteklemek, teşvik etmek",
-      "introduced": false,
-      "introduced_on": null
+      "introduced": true,
+      "introduced_on": "2026-12-17"
     },
     {
       "level": "B2",
