@@ -22,8 +22,8 @@
       "verb": "bezahlen",
       "perfekt": "hat bezahlt",
       "tr": "ödemek",
-      "introduced": false,
-      "introduced_on": null
+      "introduced": true,
+      "introduced_on": "2026-12-17"
     },
     {
       "level": "A2",
@@ -230,8 +230,8 @@
       "verb": "sich entschuldigen",
       "perfekt": "hat sich entschuldigt",
       "tr": "özür dilemek",
-      "introduced": false,
-      "introduced_on": null
+      "introduced": true,
+      "introduced_on": "2026-12-17"
     },
     {
       "level": "B1",
@@ -246,8 +246,8 @@
       "verb": "überzeugen",
       "perfekt": "hat überzeugt",
       "tr": "ikna etmek",
-      "introduced": false,
-      "introduced_on": null
+      "introduced": true,
+      "introduced_on": "2026-12-17"
     },
     {
       "level": "B1",
@@ -294,8 +294,8 @@
       "verb": "sparen",
       "perfekt": "hat gespart",
       "tr": "biriktirmek, tasarruf etmek",
-      "introduced": false,
-      "introduced_on": null
+      "introduced": true,
+      "introduced_on": "2026-12-17"
     },
     {
       "level": "B1",
@@ -430,8 +430,8 @@
       "verb": "ermöglichen",
       "perfekt": "hat ermöglicht",
       "tr": "mümkün kılmak",
-      "introduced": false,
-      "introduced_on": null
+      "introduced": true,
+      "introduced_on": "2026-12-17"
     },
     {
       "level": "B2",

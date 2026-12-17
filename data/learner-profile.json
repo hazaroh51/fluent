@@ -15,10 +15,10 @@
     "study_plan": "Sprachschule in Duisburg → DSH → BWL-Studium in Deutschland; wants to work in Germany afterwards"
   },
   "profile_created": "2026-11-09",
-  "last_updated": "2026-12-16",
-  "current_streak_days": 2,
-  "total_sessions": 34,
-  "total_study_minutes": 823,
+  "last_updated": "2026-12-17",
+  "current_streak_days": 3,
+  "total_sessions": 35,
+  "total_study_minutes": 848,
   "skills": {
     "writing": {
       "current_level": 1,
@@ -34,9 +34,9 @@
     },
     "vocabulary": {
       "current_level": 1,
-      "confidence": 81,
-      "last_practiced": "2026-12-16",
-      "total_practice_time": 513
+      "confidence": 82,
+      "last_practiced": "2026-12-17",
+      "total_practice_time": 538
     },
     "reading": {
       "current_level": 1,
@@ -183,6 +183,18 @@
       "name": "Verb curriculum started (5/68)",
       "earned_date": "2026-12-16",
       "description": "Verb curriculum started (5/68)"
+    },
+    {
+      "id": "session_session-035_0_10_chill_rounds",
+      "name": "10 chill rounds",
+      "earned_date": "2026-12-17",
+      "description": "10 chill rounds"
+    },
+    {
+      "id": "session_session-035_1_first_3_day_streak",
+      "name": "First 3-day streak",
+      "earned_date": "2026-12-17",
+      "description": "First 3-day streak"
     }
   ],
   "preferences": {

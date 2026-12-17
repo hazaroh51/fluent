@@ -2,7 +2,7 @@
   "metadata": {
     "language": "German",
     "learner_name": "Hazar",
-    "total_sessions": 34
+    "total_sessions": 35
   },
   "sessions": [
     {
@@ -1296,6 +1296,41 @@
       "notes": "Chill round 9 with 5 curriculum verbs (10/68 total). 15/20.",
       "achievements_earned": [],
       "streak_day": 2
+    },
+    {
+      "session_id": "session-035",
+      "date": "2026-12-17",
+      "duration_minutes": 25,
+      "skills_practiced": [
+        "vocabulary"
+      ],
+      "command_used": "/fluent-vocab",
+      "exercises_completed": 20,
+      "accuracy": 0.85,
+      "score_breakdown": {
+        "vocabulary": 0.85
+      },
+      "topics_covered": [
+        "chill_flashcards",
+        "verb_curriculum"
+      ],
+      "breakthroughs": [
+        "ermöglichen (B2) guessed from möglich",
+        "berücksichtigen (B2) recalled without hint the day after learning",
+        "sich gewöhnen AN fixed",
+        "vorschlagen: vor + no extra n (progress)"
+      ],
+      "focus_next_session": [
+        "vorschlagen (g!)",
+        "überzeugen (TR→DE)",
+        "aufstehen vs aufwachen"
+      ],
+      "notes": "Chill round 10, started late 12-16 and finished 12-17 (container restarted mid-round; data on main intact). Saved as 12-17 → streak 3. 17/20. Curriculum 15/68.",
+      "achievements_earned": [
+        "chill_round_10",
+        "streak_3_days"
+      ],
+      "streak_day": 3
     }
   ],
   "milestones": [
@@ -1398,6 +1433,16 @@
       "date": "2026-12-16",
       "milestone": "Verb curriculum started (5/68)",
       "session_id": "session-033"
+    },
+    {
+      "date": "2026-12-17",
+      "milestone": "10 chill rounds",
+      "session_id": "session-035"
+    },
+    {
+      "date": "2026-12-17",
+      "milestone": "First 3-day streak",
+      "session_id": "session-035"
     }
   ]
 }
