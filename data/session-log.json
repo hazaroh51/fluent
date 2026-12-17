@@ -2,7 +2,7 @@
   "metadata": {
     "language": "German",
     "learner_name": "Hazar",
-    "total_sessions": 36
+    "total_sessions": 37
   },
   "sessions": [
     {
@@ -1364,6 +1364,38 @@
       "achievements_earned": [
         "vorschlagen_conquered"
       ],
+      "streak_day": 3
+    },
+    {
+      "session_id": "session-037",
+      "date": "2026-12-17",
+      "duration_minutes": 25,
+      "skills_practiced": [
+        "vocabulary"
+      ],
+      "command_used": "/fluent-vocab",
+      "exercises_completed": 20,
+      "accuracy": 0.9,
+      "score_breakdown": {
+        "vocabulary": 0.9
+      },
+      "topics_covered": [
+        "chill_flashcards",
+        "verb_curriculum"
+      ],
+      "breakthroughs": [
+        "18/20",
+        "bestätigen recalled with correct ae typing after not knowing it",
+        "berücksichtigen and kündigen recalled with no hint",
+        "vorschlagen correct via 'Vorschlag + en'"
+      ],
+      "focus_next_session": [
+        "helfen + Dativ (Ich helfe dir)",
+        "bestätigen",
+        "vorschlagen (g)"
+      ],
+      "notes": "Chill round 12 (3rd round on 12-17). 18/20. Curriculum 25/68.",
+      "achievements_earned": [],
       "streak_day": 3
     }
   ],

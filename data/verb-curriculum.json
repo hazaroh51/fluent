@@ -6,8 +6,8 @@
       "verb": "helfen",
       "perfekt": "hat geholfen",
       "tr": "yardım etmek (+Dat.)",
-      "introduced": false,
-      "introduced_on": null
+      "introduced": true,
+      "introduced_on": "2026-12-17"
     },
     {
       "level": "A2",
@@ -326,16 +326,16 @@
       "verb": "erledigen",
       "perfekt": "hat erledigt",
       "tr": "halletmek",
-      "introduced": false,
-      "introduced_on": null
+      "introduced": true,
+      "introduced_on": "2026-12-17"
     },
     {
       "level": "B1",
       "verb": "sich lohnen",
       "perfekt": "hat sich gelohnt",
       "tr": "değmek",
-      "introduced": false,
-      "introduced_on": null
+      "introduced": true,
+      "introduced_on": "2026-12-17"
     },
     {
       "level": "B1",
@@ -366,8 +366,8 @@
       "verb": "verlassen",
       "perfekt": "hat verlassen",
       "tr": "terk etmek, ayrılmak",
-      "introduced": false,
-      "introduced_on": null
+      "introduced": true,
+      "introduced_on": "2026-12-17"
     },
     {
       "level": "B1",
@@ -406,8 +406,8 @@
       "verb": "bestätigen",
       "perfekt": "hat bestätigt",
       "tr": "onaylamak, doğrulamak",
-      "introduced": false,
-      "introduced_on": null
+      "introduced": true,
+      "introduced_on": "2026-12-17"
     },
     {
       "level": "B2",

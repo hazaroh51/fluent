@@ -1,7 +1,7 @@
 {
   "metadata": {
     "last_updated": "2026-12-17",
-    "total_patterns_tracked": 117,
+    "total_patterns_tracked": 119,
     "language": "German"
   },
   "error_patterns": {
@@ -2883,14 +2883,14 @@
       "subcategory": "verb_curriculum",
       "description": "",
       "severity": "moderate",
-      "frequency": 2,
+      "frequency": 3,
       "mastery_level": 0,
       "difficulty_score": 0.5,
       "last_seen": "2026-12-17",
       "last_occurred": "2026-12-17",
       "next_review": "2026-12-18",
       "consecutive_correct": 0,
-      "consecutive_incorrect": 2,
+      "consecutive_incorrect": 3,
       "examples": [
         {
           "incorrect": "(unknown) → vırschlangen → 'ipucu mu?'",
@@ -2902,6 +2902,12 @@
           "incorrect": "vırschlangen ×2 → vorschlangen ×2 → vorschlaen",
           "correct": "vorschlagen (schlagen = vurmak; Schlange = yılan)",
           "context": "Chill round 10 #2, #20 — progress: vor ✅, extra n removed; g still missing",
+          "date": "2026-12-17"
+        },
+        {
+          "incorrect": "vorschlaen (with hint)",
+          "correct": "vorschlagen (Vorschlag + en) — ✅ at #20",
+          "context": "Chill round 12 #18",
           "date": "2026-12-17"
         }
       ],
@@ -3063,6 +3069,52 @@
           "incorrect": "kesmek",
           "correct": "feshetmek / istifa etmek (kesmek = schneiden)",
           "context": "Chill round 11 #15 (✂️ emoji misled)",
+          "date": "2026-12-17"
+        }
+      ],
+      "notes": ""
+    },
+    "cv_bestaetigen": {
+      "category": "vocabulary",
+      "subcategory": "verb_curriculum",
+      "description": "",
+      "severity": "minor",
+      "frequency": 1,
+      "mastery_level": 0,
+      "difficulty_score": 0.4,
+      "last_seen": "2026-12-17",
+      "last_occurred": "2026-12-17",
+      "next_review": "2026-12-18",
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 1,
+      "examples": [
+        {
+          "incorrect": "katılmak",
+          "correct": "bestätigen = onaylamak (✅ later as 'bestaetigen')",
+          "context": "Chill round 12 #5",
+          "date": "2026-12-17"
+        }
+      ],
+      "notes": ""
+    },
+    "helfen_dativ": {
+      "category": "grammar",
+      "subcategory": "dativ_verbs",
+      "description": "",
+      "severity": "minor",
+      "frequency": 1,
+      "mastery_level": 0,
+      "difficulty_score": 0.3,
+      "last_seen": "2026-12-17",
+      "last_occurred": "2026-12-17",
+      "next_review": "2026-12-18",
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 1,
+      "examples": [
+        {
+          "incorrect": "(sentence not given)",
+          "correct": "Ich helfe dir (Dativ)",
+          "context": "Chill round 12 #14",
           "date": "2026-12-17"
         }
       ],
