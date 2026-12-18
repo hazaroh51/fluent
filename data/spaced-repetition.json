@@ -1,12 +1,13 @@
 {
   "metadata": {
     "algorithm": "SM-2",
-    "last_updated": "2026-12-17",
-    "total_items_tracked": 277,
+    "last_updated": "2026-12-18",
+    "total_items_tracked": 284,
     "language": "German"
   },
   "review_queue": {
     "today": [
+      "nvv_entscheidung_treffen",
       "nvv_wert_legen",
       "nvv_einfluss_nehmen",
       "vocab_der_anstieg",
@@ -208,21 +209,18 @@
       "new_der_topf",
       "rule_zunehmen_fallback",
       "new_der_muell",
-      "cv_anrufen",
-      "cv_erinnern_spelling",
-      "vocab_der_hinweis",
-      "hinweisen_vs_betonen",
-      "cv_berucksichtigen"
-    ],
-    "tomorrow": [
-      "nvv_entscheidung_treffen",
       "cv_sich_erinnern_an",
+      "cv_anrufen",
       "cv_sich_gewoehnen_an",
       "cv_verursachen",
       "cv_kuendigen",
+      "cv_erinnern_spelling",
       "cv_aufstehen",
       "cv_sich_beschweren_ueber",
       "cv_ausgeben",
+      "vocab_der_hinweis",
+      "hinweisen_vs_betonen",
+      "cv_berucksichtigen",
       "cv_sparen",
       "cv_bezahlen",
       "cv_sich_entschuldigen",
@@ -232,15 +230,23 @@
       "aufstehen_vs_aufwachen",
       "cv_schaffen",
       "cv_zeigen",
-      "cv_leihen",
       "cv_foerdern",
       "cv_verlaengern",
+      "helfen_dativ"
+    ],
+    "tomorrow": [
       "cv_erledigen",
       "cv_helfen",
       "cv_bestaetigen",
       "cv_sich_lohnen",
       "cv_verlassen",
-      "helfen_dativ"
+      "cv_kennen",
+      "cv_wissen",
+      "cv_ablehnen",
+      "cv_annehmen",
+      "cv_erfordern",
+      "vocab_absagen",
+      "kennen_vs_kennenlernen"
     ],
     "this_week": [
       "nvv_frage_stellen",
@@ -270,8 +276,8 @@
       "new_der_termin",
       "new_die_heizung",
       "new_hinweisen_auf",
-      "cv_vorschlagen",
-      "cv_beruecksichtigen"
+      "cv_beruecksichtigen",
+      "cv_leihen"
     ],
     "later": [
       "vocab_sich_bewerben",
@@ -289,7 +295,8 @@
       "pverb_abhaengen_von",
       "verb_verbessern",
       "user_geduldig",
-      "new_die_kaution"
+      "new_die_kaution",
+      "cv_vorschlagen"
     ]
   },
   "items": {
@@ -7714,16 +7721,16 @@
       "category": "verb_curriculum_B1",
       "difficulty": "B1",
       "created_date": "2026-12-16",
-      "due_date": "2026-12-23",
-      "interval_days": 6,
-      "repetitions": 2,
-      "easiness_factor": 1.92,
-      "consecutive_correct": 2,
+      "due_date": "2026-12-30",
+      "interval_days": 12,
+      "repetitions": 3,
+      "easiness_factor": 1.78,
+      "consecutive_correct": 3,
       "consecutive_incorrect": 0,
-      "last_reviewed": "2026-12-17",
+      "last_reviewed": "2026-12-18",
       "last_quality": 3,
       "mastery_level": 0,
-      "total_reviews": 3,
+      "total_reviews": 4,
       "priority": "high",
       "review_history": [
         {
@@ -7738,6 +7745,11 @@
         },
         {
           "date": "2026-12-17",
+          "quality": 3,
+          "score": 0
+        },
+        {
+          "date": "2026-12-18",
           "quality": 3,
           "score": 0
         }
@@ -8112,21 +8124,26 @@
       "category": "verb_curriculum_B1",
       "difficulty": "B1",
       "created_date": "2026-12-17",
-      "due_date": "2026-12-18",
-      "interval_days": 1,
-      "repetitions": 1,
-      "easiness_factor": 2.6,
-      "consecutive_correct": 1,
+      "due_date": "2026-12-24",
+      "interval_days": 6,
+      "repetitions": 2,
+      "easiness_factor": 2.46,
+      "consecutive_correct": 2,
       "consecutive_incorrect": 0,
-      "last_reviewed": "2026-12-17",
-      "last_quality": 5,
+      "last_reviewed": "2026-12-18",
+      "last_quality": 3,
       "mastery_level": 0,
-      "total_reviews": 1,
+      "total_reviews": 2,
       "priority": "high",
       "review_history": [
         {
           "date": "2026-12-17",
           "quality": 5,
+          "score": 0
+        },
+        {
+          "date": "2026-12-18",
+          "quality": 3,
           "score": 0
         }
       ]
@@ -8193,17 +8210,24 @@
       "category": "verb_curriculum_B1",
       "difficulty": "B1",
       "created_date": "2026-12-17",
-      "due_date": "2026-12-18",
+      "due_date": "2026-12-19",
       "interval_days": 1,
-      "repetitions": 0,
-      "easiness_factor": 2.5,
-      "consecutive_correct": 0,
+      "repetitions": 1,
+      "easiness_factor": 2.6,
+      "consecutive_correct": 1,
       "consecutive_incorrect": 0,
-      "last_reviewed": "2026-12-17",
+      "last_reviewed": "2026-12-18",
       "last_quality": 5,
       "mastery_level": 0,
-      "total_reviews": 0,
-      "priority": "medium"
+      "total_reviews": 1,
+      "priority": "medium",
+      "review_history": [
+        {
+          "date": "2026-12-18",
+          "quality": 5,
+          "score": 0
+        }
+      ]
     },
     "cv_helfen": {
       "id": "cv_helfen",
@@ -8213,17 +8237,24 @@
       "category": "verb_curriculum_A2",
       "difficulty": "A2",
       "created_date": "2026-12-17",
-      "due_date": "2026-12-18",
+      "due_date": "2026-12-19",
       "interval_days": 1,
-      "repetitions": 0,
+      "repetitions": 1,
       "easiness_factor": 2.5,
-      "consecutive_correct": 0,
+      "consecutive_correct": 1,
       "consecutive_incorrect": 0,
-      "last_reviewed": "2026-12-17",
+      "last_reviewed": "2026-12-18",
       "last_quality": 4,
       "mastery_level": 0,
-      "total_reviews": 0,
-      "priority": "medium"
+      "total_reviews": 1,
+      "priority": "medium",
+      "review_history": [
+        {
+          "date": "2026-12-18",
+          "quality": 4,
+          "score": 0
+        }
+      ]
     },
     "cv_bestaetigen": {
       "id": "cv_bestaetigen",
@@ -8233,17 +8264,24 @@
       "category": "verb_curriculum_B2",
       "difficulty": "B2",
       "created_date": "2026-12-17",
-      "due_date": "2026-12-18",
+      "due_date": "2026-12-19",
       "interval_days": 1,
-      "repetitions": 0,
-      "easiness_factor": 2.5,
-      "consecutive_correct": 0,
+      "repetitions": 1,
+      "easiness_factor": 2.36,
+      "consecutive_correct": 1,
       "consecutive_incorrect": 0,
-      "last_reviewed": "2026-12-17",
+      "last_reviewed": "2026-12-18",
       "last_quality": 3,
       "mastery_level": 0,
-      "total_reviews": 0,
-      "priority": "high"
+      "total_reviews": 1,
+      "priority": "high",
+      "review_history": [
+        {
+          "date": "2026-12-18",
+          "quality": 3,
+          "score": 0
+        }
+      ]
     },
     "cv_sich_lohnen": {
       "id": "cv_sich_lohnen",
@@ -8253,17 +8291,24 @@
       "category": "verb_curriculum_B1",
       "difficulty": "B1",
       "created_date": "2026-12-17",
-      "due_date": "2026-12-18",
+      "due_date": "2026-12-19",
       "interval_days": 1,
-      "repetitions": 0,
-      "easiness_factor": 2.5,
-      "consecutive_correct": 0,
+      "repetitions": 1,
+      "easiness_factor": 2.36,
+      "consecutive_correct": 1,
       "consecutive_incorrect": 0,
-      "last_reviewed": "2026-12-17",
-      "last_quality": 4,
+      "last_reviewed": "2026-12-18",
+      "last_quality": 3,
       "mastery_level": 0,
-      "total_reviews": 0,
-      "priority": "medium"
+      "total_reviews": 1,
+      "priority": "medium",
+      "review_history": [
+        {
+          "date": "2026-12-18",
+          "quality": 3,
+          "score": 0
+        }
+      ]
     },
     "cv_verlassen": {
       "id": "cv_verlassen",
@@ -8273,17 +8318,24 @@
       "category": "verb_curriculum_B1",
       "difficulty": "B1",
       "created_date": "2026-12-17",
-      "due_date": "2026-12-18",
+      "due_date": "2026-12-19",
       "interval_days": 1,
-      "repetitions": 0,
-      "easiness_factor": 2.5,
-      "consecutive_correct": 0,
+      "repetitions": 1,
+      "easiness_factor": 2.6,
+      "consecutive_correct": 1,
       "consecutive_incorrect": 0,
-      "last_reviewed": "2026-12-17",
+      "last_reviewed": "2026-12-18",
       "last_quality": 5,
       "mastery_level": 0,
-      "total_reviews": 0,
-      "priority": "medium"
+      "total_reviews": 1,
+      "priority": "medium",
+      "review_history": [
+        {
+          "date": "2026-12-18",
+          "quality": 5,
+          "score": 0
+        }
+      ]
     },
     "helfen_dativ": {
       "id": "helfen_dativ",
@@ -8300,6 +8352,146 @@
       "consecutive_correct": 0,
       "consecutive_incorrect": 1,
       "last_reviewed": "2026-12-17",
+      "last_quality": 2,
+      "mastery_level": 0,
+      "total_reviews": 0,
+      "priority": "high"
+    },
+    "cv_kennen": {
+      "id": "cv_kennen",
+      "type": "vocabulary",
+      "content": "kennen (hat gekannt) vs kennenlernen",
+      "answer": "tanımak (kişi/yer) vs tanışmak",
+      "category": "verb_curriculum_A2",
+      "difficulty": "A2",
+      "created_date": "2026-12-18",
+      "due_date": "2026-12-19",
+      "interval_days": 1,
+      "repetitions": 0,
+      "easiness_factor": 2.5,
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 0,
+      "last_reviewed": "2026-12-18",
+      "last_quality": 3,
+      "mastery_level": 0,
+      "total_reviews": 0,
+      "priority": "medium"
+    },
+    "cv_wissen": {
+      "id": "cv_wissen",
+      "type": "vocabulary",
+      "content": "wissen (weiß, weißt, weiß; hat gewusst) — Ich weiß es nicht.",
+      "answer": "bilmek (bilgi)",
+      "category": "verb_curriculum_A2",
+      "difficulty": "A2",
+      "created_date": "2026-12-18",
+      "due_date": "2026-12-19",
+      "interval_days": 1,
+      "repetitions": 0,
+      "easiness_factor": 2.5,
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 0,
+      "last_reviewed": "2026-12-18",
+      "last_quality": 5,
+      "mastery_level": 0,
+      "total_reviews": 0,
+      "priority": "medium"
+    },
+    "cv_ablehnen": {
+      "id": "cv_ablehnen",
+      "type": "vocabulary",
+      "content": "ablehnen (hat abgelehnt) / die Ablehnung ≠ absagen (iptal)",
+      "answer": "reddetmek / ret",
+      "category": "verb_curriculum_B1",
+      "difficulty": "B1",
+      "created_date": "2026-12-18",
+      "due_date": "2026-12-19",
+      "interval_days": 1,
+      "repetitions": 0,
+      "easiness_factor": 2.5,
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 0,
+      "last_reviewed": "2026-12-18",
+      "last_quality": 5,
+      "mastery_level": 0,
+      "total_reviews": 0,
+      "priority": "medium"
+    },
+    "cv_annehmen": {
+      "id": "cv_annehmen",
+      "type": "vocabulary",
+      "content": "annehmen (nimmt … an, hat angenommen) — Angebot annehmen / Ich nehme an, dass …",
+      "answer": "kabul etmek / varsaymak",
+      "category": "verb_curriculum_B1",
+      "difficulty": "B1",
+      "created_date": "2026-12-18",
+      "due_date": "2026-12-19",
+      "interval_days": 1,
+      "repetitions": 0,
+      "easiness_factor": 2.5,
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 0,
+      "last_reviewed": "2026-12-18",
+      "last_quality": 1,
+      "mastery_level": 0,
+      "total_reviews": 0,
+      "priority": "high"
+    },
+    "cv_erfordern": {
+      "id": "cv_erfordern",
+      "type": "vocabulary",
+      "content": "erfordern (hat erfordert) — Das erfordert viel Zeit.",
+      "answer": "gerektirmek",
+      "category": "verb_curriculum_B2",
+      "difficulty": "B2",
+      "created_date": "2026-12-18",
+      "due_date": "2026-12-19",
+      "interval_days": 1,
+      "repetitions": 0,
+      "easiness_factor": 2.5,
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 0,
+      "last_reviewed": "2026-12-18",
+      "last_quality": 2,
+      "mastery_level": 0,
+      "total_reviews": 0,
+      "priority": "high"
+    },
+    "vocab_absagen": {
+      "id": "vocab_absagen",
+      "type": "vocabulary",
+      "content": "absagen (hat abgesagt)",
+      "answer": "iptal etmek (randevu vb.)",
+      "category": "everyday_verbs",
+      "difficulty": "B1",
+      "created_date": "2026-12-18",
+      "due_date": "2026-12-19",
+      "interval_days": 1,
+      "repetitions": 0,
+      "easiness_factor": 2.5,
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 0,
+      "last_reviewed": "2026-12-18",
+      "last_quality": 3,
+      "mastery_level": 0,
+      "total_reviews": 0,
+      "priority": "low"
+    },
+    "kennen_vs_kennenlernen": {
+      "id": "kennen_vs_kennenlernen",
+      "type": "error_pattern",
+      "content": "kennen = tanışmak",
+      "answer": "kennen = tanımak / kennenlernen = tanışmak",
+      "category": "vocabulary",
+      "difficulty": "",
+      "created_date": "2026-12-18",
+      "due_date": "2026-12-19",
+      "interval_days": 1,
+      "repetitions": 0,
+      "easiness_factor": 2.5,
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 1,
+      "last_reviewed": "2026-12-18",
       "last_quality": 2,
       "mastery_level": 0,
       "total_reviews": 0,

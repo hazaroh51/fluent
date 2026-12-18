@@ -78,16 +78,16 @@
       "verb": "wissen",
       "perfekt": "hat gewusst",
       "tr": "bilmek (bilgi)",
-      "introduced": false,
-      "introduced_on": null
+      "introduced": true,
+      "introduced_on": "2026-12-18"
     },
     {
       "level": "A2",
       "verb": "kennen",
       "perfekt": "hat gekannt",
       "tr": "tanımak, bilmek (kişi/yer)",
-      "introduced": false,
-      "introduced_on": null
+      "introduced": true,
+      "introduced_on": "2026-12-18"
     },
     {
       "level": "A2",
@@ -270,16 +270,16 @@
       "verb": "ablehnen",
       "perfekt": "hat abgelehnt",
       "tr": "reddetmek",
-      "introduced": false,
-      "introduced_on": null
+      "introduced": true,
+      "introduced_on": "2026-12-18"
     },
     {
       "level": "B1",
       "verb": "annehmen",
       "perfekt": "hat angenommen",
       "tr": "kabul etmek; varsaymak",
-      "introduced": false,
-      "introduced_on": null
+      "introduced": true,
+      "introduced_on": "2026-12-18"
     },
     {
       "level": "B1",
@@ -422,8 +422,8 @@
       "verb": "erfordern",
       "perfekt": "hat erfordert",
       "tr": "gerektirmek",
-      "introduced": false,
-      "introduced_on": null
+      "introduced": true,
+      "introduced_on": "2026-12-18"
     },
     {
       "level": "B2",
