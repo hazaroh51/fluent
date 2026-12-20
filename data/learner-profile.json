@@ -15,10 +15,10 @@
     "study_plan": "Sprachschule in Duisburg → DSH → BWL-Studium in Deutschland; wants to work in Germany afterwards"
   },
   "profile_created": "2026-11-09",
-  "last_updated": "2026-12-18",
-  "current_streak_days": 4,
-  "total_sessions": 38,
-  "total_study_minutes": 923,
+  "last_updated": "2026-12-20",
+  "current_streak_days": 1,
+  "total_sessions": 39,
+  "total_study_minutes": 948,
   "skills": {
     "writing": {
       "current_level": 1,
@@ -34,9 +34,9 @@
     },
     "vocabulary": {
       "current_level": 1,
-      "confidence": 80,
-      "last_practiced": "2026-12-18",
-      "total_practice_time": 613
+      "confidence": 77,
+      "last_practiced": "2026-12-20",
+      "total_practice_time": 638
     },
     "reading": {
       "current_level": 1,
@@ -201,6 +201,12 @@
       "name": "First 4-day streak",
       "earned_date": "2026-12-18",
       "description": "First 4-day streak"
+    },
+    {
+      "id": "session_session-039_0_verb_curriculum_past_halfway",
+      "name": "Verb curriculum past halfway (35/68)",
+      "earned_date": "2026-12-20",
+      "description": "Verb curriculum past halfway (35/68)"
     }
   ],
   "preferences": {

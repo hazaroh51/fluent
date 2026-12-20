@@ -38,8 +38,8 @@
       "verb": "öffnen",
       "perfekt": "hat geöffnet",
       "tr": "açmak",
-      "introduced": false,
-      "introduced_on": null
+      "introduced": true,
+      "introduced_on": "2026-12-20"
     },
     {
       "level": "A2",
@@ -110,8 +110,8 @@
       "verb": "bleiben",
       "perfekt": "ist geblieben",
       "tr": "kalmak",
-      "introduced": false,
-      "introduced_on": null
+      "introduced": true,
+      "introduced_on": "2026-12-20"
     },
     {
       "level": "A2",
@@ -222,8 +222,8 @@
       "verb": "sich verabreden",
       "perfekt": "hat sich verabredet",
       "tr": "buluşma ayarlamak",
-      "introduced": false,
-      "introduced_on": null
+      "introduced": true,
+      "introduced_on": "2026-12-20"
     },
     {
       "level": "B1",
@@ -358,8 +358,8 @@
       "verb": "erfahren",
       "perfekt": "hat erfahren",
       "tr": "öğrenmek (haber almak)",
-      "introduced": false,
-      "introduced_on": null
+      "introduced": true,
+      "introduced_on": "2026-12-20"
     },
     {
       "level": "B1",
@@ -398,8 +398,8 @@
       "verb": "beitragen zu",
       "perfekt": "hat beigetragen",
       "tr": "…e katkıda bulunmak",
-      "introduced": false,
-      "introduced_on": null
+      "introduced": true,
+      "introduced_on": "2026-12-20"
     },
     {
       "level": "B2",

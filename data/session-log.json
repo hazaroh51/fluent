@@ -2,7 +2,7 @@
   "metadata": {
     "language": "German",
     "learner_name": "Hazar",
-    "total_sessions": 38
+    "total_sessions": 39
   },
   "sessions": [
     {
@@ -1433,6 +1433,39 @@
         "streak_4_days"
       ],
       "streak_day": 4
+    },
+    {
+      "session_id": "session-039",
+      "date": "2026-12-20",
+      "duration_minutes": 25,
+      "skills_practiced": [
+        "vocabulary"
+      ],
+      "command_used": "/fluent-vocab",
+      "exercises_completed": 20,
+      "accuracy": 0.7,
+      "score_breakdown": {
+        "vocabulary": 0.7
+      },
+      "topics_covered": [
+        "chill_flashcards",
+        "verb_curriculum"
+      ],
+      "breakthroughs": [
+        "annehmen correct first try (after 3 confusions last time)",
+        "erfordern correct with no hint",
+        "vorschlagen correct with no hint",
+        "bleiben → geblieben ie correct (only ge-/-en missing)"
+      ],
+      "focus_next_session": [
+        "erfahren (≠ Erfahrung)",
+        "leihen spelling (h, not ch)",
+        "ist geblieben",
+        "beitragen zu"
+      ],
+      "notes": "Missed 12-19 → streak reset to 1. Chill round 14: 14/20. Curriculum 35/68.",
+      "achievements_earned": [],
+      "streak_day": 1
     }
   ],
   "milestones": [
@@ -1550,6 +1583,11 @@
       "date": "2026-12-18",
       "milestone": "First 4-day streak",
       "session_id": "session-038"
+    },
+    {
+      "date": "2026-12-20",
+      "milestone": "Verb curriculum past halfway (35/68)",
+      "session_id": "session-039"
     }
   ]
 }
