@@ -17,8 +17,8 @@
   "profile_created": "2026-11-09",
   "last_updated": "2026-12-20",
   "current_streak_days": 1,
-  "total_sessions": 39,
-  "total_study_minutes": 948,
+  "total_sessions": 40,
+  "total_study_minutes": 973,
   "skills": {
     "writing": {
       "current_level": 1,
@@ -40,9 +40,9 @@
     },
     "reading": {
       "current_level": 1,
-      "confidence": 48,
-      "last_practiced": "2026-11-12",
-      "total_practice_time": 45
+      "confidence": 64,
+      "last_practiced": "2026-12-20",
+      "total_practice_time": 70
     },
     "listening": {
       "current_level": 0,
@@ -207,6 +207,18 @@
       "name": "Verb curriculum past halfway (35/68)",
       "earned_date": "2026-12-20",
       "description": "Verb curriculum past halfway (35/68)"
+    },
+    {
+      "id": "session_session-040_0_first_reading_text_answered_7",
+      "name": "First reading text answered 7/7",
+      "earned_date": "2026-12-20",
+      "description": "First reading text answered 7/7"
+    },
+    {
+      "id": "session_session-040_1_40_sessions_completed",
+      "name": "40 sessions completed",
+      "earned_date": "2026-12-20",
+      "description": "40 sessions completed"
     }
   ],
   "preferences": {

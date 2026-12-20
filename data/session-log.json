@@ -2,7 +2,7 @@
   "metadata": {
     "language": "German",
     "learner_name": "Hazar",
-    "total_sessions": 39
+    "total_sessions": 40
   },
   "sessions": [
     {
@@ -1466,6 +1466,45 @@
       "notes": "Missed 12-19 → streak reset to 1. Chill round 14: 14/20. Curriculum 35/68.",
       "achievements_earned": [],
       "streak_day": 1
+    },
+    {
+      "session_id": "session-040",
+      "date": "2026-12-20",
+      "duration_minutes": 25,
+      "skills_practiced": [
+        "reading"
+      ],
+      "command_used": "/fluent-reading",
+      "exercises_completed": 7,
+      "accuracy": 1.0,
+      "score_breakdown": {
+        "reading": 1.0
+      },
+      "topics_covered": [
+        "reading_comprehension",
+        "housing_bureaucracy",
+        "true_false_evidence",
+        "inference_tone",
+        "vocab_spotting"
+      ],
+      "breakthroughs": [
+        "7/7 — all questions answered correctly",
+        "Gave evidence for richtig/falsch WITHOUT being reminded (first time)",
+        "Answered detail questions in German with correct weil-clauses",
+        "Fixed hatte → applied in next answer",
+        "Found 8 learned words in an authentic-style text (20 were present)",
+        "Used chill-mode knowledge (Warmmiete) to answer"
+      ],
+      "focus_next_session": [
+        "Inference: address tone/attitude",
+        "haben vs sein in Perfekt (lesen → hat)",
+        "Give meanings in word hunt"
+      ],
+      "notes": "Reading text 3 (Ankommen in Duisburg, ~250 words, B1+/B2), built from recently learned vocab. Big improvement in exam strategy (evidence given unprompted, German answers).",
+      "achievements_earned": [
+        "reading_7_of_7"
+      ],
+      "streak_day": 1
     }
   ],
   "milestones": [
@@ -1588,6 +1627,16 @@
       "date": "2026-12-20",
       "milestone": "Verb curriculum past halfway (35/68)",
       "session_id": "session-039"
+    },
+    {
+      "date": "2026-12-20",
+      "milestone": "First reading text answered 7/7",
+      "session_id": "session-040"
+    },
+    {
+      "date": "2026-12-20",
+      "milestone": "40 sessions completed",
+      "session_id": "session-040"
     }
   ]
 }
