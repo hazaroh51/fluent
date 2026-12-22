@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "last_updated": "2026-12-20",
-    "total_patterns_tracked": 128,
+    "last_updated": "2026-12-22",
+    "total_patterns_tracked": 130,
     "language": "German"
   },
   "error_patterns": {
@@ -3341,6 +3341,52 @@
           "correct": "er hat ihn gelesen",
           "context": "Reading 3 Q4 justification",
           "date": "2026-12-20"
+        }
+      ],
+      "notes": ""
+    },
+    "annehmen_vs_bestaetigen": {
+      "category": "vocabulary",
+      "subcategory": "verb_confusion",
+      "description": "",
+      "severity": "moderate",
+      "frequency": 1,
+      "mastery_level": 0,
+      "difficulty_score": 0.6,
+      "last_seen": "2026-12-22",
+      "last_occurred": "2026-12-22",
+      "next_review": "2026-12-23",
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 1,
+      "examples": [
+        {
+          "incorrect": "annehmen = onaylamak / onaylamak = annehmen / anneheni",
+          "correct": "annehmen = kabul etmek (🎁); bestätigen = onaylamak (📧)",
+          "context": "Chill round 15 #9, #15, #17 — swapped both directions",
+          "date": "2026-12-22"
+        }
+      ],
+      "notes": ""
+    },
+    "cv_beitragen_zu": {
+      "category": "vocabulary",
+      "subcategory": "verb_curriculum",
+      "description": "",
+      "severity": "minor",
+      "frequency": 1,
+      "mastery_level": 0,
+      "difficulty_score": 0.4,
+      "last_seen": "2026-12-22",
+      "last_occurred": "2026-12-22",
+      "next_review": "2026-12-23",
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 1,
+      "examples": [
+        {
+          "incorrect": "(needed hint) 'katkı'",
+          "correct": "beitragen zu = katkıda bulunmak",
+          "context": "Chill round 15 #5",
+          "date": "2026-12-22"
         }
       ],
       "notes": ""

@@ -254,8 +254,8 @@
       "verb": "überlegen",
       "perfekt": "hat überlegt",
       "tr": "düşünüp taşınmak",
-      "introduced": false,
-      "introduced_on": null
+      "introduced": true,
+      "introduced_on": "2026-12-22"
     },
     {
       "level": "B1",
@@ -374,16 +374,16 @@
       "verb": "vermeiden",
       "perfekt": "hat vermieden",
       "tr": "kaçınmak",
-      "introduced": false,
-      "introduced_on": null
+      "introduced": true,
+      "introduced_on": "2026-12-22"
     },
     {
       "level": "B1",
       "verb": "verhindern",
       "perfekt": "hat verhindert",
       "tr": "önlemek",
-      "introduced": false,
-      "introduced_on": null
+      "introduced": true,
+      "introduced_on": "2026-12-22"
     },
     {
       "level": "B2",
@@ -454,16 +454,16 @@
       "verb": "herausfinden",
       "perfekt": "hat herausgefunden",
       "tr": "ortaya çıkarmak, bulmak",
-      "introduced": false,
-      "introduced_on": null
+      "introduced": true,
+      "introduced_on": "2026-12-22"
     },
     {
       "level": "B2",
       "verb": "sich auswirken auf",
       "perfekt": "hat sich ausgewirkt",
       "tr": "…i etkilemek",
-      "introduced": false,
-      "introduced_on": null
+      "introduced": true,
+      "introduced_on": "2026-12-22"
     },
     {
       "level": "B2",

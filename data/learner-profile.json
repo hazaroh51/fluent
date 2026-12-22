@@ -15,10 +15,10 @@
     "study_plan": "Sprachschule in Duisburg → DSH → BWL-Studium in Deutschland; wants to work in Germany afterwards"
   },
   "profile_created": "2026-11-09",
-  "last_updated": "2026-12-20",
+  "last_updated": "2026-12-22",
   "current_streak_days": 1,
-  "total_sessions": 40,
-  "total_study_minutes": 973,
+  "total_sessions": 41,
+  "total_study_minutes": 998,
   "skills": {
     "writing": {
       "current_level": 1,
@@ -34,9 +34,9 @@
     },
     "vocabulary": {
       "current_level": 1,
-      "confidence": 77,
-      "last_practiced": "2026-12-20",
-      "total_practice_time": 638
+      "confidence": 78,
+      "last_practiced": "2026-12-22",
+      "total_practice_time": 663
     },
     "reading": {
       "current_level": 1,
@@ -219,6 +219,12 @@
       "name": "40 sessions completed",
       "earned_date": "2026-12-20",
       "description": "40 sessions completed"
+    },
+    {
+      "id": "session_session-041_0_verb_curriculum_40_68",
+      "name": "Verb curriculum 40/68",
+      "earned_date": "2026-12-22",
+      "description": "Verb curriculum 40/68"
     }
   ],
   "preferences": {
@@ -239,6 +245,7 @@
     "scaffolding_note": "When learner says 'yapamam/yapamadım' on production tasks, split into steps or give a fill-in template — he then usually succeeds. Encourage confidence.",
     "casual_vocab_format": "Learner likes 'chill mode': rapid TR↔DE verb flashcards, alternating direction, very short feedback (meaning + Perfekt + 1 example), and missed items re-inserted a few cards later in the same session.",
     "chill_mode_mix": "(2026-12-15) Chill rounds: ~60% due review + ~40% NEW words (6-8 per round), mixed themes chosen by tutor (kitchen/food, home & daily life in Duisburg, Behörde/official, DSH academic). Introduce each new word first (meaning + example), quiz it a few cards later. Add new words to SR via new_vocabulary at session end.",
-    "verb_curriculum": "Learner asked (2026-12-16) to add A2/B1/B2 verbs to the cards. List in data/verb-curriculum.json (68 verbs). In each chill round introduce 4-6 not-yet-introduced verbs (rotate levels), add them to SR at session end, mark introduced=true."
+    "verb_curriculum": "Learner asked (2026-12-16) to add A2/B1/B2 verbs to the cards. List in data/verb-curriculum.json (68 verbs). In each chill round introduce 4-6 not-yet-introduced verbs (rotate levels), add them to SR at session end, mark introduced=true.",
+    "c1_plan_offered": "2026-12-20: Learner said C1 texts are hard (B1/B2 fine). Offered 3-part plan: (1) C1 academic vocab list in chill rounds, (2) 'sentence decoding' lessons (Nominalstil, Partizipialattribute), (3) graded reading B2+→C1. Not yet started — offer again."
   }
 }

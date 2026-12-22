@@ -2,7 +2,7 @@
   "metadata": {
     "language": "German",
     "learner_name": "Hazar",
-    "total_sessions": 40
+    "total_sessions": 41
   },
   "sessions": [
     {
@@ -1505,6 +1505,40 @@
         "reading_7_of_7"
       ],
       "streak_day": 1
+    },
+    {
+      "session_id": "session-041",
+      "date": "2026-12-22",
+      "duration_minutes": 25,
+      "skills_practiced": [
+        "vocabulary"
+      ],
+      "command_used": "/fluent-vocab",
+      "exercises_completed": 20,
+      "accuracy": 0.8,
+      "score_breakdown": {
+        "vocabulary": 0.8
+      },
+      "topics_covered": [
+        "chill_flashcards",
+        "verb_curriculum",
+        "b2_c1_prep"
+      ],
+      "breakthroughs": [
+        "erfahren correct on first try (after 'deneyim' ×2)",
+        "leihen spelled correctly (no 'laihen'/'leichen')",
+        "bin geblieben — full Perfekt correct",
+        "Two B2 verbs (sich auswirken auf, herausfinden) learned and recalled",
+        "vermeiden vs verhindern distinguished"
+      ],
+      "focus_next_session": [
+        "annehmen (kabul) vs bestätigen (onay) — swapped both ways",
+        "beitragen zu",
+        "sich auswirken in sentence (wirkt sich … aus)"
+      ],
+      "notes": "Missed 12-21 → streak 1. Learner previously asked about C1 reading difficulty; plan offered (C1 vocab list + sentence-decoding lessons + graded reading) — learner chose chill mode for now. Curriculum 40/68.",
+      "achievements_earned": [],
+      "streak_day": 1
     }
   ],
   "milestones": [
@@ -1637,6 +1671,11 @@
       "date": "2026-12-20",
       "milestone": "40 sessions completed",
       "session_id": "session-040"
+    },
+    {
+      "date": "2026-12-22",
+      "milestone": "Verb curriculum 40/68",
+      "session_id": "session-041"
     }
   ]
 }
