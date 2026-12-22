@@ -1,7 +1,7 @@
 {
   "metadata": {
     "last_updated": "2026-12-22",
-    "total_patterns_tracked": 130,
+    "total_patterns_tracked": 132,
     "language": "German"
   },
   "error_patterns": {
@@ -2024,21 +2024,15 @@
       "subcategory": "keyboard",
       "description": "",
       "severity": "minor",
-      "frequency": 5,
+      "frequency": 6,
       "mastery_level": 0,
       "difficulty_score": 0.1,
-      "last_seen": "2026-12-17",
-      "last_occurred": "2026-12-17",
-      "next_review": "2026-12-18",
+      "last_seen": "2026-12-22",
+      "last_occurred": "2026-12-22",
+      "next_review": "2026-12-23",
       "consecutive_correct": 0,
-      "consecutive_incorrect": 5,
+      "consecutive_incorrect": 6,
       "examples": [
-        {
-          "incorrect": "erkleart",
-          "correct": "erklaert / erklärt",
-          "context": "Verb review card 9",
-          "date": "2026-11-26"
-        },
         {
           "incorrect": "Wohnheimpleatze / Pleatze / migliche / genung",
           "correct": "Wohnheimplätze / Plätze / mögliche / genug",
@@ -2062,6 +2056,12 @@
           "correct": "verlaengern / verlängern",
           "context": "Chill round 11 #16",
           "date": "2026-12-17"
+        },
+        {
+          "incorrect": "Besteatigen",
+          "correct": "bestaetigen / bestätigen",
+          "context": "Chill round 16 #1",
+          "date": "2026-12-22"
         }
       ],
       "notes": "Meaning known; only typing order. Handwriting in exam will use ä."
@@ -3166,20 +3166,26 @@
       "subcategory": "verb_curriculum",
       "description": "",
       "severity": "minor",
-      "frequency": 1,
+      "frequency": 2,
       "mastery_level": 0,
       "difficulty_score": 0.5,
-      "last_seen": "2026-12-18",
-      "last_occurred": "2026-12-18",
-      "next_review": "2026-12-19",
+      "last_seen": "2026-12-22",
+      "last_occurred": "2026-12-22",
+      "next_review": "2026-12-23",
       "consecutive_correct": 0,
-      "consecutive_incorrect": 1,
+      "consecutive_incorrect": 2,
       "examples": [
         {
           "incorrect": "(forgot) / erforden",
           "correct": "erfordern = gerektirmek",
           "context": "Chill round 13 #15, #20",
           "date": "2026-12-18"
+        },
+        {
+          "incorrect": "zaman geçirmek",
+          "correct": "erfordern = gerektirmek",
+          "context": "Chill round 16 #19 (misled by 'viel Zeit')",
+          "date": "2026-12-22"
         }
       ],
       "notes": ""
@@ -3386,6 +3392,52 @@
           "incorrect": "(needed hint) 'katkı'",
           "correct": "beitragen zu = katkıda bulunmak",
           "context": "Chill round 15 #5",
+          "date": "2026-12-22"
+        }
+      ],
+      "notes": ""
+    },
+    "cv_gelten_als": {
+      "category": "vocabulary",
+      "subcategory": "verb_curriculum",
+      "description": "",
+      "severity": "moderate",
+      "frequency": 1,
+      "mastery_level": 0,
+      "difficulty_score": 0.6,
+      "last_seen": "2026-12-22",
+      "last_occurred": "2026-12-22",
+      "next_review": "2026-12-23",
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 1,
+      "examples": [
+        {
+          "incorrect": "kabul etmek / (not recalled)",
+          "correct": "gelten als (gilt als) = …olarak kabul edilmek, sayılmak",
+          "context": "Chill round 16 #8, #16",
+          "date": "2026-12-22"
+        }
+      ],
+      "notes": ""
+    },
+    "cv_glauben": {
+      "category": "vocabulary",
+      "subcategory": "verb_curriculum",
+      "description": "",
+      "severity": "minor",
+      "frequency": 1,
+      "mastery_level": 0,
+      "difficulty_score": 0.3,
+      "last_seen": "2026-12-22",
+      "last_occurred": "2026-12-22",
+      "next_review": "2026-12-23",
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 1,
+      "examples": [
+        {
+          "incorrect": "ummak",
+          "correct": "glauben = sanmak, inanmak (hoffen = umut etmek) — ✅ later",
+          "context": "Chill round 16 #11",
           "date": "2026-12-22"
         }
       ],

@@ -70,8 +70,8 @@
       "verb": "glauben",
       "perfekt": "hat geglaubt",
       "tr": "inanmak, sanmak",
-      "introduced": false,
-      "introduced_on": null
+      "introduced": true,
+      "introduced_on": "2026-12-22"
     },
     {
       "level": "A2",
@@ -214,8 +214,8 @@
       "verb": "sich bedanken für",
       "perfekt": "hat sich bedankt",
       "tr": "…için teşekkür etmek",
-      "introduced": false,
-      "introduced_on": null
+      "introduced": true,
+      "introduced_on": "2026-12-22"
     },
     {
       "level": "B1",
@@ -350,8 +350,8 @@
       "verb": "entwickeln",
       "perfekt": "hat entwickelt",
       "tr": "geliştirmek",
-      "introduced": false,
-      "introduced_on": null
+      "introduced": true,
+      "introduced_on": "2026-12-22"
     },
     {
       "level": "B1",
@@ -446,8 +446,8 @@
       "verb": "gelten als",
       "perfekt": "hat gegolten",
       "tr": "…olarak kabul edilmek",
-      "introduced": false,
-      "introduced_on": null
+      "introduced": true,
+      "introduced_on": "2026-12-22"
     },
     {
       "level": "B2",
@@ -534,8 +534,8 @@
       "verb": "erwähnen",
       "perfekt": "hat erwähnt",
       "tr": "bahsetmek",
-      "introduced": false,
-      "introduced_on": null
+      "introduced": true,
+      "introduced_on": "2026-12-22"
     },
     {
       "level": "B2",

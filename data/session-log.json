@@ -2,7 +2,7 @@
   "metadata": {
     "language": "German",
     "learner_name": "Hazar",
-    "total_sessions": 41
+    "total_sessions": 42
   },
   "sessions": [
     {
@@ -1537,6 +1537,38 @@
         "sich auswirken in sentence (wirkt sich … aus)"
       ],
       "notes": "Missed 12-21 → streak 1. Learner previously asked about C1 reading difficulty; plan offered (C1 vocab list + sentence-decoding lessons + graded reading) — learner chose chill mode for now. Curriculum 40/68.",
+      "achievements_earned": [],
+      "streak_day": 1
+    },
+    {
+      "session_id": "session-042",
+      "date": "2026-12-22",
+      "duration_minutes": 25,
+      "skills_practiced": [
+        "vocabulary"
+      ],
+      "command_used": "/fluent-vocab",
+      "exercises_completed": 20,
+      "accuracy": 0.8,
+      "score_breakdown": {
+        "vocabulary": 0.8
+      },
+      "topics_covered": [
+        "chill_flashcards",
+        "verb_curriculum"
+      ],
+      "breakthroughs": [
+        "annehmen vs bestätigen distinguished correctly (with hint for b)",
+        "sich bedanken für, entwickeln learned on first sight",
+        "erwähnen typed with correct ae",
+        "überlegen, herausfinden, verhindern recalled"
+      ],
+      "focus_next_session": [
+        "gelten als (gilt als)",
+        "erfordern",
+        "glauben vs hoffen"
+      ],
+      "notes": "Chill round 16 (2nd today). 16/20. Curriculum 45/68.",
       "achievements_earned": [],
       "streak_day": 1
     }

@@ -2,7 +2,7 @@
   "metadata": {
     "algorithm": "SM-2",
     "last_updated": "2026-12-22",
-    "total_items_tracked": 306,
+    "total_items_tracked": 311,
     "language": "German"
   },
   "review_queue": {
@@ -276,9 +276,9 @@
       "new_die_heizung",
       "new_hinweisen_auf",
       "cv_beruecksichtigen",
-      "cv_leihen",
       "cv_bestaetigen",
       "cv_annehmen",
+      "cv_erfordern",
       "cv_bleiben",
       "cv_beitragen_zu",
       "cv_vermeiden",
@@ -286,7 +286,12 @@
       "cv_sich_auswirken_auf",
       "cv_herausfinden",
       "cv_ueberlegen",
-      "annehmen_vs_bestaetigen"
+      "annehmen_vs_bestaetigen",
+      "cv_sich_bedanken_fuer",
+      "cv_entwickeln",
+      "cv_erwaehnen",
+      "cv_gelten_als",
+      "cv_glauben"
     ],
     "this_week": [
       "reading_inference",
@@ -296,8 +301,8 @@
       "new_die_nebenkosten",
       "new_die_anmeldung",
       "cv_schaffen",
+      "cv_leihen",
       "cv_erledigen",
-      "cv_erfordern",
       "cv_erfahren"
     ],
     "later": [
@@ -8203,16 +8208,16 @@
       "category": "verb_curriculum_B1",
       "difficulty": "B1",
       "created_date": "2026-12-17",
-      "due_date": "2026-12-23",
-      "interval_days": 1,
-      "repetitions": 1,
-      "easiness_factor": 2.02,
-      "consecutive_correct": 1,
+      "due_date": "2026-12-28",
+      "interval_days": 6,
+      "repetitions": 2,
+      "easiness_factor": 2.12,
+      "consecutive_correct": 2,
       "consecutive_incorrect": 0,
       "last_reviewed": "2026-12-22",
       "last_quality": 5,
-      "mastery_level": 0,
-      "total_reviews": 4,
+      "mastery_level": 1,
+      "total_reviews": 5,
       "priority": "high",
       "review_history": [
         {
@@ -8228,6 +8233,11 @@
         {
           "date": "2026-12-20",
           "quality": 1,
+          "score": 0
+        },
+        {
+          "date": "2026-12-22",
+          "quality": 5,
           "score": 0
         },
         {
@@ -8360,14 +8370,14 @@
       "created_date": "2026-12-17",
       "due_date": "2026-12-23",
       "interval_days": 1,
-      "repetitions": 0,
-      "easiness_factor": 1.82,
-      "consecutive_correct": 0,
-      "consecutive_incorrect": 1,
+      "repetitions": 1,
+      "easiness_factor": 1.68,
+      "consecutive_correct": 1,
+      "consecutive_incorrect": 0,
       "last_reviewed": "2026-12-22",
-      "last_quality": 1,
+      "last_quality": 3,
       "mastery_level": 0,
-      "total_reviews": 2,
+      "total_reviews": 3,
       "priority": "high",
       "review_history": [
         {
@@ -8378,6 +8388,11 @@
         {
           "date": "2026-12-22",
           "quality": 1,
+          "score": 0
+        },
+        {
+          "date": "2026-12-22",
+          "quality": 3,
           "score": 0
         }
       ]
@@ -8547,14 +8562,14 @@
       "created_date": "2026-12-18",
       "due_date": "2026-12-23",
       "interval_days": 1,
-      "repetitions": 0,
-      "easiness_factor": 2.06,
-      "consecutive_correct": 0,
-      "consecutive_incorrect": 1,
+      "repetitions": 1,
+      "easiness_factor": 2.16,
+      "consecutive_correct": 1,
+      "consecutive_incorrect": 0,
       "last_reviewed": "2026-12-22",
-      "last_quality": 1,
+      "last_quality": 5,
       "mastery_level": 0,
-      "total_reviews": 2,
+      "total_reviews": 3,
       "priority": "high",
       "review_history": [
         {
@@ -8565,6 +8580,11 @@
         {
           "date": "2026-12-22",
           "quality": 1,
+          "score": 0
+        },
+        {
+          "date": "2026-12-22",
+          "quality": 5,
           "score": 0
         }
       ]
@@ -8577,16 +8597,16 @@
       "category": "verb_curriculum_B2",
       "difficulty": "B2",
       "created_date": "2026-12-18",
-      "due_date": "2026-12-28",
-      "interval_days": 6,
-      "repetitions": 2,
-      "easiness_factor": 2.7,
-      "consecutive_correct": 2,
-      "consecutive_incorrect": 0,
+      "due_date": "2026-12-23",
+      "interval_days": 1,
+      "repetitions": 0,
+      "easiness_factor": 2.16,
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 1,
       "last_reviewed": "2026-12-22",
-      "last_quality": 5,
+      "last_quality": 1,
       "mastery_level": 1,
-      "total_reviews": 2,
+      "total_reviews": 3,
       "priority": "high",
       "review_history": [
         {
@@ -8597,6 +8617,11 @@
         {
           "date": "2026-12-22",
           "quality": 5,
+          "score": 0
+        },
+        {
+          "date": "2026-12-22",
+          "quality": 1,
           "score": 0
         }
       ]
@@ -8997,15 +9022,22 @@
       "created_date": "2026-12-22",
       "due_date": "2026-12-23",
       "interval_days": 1,
-      "repetitions": 0,
-      "easiness_factor": 2.5,
-      "consecutive_correct": 0,
+      "repetitions": 1,
+      "easiness_factor": 2.36,
+      "consecutive_correct": 1,
       "consecutive_incorrect": 0,
       "last_reviewed": "2026-12-22",
       "last_quality": 3,
       "mastery_level": 0,
-      "total_reviews": 0,
-      "priority": "high"
+      "total_reviews": 1,
+      "priority": "high",
+      "review_history": [
+        {
+          "date": "2026-12-22",
+          "quality": 3,
+          "score": 0
+        }
+      ]
     },
     "cv_verhindern": {
       "id": "cv_verhindern",
@@ -9017,15 +9049,22 @@
       "created_date": "2026-12-22",
       "due_date": "2026-12-23",
       "interval_days": 1,
-      "repetitions": 0,
-      "easiness_factor": 2.5,
-      "consecutive_correct": 0,
+      "repetitions": 1,
+      "easiness_factor": 2.6,
+      "consecutive_correct": 1,
       "consecutive_incorrect": 0,
       "last_reviewed": "2026-12-22",
       "last_quality": 5,
       "mastery_level": 0,
-      "total_reviews": 0,
-      "priority": "medium"
+      "total_reviews": 1,
+      "priority": "medium",
+      "review_history": [
+        {
+          "date": "2026-12-22",
+          "quality": 5,
+          "score": 0
+        }
+      ]
     },
     "cv_sich_auswirken_auf": {
       "id": "cv_sich_auswirken_auf",
@@ -9037,15 +9076,22 @@
       "created_date": "2026-12-22",
       "due_date": "2026-12-23",
       "interval_days": 1,
-      "repetitions": 0,
+      "repetitions": 1,
       "easiness_factor": 2.5,
-      "consecutive_correct": 0,
+      "consecutive_correct": 1,
       "consecutive_incorrect": 0,
       "last_reviewed": "2026-12-22",
       "last_quality": 4,
       "mastery_level": 0,
-      "total_reviews": 0,
-      "priority": "high"
+      "total_reviews": 1,
+      "priority": "high",
+      "review_history": [
+        {
+          "date": "2026-12-22",
+          "quality": 4,
+          "score": 0
+        }
+      ]
     },
     "cv_herausfinden": {
       "id": "cv_herausfinden",
@@ -9057,15 +9103,22 @@
       "created_date": "2026-12-22",
       "due_date": "2026-12-23",
       "interval_days": 1,
-      "repetitions": 0,
-      "easiness_factor": 2.5,
-      "consecutive_correct": 0,
+      "repetitions": 1,
+      "easiness_factor": 2.6,
+      "consecutive_correct": 1,
       "consecutive_incorrect": 0,
       "last_reviewed": "2026-12-22",
-      "last_quality": 4,
+      "last_quality": 5,
       "mastery_level": 0,
-      "total_reviews": 0,
-      "priority": "high"
+      "total_reviews": 1,
+      "priority": "high",
+      "review_history": [
+        {
+          "date": "2026-12-22",
+          "quality": 5,
+          "score": 0
+        }
+      ]
     },
     "cv_ueberlegen": {
       "id": "cv_ueberlegen",
@@ -9077,15 +9130,22 @@
       "created_date": "2026-12-22",
       "due_date": "2026-12-23",
       "interval_days": 1,
-      "repetitions": 0,
-      "easiness_factor": 2.5,
-      "consecutive_correct": 0,
+      "repetitions": 1,
+      "easiness_factor": 2.6,
+      "consecutive_correct": 1,
       "consecutive_incorrect": 0,
       "last_reviewed": "2026-12-22",
       "last_quality": 5,
       "mastery_level": 0,
-      "total_reviews": 0,
-      "priority": "medium"
+      "total_reviews": 1,
+      "priority": "medium",
+      "review_history": [
+        {
+          "date": "2026-12-22",
+          "quality": 5,
+          "score": 0
+        }
+      ]
     },
     "annehmen_vs_bestaetigen": {
       "id": "annehmen_vs_bestaetigen",
@@ -9106,6 +9166,106 @@
       "mastery_level": 0,
       "total_reviews": 0,
       "priority": "high"
+    },
+    "cv_sich_bedanken_fuer": {
+      "id": "cv_sich_bedanken_fuer",
+      "type": "vocabulary",
+      "content": "sich bedanken bei + Person für + Akk. (hat sich bedankt)",
+      "answer": "…için teşekkür etmek",
+      "category": "verb_curriculum_B1",
+      "difficulty": "B1",
+      "created_date": "2026-12-22",
+      "due_date": "2026-12-23",
+      "interval_days": 1,
+      "repetitions": 0,
+      "easiness_factor": 2.5,
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 0,
+      "last_reviewed": "2026-12-22",
+      "last_quality": 5,
+      "mastery_level": 0,
+      "total_reviews": 0,
+      "priority": "medium"
+    },
+    "cv_entwickeln": {
+      "id": "cv_entwickeln",
+      "type": "vocabulary",
+      "content": "entwickeln (hat entwickelt) / sich entwickeln / die Entwicklung",
+      "answer": "geliştirmek / gelişmek / gelişme",
+      "category": "verb_curriculum_B1",
+      "difficulty": "B1",
+      "created_date": "2026-12-22",
+      "due_date": "2026-12-23",
+      "interval_days": 1,
+      "repetitions": 0,
+      "easiness_factor": 2.5,
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 0,
+      "last_reviewed": "2026-12-22",
+      "last_quality": 5,
+      "mastery_level": 0,
+      "total_reviews": 0,
+      "priority": "medium"
+    },
+    "cv_erwaehnen": {
+      "id": "cv_erwaehnen",
+      "type": "vocabulary",
+      "content": "erwähnen (hat erwähnt)",
+      "answer": "bahsetmek, söz etmek",
+      "category": "verb_curriculum_B2",
+      "difficulty": "B2",
+      "created_date": "2026-12-22",
+      "due_date": "2026-12-23",
+      "interval_days": 1,
+      "repetitions": 0,
+      "easiness_factor": 2.5,
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 0,
+      "last_reviewed": "2026-12-22",
+      "last_quality": 3,
+      "mastery_level": 0,
+      "total_reviews": 0,
+      "priority": "high"
+    },
+    "cv_gelten_als": {
+      "id": "cv_gelten_als",
+      "type": "vocabulary",
+      "content": "gelten als (gilt, hat gegolten) — Heidelberg gilt als eine der besten Unis.",
+      "answer": "…olarak kabul edilmek, sayılmak",
+      "category": "verb_curriculum_B2",
+      "difficulty": "B2",
+      "created_date": "2026-12-22",
+      "due_date": "2026-12-23",
+      "interval_days": 1,
+      "repetitions": 0,
+      "easiness_factor": 2.5,
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 0,
+      "last_reviewed": "2026-12-22",
+      "last_quality": 1,
+      "mastery_level": 0,
+      "total_reviews": 0,
+      "priority": "high"
+    },
+    "cv_glauben": {
+      "id": "cv_glauben",
+      "type": "vocabulary",
+      "content": "glauben (+ Dat. für Person) (hat geglaubt) vs hoffen",
+      "answer": "sanmak, inanmak vs umut etmek",
+      "category": "verb_curriculum_A2",
+      "difficulty": "A2",
+      "created_date": "2026-12-22",
+      "due_date": "2026-12-23",
+      "interval_days": 1,
+      "repetitions": 0,
+      "easiness_factor": 2.5,
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 0,
+      "last_reviewed": "2026-12-22",
+      "last_quality": 3,
+      "mastery_level": 0,
+      "total_reviews": 0,
+      "priority": "medium"
     }
   },
   "daily_limits": {
