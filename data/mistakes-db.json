@@ -1,7 +1,7 @@
 {
   "metadata": {
     "last_updated": "2026-12-26",
-    "total_patterns_tracked": 132,
+    "total_patterns_tracked": 133,
     "language": "German"
   },
   "error_patterns": {
@@ -208,14 +208,14 @@
       "subcategory": "word_order",
       "description": "",
       "severity": "moderate",
-      "frequency": 4,
+      "frequency": 5,
       "mastery_level": 0,
       "difficulty_score": 0.5,
-      "last_seen": "2026-11-10",
-      "last_occurred": "2026-11-10",
-      "next_review": "2026-11-11",
+      "last_seen": "2026-12-26",
+      "last_occurred": "2026-12-26",
+      "next_review": "2026-12-27",
       "consecutive_correct": 0,
-      "consecutive_incorrect": 4,
+      "consecutive_incorrect": 5,
       "examples": [
         {
           "incorrect": "jetzt ich möchte",
@@ -240,6 +240,12 @@
           "correct": "Meiner Meinung nach ist es besser, in Deutschland zu studieren.",
           "context": "Writing",
           "date": "2026-11-10"
+        },
+        {
+          "incorrect": "Ich möchte jetzt … (didn't start with Jetzt as asked)",
+          "correct": "Jetzt möchte ich … (✅ retyped)",
+          "context": "Review 12-26 round 2 #13",
+          "date": "2026-12-26"
         }
       ],
       "notes": "V2 still fails after longer opening phrases (Meiner Meinung nach)."
@@ -857,14 +863,14 @@
       "subcategory": "adjective_endings",
       "description": "",
       "severity": "moderate",
-      "frequency": 3,
+      "frequency": 4,
       "mastery_level": 0,
       "difficulty_score": 0.5,
-      "last_seen": "2026-12-03",
-      "last_occurred": "2026-12-03",
-      "next_review": "2026-12-04",
+      "last_seen": "2026-12-26",
+      "last_occurred": "2026-12-26",
+      "next_review": "2026-12-27",
       "consecutive_correct": 0,
-      "consecutive_incorrect": 3,
+      "consecutive_incorrect": 4,
       "examples": [
         {
           "incorrect": "eine Gross Universiteat / mein Schwester",
@@ -883,6 +889,12 @@
           "correct": "großen Einfluss",
           "context": "Review 12-03 card 10",
           "date": "2026-12-03"
+        },
+        {
+          "incorrect": "grosse Einfluss / eine bezahlbare eine Wohnung",
+          "correct": "großen Einfluss / eine bezahlbare Wohnung",
+          "context": "Review 12-26 round 2 #4, #8",
+          "date": "2026-12-26"
         }
       ],
       "notes": "meine Mutter / mein Vater correct."
@@ -3034,20 +3046,26 @@
       "subcategory": "verb_curriculum",
       "description": "",
       "severity": "minor",
-      "frequency": 1,
+      "frequency": 2,
       "mastery_level": 0,
       "difficulty_score": 0.5,
-      "last_seen": "2026-12-17",
-      "last_occurred": "2026-12-17",
-      "next_review": "2026-12-18",
+      "last_seen": "2026-12-26",
+      "last_occurred": "2026-12-26",
+      "next_review": "2026-12-27",
       "consecutive_correct": 0,
-      "consecutive_incorrect": 1,
+      "consecutive_incorrect": 2,
       "examples": [
         {
           "incorrect": "(not found even with hints)",
           "correct": "fördern = desteklemek, teşvik etmek",
           "context": "Chill round 11 #7 (✅ at #12)",
           "date": "2026-12-17"
+        },
+        {
+          "incorrect": "büyümek",
+          "correct": "fördern = desteklemek (wachsen = büyümek)",
+          "context": "Review 12-26 round 2 #9",
+          "date": "2026-12-26"
         }
       ],
       "notes": ""
@@ -3463,6 +3481,29 @@
           "correct": "glauben = sanmak, inanmak (hoffen = umut etmek) — ✅ later",
           "context": "Chill round 16 #11",
           "date": "2026-12-22"
+        }
+      ],
+      "notes": ""
+    },
+    "cv_vermeiden": {
+      "category": "spelling",
+      "subcategory": "ei_ie",
+      "description": "",
+      "severity": "minor",
+      "frequency": 1,
+      "mastery_level": 0,
+      "difficulty_score": 0.4,
+      "last_seen": "2026-12-26",
+      "last_occurred": "2026-12-26",
+      "next_review": "2026-12-27",
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 1,
+      "examples": [
+        {
+          "incorrect": "fermaiden",
+          "correct": "vermeiden (ver- = v; 'ay' = ei)",
+          "context": "Review 12-26 round 2 #12 (sound correct)",
+          "date": "2026-12-26"
         }
       ],
       "notes": ""

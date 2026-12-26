@@ -2,7 +2,7 @@
   "metadata": {
     "language": "German",
     "learner_name": "Hazar",
-    "total_sessions": 43
+    "total_sessions": 44
   },
   "sessions": [
     {
@@ -1612,6 +1612,48 @@
       ],
       "notes": "/fluent-review invoked by learner. 4-day gap (last 12-22) → streak 1. 20 high-priority cards (verb-heavy): 15/20 ≥7, avg ≈ 8.4. 289 cards due — backlog growing due to gaps.",
       "achievements_earned": [],
+      "streak_day": 1
+    },
+    {
+      "session_id": "session-044",
+      "date": "2026-12-26",
+      "duration_minutes": 30,
+      "skills_practiced": [
+        "vocabulary",
+        "writing"
+      ],
+      "command_used": "/fluent-review",
+      "exercises_completed": 20,
+      "accuracy": 0.85,
+      "score_breakdown": {
+        "vocabulary": 0.846,
+        "writing": 0.857
+      },
+      "topics_covered": [
+        "spaced_review",
+        "cause_effect",
+        "adjective_endings",
+        "passiv",
+        "prepositional_verbs",
+        "v2"
+      ],
+      "breakthroughs": [
+        "die Voraussetzung perfect after 44 days",
+        "Dativ adjective -en all three correct",
+        "Die Prüfung wird geschrieben — ie correct",
+        "beitragen zu with no hint",
+        "Die Zahl … nimmt zu — singular trap avoided",
+        "17/20 ≥7, avg ≈ 8.7 — best review round"
+      ],
+      "focus_next_session": [
+        "fördern",
+        "vermeiden spelling (v, ei)",
+        "großen Einfluss (Akk. masc. -en)"
+      ],
+      "notes": "Second /fluent-review round on 12-26 (learner asked for 20 more). Older grammar/vocab cards (42–44 days) retained well.",
+      "achievements_earned": [
+        "best_review_round"
+      ],
       "streak_day": 1
     }
   ],
