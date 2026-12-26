@@ -2,7 +2,7 @@
   "metadata": {
     "language": "German",
     "learner_name": "Hazar",
-    "total_sessions": 42
+    "total_sessions": 43
   },
   "sessions": [
     {
@@ -1569,6 +1569,48 @@
         "glauben vs hoffen"
       ],
       "notes": "Chill round 16 (2nd today). 16/20. Curriculum 45/68.",
+      "achievements_earned": [],
+      "streak_day": 1
+    },
+    {
+      "session_id": "session-043",
+      "date": "2026-12-26",
+      "duration_minutes": 30,
+      "skills_practiced": [
+        "vocabulary",
+        "writing"
+      ],
+      "command_used": "/fluent-review",
+      "exercises_completed": 20,
+      "accuracy": 0.75,
+      "score_breakdown": {
+        "vocabulary": 0.733,
+        "writing": 0.8
+      },
+      "topics_covered": [
+        "spaced_review",
+        "perfekt",
+        "konjunktiv_ii",
+        "passiv",
+        "prepositional_verbs",
+        "nominalisierung"
+      ],
+      "breakthroughs": [
+        "abgeschlossen and erhalten correct with no hint",
+        "Entscheidung treffen / getroffen correct after 25 days",
+        "hätte/würde with correct ae typing",
+        "Passiv plural werden korrigiert correct",
+        "nennen/nennt — no nimmt confusion",
+        "erfordern, hinweisen auf, sich gewöhnen AN all correct",
+        "annehmen vs bestätigen distinguished (with hints)"
+      ],
+      "focus_next_session": [
+        "gestiegen / Anstieg (ie!)",
+        "verglichen (ei→i)",
+        "es gäbe",
+        "gestellt (ge-)"
+      ],
+      "notes": "/fluent-review invoked by learner. 4-day gap (last 12-22) → streak 1. 20 high-priority cards (verb-heavy): 15/20 ≥7, avg ≈ 8.4. 289 cards due — backlog growing due to gaps.",
       "achievements_earned": [],
       "streak_day": 1
     }
