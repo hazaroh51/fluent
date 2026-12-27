@@ -1,7 +1,7 @@
 {
   "metadata": {
     "last_updated": "2026-12-27",
-    "total_patterns_tracked": 139,
+    "total_patterns_tracked": 142,
     "language": "German"
   },
   "error_patterns": {
@@ -10,14 +10,14 @@
       "subcategory": "word_order",
       "description": "",
       "severity": "critical",
-      "frequency": 2,
+      "frequency": 3,
       "mastery_level": 0,
       "difficulty_score": 0.6,
-      "last_seen": "2026-11-09",
-      "last_occurred": "2026-11-09",
-      "next_review": "2026-11-10",
+      "last_seen": "2026-12-27",
+      "last_occurred": "2026-12-27",
+      "next_review": "2026-12-28",
       "consecutive_correct": 0,
-      "consecutive_incorrect": 2,
+      "consecutive_incorrect": 3,
       "examples": [
         {
           "incorrect": "obwohl habe ich wenig Zeit",
@@ -30,6 +30,12 @@
           "correct": "weil ich ein Studium beginnen möchte",
           "context": "Speaking Q1",
           "date": "2026-11-09"
+        },
+        {
+          "incorrect": "weil Michte ich in Deutschland studieren",
+          "correct": "weil ich in Deutschland studieren möchte",
+          "context": "weil + modal",
+          "date": "2026-12-27"
         }
       ],
       "notes": "Fixed on retype immediately; later applied correctly in wenn-clause."
@@ -208,21 +214,15 @@
       "subcategory": "word_order",
       "description": "",
       "severity": "moderate",
-      "frequency": 5,
+      "frequency": 6,
       "mastery_level": 0,
       "difficulty_score": 0.5,
-      "last_seen": "2026-12-26",
-      "last_occurred": "2026-12-26",
-      "next_review": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "last_occurred": "2026-12-27",
+      "next_review": "2026-12-28",
       "consecutive_correct": 0,
-      "consecutive_incorrect": 5,
+      "consecutive_incorrect": 6,
       "examples": [
-        {
-          "incorrect": "jetzt ich möchte",
-          "correct": "Jetzt möchte ich",
-          "context": "Speaking Q1: plans",
-          "date": "2026-11-09"
-        },
         {
           "incorrect": "Zum Beispiel ich finde ... in der Türkei die Preise sind hoch",
           "correct": "Zum Beispiel finde ich ... in der Türkei sind die Preise hoch",
@@ -246,6 +246,12 @@
           "correct": "Jetzt möchte ich … (✅ retyped)",
           "context": "Review 12-26 round 2 #13",
           "date": "2026-12-26"
+        },
+        {
+          "incorrect": "Letztes Jahr Ich habe Deutsch gelernt",
+          "correct": "Letztes Jahr habe ich Deutsch gelernt",
+          "context": "time expression first",
+          "date": "2026-12-27"
         }
       ],
       "notes": "V2 still fails after longer opening phrases (Meiner Meinung nach)."
@@ -1383,20 +1389,26 @@
       "subcategory": "modal_verbs",
       "description": "",
       "severity": "critical",
-      "frequency": 1,
+      "frequency": 2,
       "mastery_level": 0,
       "difficulty_score": 0.4,
-      "last_seen": "2026-11-14",
-      "last_occurred": "2026-11-14",
-      "next_review": "2026-11-15",
+      "last_seen": "2026-12-27",
+      "last_occurred": "2026-12-27",
+      "next_review": "2026-12-28",
       "consecutive_correct": 0,
-      "consecutive_incorrect": 1,
+      "consecutive_incorrect": 2,
       "examples": [
         {
           "incorrect": "dass man sich schnell informiert kann",
           "correct": "dass man sich schnell informieren kann",
           "context": "Writing 2: Soziale Medien im Studium",
           "date": "2026-11-14"
+        },
+        {
+          "incorrect": "können (for: informiert kann)",
+          "correct": "dass man sich schnell informieren kann",
+          "context": "error correction",
+          "date": "2026-12-27"
         }
       ],
       "notes": ""
@@ -1631,21 +1643,15 @@
       "subcategory": "perfekt",
       "description": "",
       "severity": "moderate",
-      "frequency": 10,
+      "frequency": 11,
       "mastery_level": 0,
       "difficulty_score": 0.5,
-      "last_seen": "2026-12-26",
-      "last_occurred": "2026-12-26",
-      "next_review": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "last_occurred": "2026-12-27",
+      "next_review": "2026-12-28",
       "consecutive_correct": 0,
-      "consecutive_incorrect": 10,
+      "consecutive_incorrect": 11,
       "examples": [
-        {
-          "incorrect": "sind gesteigen (gesunken ✅ first time!)",
-          "correct": "sind gestiegen",
-          "context": "Review 12-03 card 4",
-          "date": "2026-12-03"
-        },
         {
           "incorrect": "ist gesteigen / sind gestunken → gesteigen / gesunken → gestlegen",
           "correct": "gestiegen / gesunken",
@@ -1669,6 +1675,12 @@
           "correct": "gestiegen / verglichen / Anstiegs",
           "context": "Review 12-26 #5, #11, #15 — ei/ie still unstable after a 4-day gap",
           "date": "2026-12-26"
+        },
+        {
+          "incorrect": "Ich habe eine E-Mail bekommt",
+          "correct": "Ich habe eine E-Mail erhalten / bekommen",
+          "context": "Partizip = Infinitiv",
+          "date": "2026-12-27"
         }
       ],
       "notes": "Also gave fallback for DSH: haben zugenommen / abgenommen."
@@ -2343,20 +2355,26 @@
       "subcategory": "verb_confusion",
       "description": "",
       "severity": "minor",
-      "frequency": 1,
+      "frequency": 2,
       "mastery_level": 0,
       "difficulty_score": 0.3,
-      "last_seen": "2026-12-01",
-      "last_occurred": "2026-12-01",
-      "next_review": "2026-12-02",
+      "last_seen": "2026-12-27",
+      "last_occurred": "2026-12-27",
+      "next_review": "2026-12-28",
       "consecutive_correct": 0,
-      "consecutive_incorrect": 1,
+      "consecutive_incorrect": 2,
       "examples": [
         {
           "incorrect": "vermieten (for kiralamak)",
           "correct": "mieten (tenant) / vermieten (landlord)",
           "context": "Chill flashcards (recalled later ✅)",
           "date": "2026-12-01"
+        },
+        {
+          "incorrect": "Ich möchte in der Duisburg eine Wohnung vermieten",
+          "correct": "Ich möchte in Duisburg eine Wohnung mieten",
+          "context": "tenant, TR→DE",
+          "date": "2026-12-27"
         }
       ],
       "notes": ""
@@ -3647,6 +3665,75 @@
           "incorrect": "kaufen (for alışveriş yapmak)",
           "correct": "einkaufen",
           "context": "Chill round 18 #16",
+          "date": "2026-12-27"
+        }
+      ],
+      "notes": ""
+    },
+    "city_no_article": {
+      "category": "grammar",
+      "subcategory": "articles",
+      "description": "",
+      "severity": "moderate",
+      "frequency": 1,
+      "mastery_level": 0,
+      "difficulty_score": 0.6,
+      "last_seen": "2026-12-27",
+      "last_occurred": "2026-12-27",
+      "next_review": "2026-12-28",
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 1,
+      "examples": [
+        {
+          "incorrect": "in der Duisburg",
+          "correct": "in Duisburg",
+          "context": "city names take no article",
+          "date": "2026-12-27"
+        }
+      ],
+      "notes": ""
+    },
+    "stem_change_e_ie": {
+      "category": "grammar",
+      "subcategory": "verb_conjugation",
+      "description": "",
+      "severity": "moderate",
+      "frequency": 1,
+      "mastery_level": 0,
+      "difficulty_score": 0.6,
+      "last_seen": "2026-12-27",
+      "last_occurred": "2026-12-27",
+      "next_review": "2026-12-28",
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 1,
+      "examples": [
+        {
+          "incorrect": "Mein Lehrer empfehlt",
+          "correct": "Mein Lehrer empfiehlt",
+          "context": "er/sie/es e→ie",
+          "date": "2026-12-27"
+        }
+      ],
+      "notes": ""
+    },
+    "verlassen_akkusativ": {
+      "category": "grammar",
+      "subcategory": "verb_object",
+      "description": "",
+      "severity": "moderate",
+      "frequency": 1,
+      "mastery_level": 0,
+      "difficulty_score": 0.6,
+      "last_seen": "2026-12-27",
+      "last_occurred": "2026-12-27",
+      "next_review": "2026-12-28",
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 1,
+      "examples": [
+        {
+          "incorrect": "Ich habe von zu Hause verlassen",
+          "correct": "Ich habe das Haus verlassen",
+          "context": "verlassen + Akkusativ",
           "date": "2026-12-27"
         }
       ],

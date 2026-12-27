@@ -2,7 +2,7 @@
   "metadata": {
     "language": "German",
     "learner_name": "Hazar",
-    "total_sessions": 46
+    "total_sessions": 47
   },
   "sessions": [
     {
@@ -1722,6 +1722,47 @@
         "sich ärgern spelling"
       ],
       "notes": "Chill round 18 (2nd today). 16/20. Curriculum 55/68.",
+      "achievements_earned": [],
+      "streak_day": 2
+    },
+    {
+      "session_id": "session-047",
+      "date": "2026-12-27",
+      "duration_minutes": 25,
+      "skills_practiced": [
+        "vocabulary",
+        "writing"
+      ],
+      "command_used": "/fluent-review",
+      "exercises_completed": 20,
+      "accuracy": 0.55,
+      "score_breakdown": {
+        "vocabulary": 0.667,
+        "writing": 0.2
+      },
+      "topics_covered": [
+        "spaced_review",
+        "verbs",
+        "perfekt",
+        "prepositional_verbs",
+        "modal_verbs",
+        "nebensatz",
+        "v2"
+      ],
+      "breakthroughs": [
+        "bekommen = almak (no longer 'beklemek')",
+        "V2 inversion corrected on the very next card (Nächsten Monat ziehe ich … um)",
+        "für kept before its noun",
+        "erklaert: ae order and no ge-",
+        "Deutsch lernen macht mir Spaß with no hint",
+        "verlieren ↔ gewinnen, 3/3"
+      ],
+      "focus_next_session": [
+        "sich vorbereiten auf (+ other verb+preposition pairs)",
+        "modal + Infinitiv in dass-clauses",
+        "weil … Infinitiv + möchte at the end"
+      ],
+      "notes": "Review of oldest high-priority cards: 11/20 ≥7, avg 7.3. Hints on empfehlen, vermieten, ist. Learner says his prepositions are weak: small verb+preposition sets with a clear explanation help. duration is an estimate.",
       "achievements_earned": [],
       "streak_day": 2
     }
