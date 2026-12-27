@@ -2,7 +2,7 @@
   "metadata": {
     "language": "German",
     "learner_name": "Hazar",
-    "total_sessions": 45
+    "total_sessions": 46
   },
   "sessions": [
     {
@@ -1688,6 +1688,40 @@
         "sich auswirken auf"
       ],
       "notes": "Consecutive day → streak 2. Chill round 17: 16/20. Curriculum 50/68 (3 of 5 new were B2).",
+      "achievements_earned": [],
+      "streak_day": 2
+    },
+    {
+      "session_id": "session-046",
+      "date": "2026-12-27",
+      "duration_minutes": 25,
+      "skills_practiced": [
+        "vocabulary"
+      ],
+      "command_used": "/fluent-vocab",
+      "exercises_completed": 20,
+      "accuracy": 0.8,
+      "score_breakdown": {
+        "vocabulary": 0.8
+      },
+      "topics_covered": [
+        "chill_flashcards",
+        "verb_curriculum",
+        "b2_verbs"
+      ],
+      "breakthroughs": [
+        "fördern vs entwickeln distinguished",
+        "glauben correct with no hint",
+        "überwiegen guessed perfectly ('ağır basmak') and spelled with ie",
+        "bewältigen, bezweifeln, erfordern, verursachen recalled"
+      ],
+      "focus_next_session": [
+        "sich herausstellen (ortaya ÇIKMAK)",
+        "vertreten (savunmak)",
+        "einkaufen vs kaufen",
+        "sich ärgern spelling"
+      ],
+      "notes": "Chill round 18 (2nd today). 16/20. Curriculum 55/68.",
       "achievements_earned": [],
       "streak_day": 2
     }

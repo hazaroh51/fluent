@@ -2,7 +2,7 @@
   "metadata": {
     "algorithm": "SM-2",
     "last_updated": "2026-12-27",
-    "total_items_tracked": 320,
+    "total_items_tracked": 327,
     "language": "German"
   },
   "review_queue": {
@@ -206,7 +206,6 @@
       "new_der_muell",
       "cv_sich_erinnern_an",
       "cv_anrufen",
-      "cv_verursachen",
       "cv_erinnern_spelling",
       "cv_aufstehen",
       "cv_sich_beschweren_ueber",
@@ -233,7 +232,6 @@
       "cv_kennen",
       "cv_wissen",
       "cv_ablehnen",
-      "cv_erfordern",
       "vocab_absagen",
       "kennen_vs_kennenlernen",
       "cv_bleiben",
@@ -260,7 +258,6 @@
     "tomorrow": [
       "inversion_after_nebensatz",
       "cv_leihen",
-      "cv_foerdern",
       "cv_erfahren",
       "cv_vermeiden",
       "cv_entwickeln",
@@ -274,7 +271,14 @@
       "cv_bezweifeln",
       "umsetzen_vs_uebersetzen",
       "foerdern_vs_entwickeln",
-      "cv_spelling_misc"
+      "cv_spelling_misc",
+      "cv_antworten",
+      "cv_sich_herausstellen",
+      "cv_ueberwiegen",
+      "cv_einkaufen",
+      "cv_vertreten",
+      "herausfinden_vs_sich_herausstellen",
+      "kaufen_vs_einkaufen"
     ],
     "this_week": [
       "nvv_frage_stellen",
@@ -290,9 +294,12 @@
       "verb_erreichen",
       "user_geduldig",
       "cv_sich_gewoehnen_an",
+      "cv_verursachen",
       "cv_kuendigen",
+      "cv_foerdern",
       "cv_verlaengern",
       "cv_annehmen",
+      "cv_erfordern",
       "cv_beitragen_zu",
       "cv_sich_auswirken_auf"
     ],
@@ -7893,20 +7900,25 @@
       "category": "verb_curriculum_B2",
       "difficulty": "B2",
       "created_date": "2026-12-16",
-      "due_date": "2026-12-18",
-      "interval_days": 1,
-      "repetitions": 1,
-      "easiness_factor": 2.6,
-      "consecutive_correct": 1,
+      "due_date": "2027-01-02",
+      "interval_days": 6,
+      "repetitions": 2,
+      "easiness_factor": 2.7,
+      "consecutive_correct": 2,
       "consecutive_incorrect": 0,
-      "last_reviewed": "2026-12-17",
+      "last_reviewed": "2026-12-27",
       "last_quality": 5,
-      "mastery_level": 0,
-      "total_reviews": 1,
+      "mastery_level": 1,
+      "total_reviews": 2,
       "priority": "high",
       "review_history": [
         {
           "date": "2026-12-17",
+          "quality": 5,
+          "score": 0
+        },
+        {
+          "date": "2026-12-27",
           "quality": 5,
           "score": 0
         }
@@ -8469,16 +8481,16 @@
       "category": "verb_curriculum_B2",
       "difficulty": "B2",
       "created_date": "2026-12-17",
-      "due_date": "2026-12-28",
-      "interval_days": 1,
-      "repetitions": 1,
-      "easiness_factor": 2.14,
-      "consecutive_correct": 1,
+      "due_date": "2027-01-02",
+      "interval_days": 6,
+      "repetitions": 2,
+      "easiness_factor": 2.24,
+      "consecutive_correct": 2,
       "consecutive_incorrect": 0,
       "last_reviewed": "2026-12-27",
       "last_quality": 5,
-      "mastery_level": 0,
-      "total_reviews": 3,
+      "mastery_level": 1,
+      "total_reviews": 4,
       "priority": "high",
       "review_history": [
         {
@@ -8489,6 +8501,11 @@
         {
           "date": "2026-12-26",
           "quality": 2,
+          "score": 0
+        },
+        {
+          "date": "2026-12-27",
+          "quality": 5,
           "score": 0
         },
         {
@@ -8836,16 +8853,16 @@
       "category": "verb_curriculum_B2",
       "difficulty": "B2",
       "created_date": "2026-12-18",
-      "due_date": "2026-12-27",
-      "interval_days": 1,
-      "repetitions": 1,
-      "easiness_factor": 2.26,
-      "consecutive_correct": 1,
+      "due_date": "2027-01-02",
+      "interval_days": 6,
+      "repetitions": 2,
+      "easiness_factor": 2.36,
+      "consecutive_correct": 2,
       "consecutive_incorrect": 0,
-      "last_reviewed": "2026-12-26",
+      "last_reviewed": "2026-12-27",
       "last_quality": 5,
-      "mastery_level": 1,
-      "total_reviews": 4,
+      "mastery_level": 2,
+      "total_reviews": 5,
       "priority": "high",
       "review_history": [
         {
@@ -8865,6 +8882,11 @@
         },
         {
           "date": "2026-12-26",
+          "quality": 5,
+          "score": 0
+        },
+        {
+          "date": "2026-12-27",
           "quality": 5,
           "score": 0
         }
@@ -9461,19 +9483,24 @@
       "created_date": "2026-12-22",
       "due_date": "2026-12-28",
       "interval_days": 1,
-      "repetitions": 0,
-      "easiness_factor": 2.18,
-      "consecutive_correct": 0,
-      "consecutive_incorrect": 1,
+      "repetitions": 1,
+      "easiness_factor": 2.28,
+      "consecutive_correct": 1,
+      "consecutive_incorrect": 0,
       "last_reviewed": "2026-12-27",
-      "last_quality": 2,
+      "last_quality": 5,
       "mastery_level": 0,
-      "total_reviews": 1,
+      "total_reviews": 2,
       "priority": "medium",
       "review_history": [
         {
           "date": "2026-12-27",
           "quality": 2,
+          "score": 0
+        },
+        {
+          "date": "2026-12-27",
+          "quality": 5,
           "score": 0
         }
       ]
@@ -9542,19 +9569,24 @@
       "created_date": "2026-12-22",
       "due_date": "2026-12-28",
       "interval_days": 1,
-      "repetitions": 0,
-      "easiness_factor": 2.18,
-      "consecutive_correct": 0,
-      "consecutive_incorrect": 1,
+      "repetitions": 1,
+      "easiness_factor": 2.28,
+      "consecutive_correct": 1,
+      "consecutive_incorrect": 0,
       "last_reviewed": "2026-12-27",
-      "last_quality": 2,
+      "last_quality": 5,
       "mastery_level": 0,
-      "total_reviews": 1,
+      "total_reviews": 2,
       "priority": "medium",
       "review_history": [
         {
           "date": "2026-12-27",
           "quality": 2,
+          "score": 0
+        },
+        {
+          "date": "2026-12-27",
+          "quality": 5,
           "score": 0
         }
       ]
@@ -9589,15 +9621,22 @@
       "created_date": "2026-12-27",
       "due_date": "2026-12-28",
       "interval_days": 1,
-      "repetitions": 0,
-      "easiness_factor": 2.5,
-      "consecutive_correct": 0,
+      "repetitions": 1,
+      "easiness_factor": 2.36,
+      "consecutive_correct": 1,
       "consecutive_incorrect": 0,
       "last_reviewed": "2026-12-27",
-      "last_quality": 4,
+      "last_quality": 3,
       "mastery_level": 0,
-      "total_reviews": 0,
-      "priority": "medium"
+      "total_reviews": 1,
+      "priority": "medium",
+      "review_history": [
+        {
+          "date": "2026-12-27",
+          "quality": 3,
+          "score": 0
+        }
+      ]
     },
     "cv_bewaeltigen": {
       "id": "cv_bewaeltigen",
@@ -9609,15 +9648,22 @@
       "created_date": "2026-12-27",
       "due_date": "2026-12-28",
       "interval_days": 1,
-      "repetitions": 0,
-      "easiness_factor": 2.5,
-      "consecutive_correct": 0,
+      "repetitions": 1,
+      "easiness_factor": 2.6,
+      "consecutive_correct": 1,
       "consecutive_incorrect": 0,
       "last_reviewed": "2026-12-27",
       "last_quality": 5,
       "mastery_level": 0,
-      "total_reviews": 0,
-      "priority": "high"
+      "total_reviews": 1,
+      "priority": "high",
+      "review_history": [
+        {
+          "date": "2026-12-27",
+          "quality": 5,
+          "score": 0
+        }
+      ]
     },
     "cv_umsetzen": {
       "id": "cv_umsetzen",
@@ -9629,15 +9675,22 @@
       "created_date": "2026-12-27",
       "due_date": "2026-12-28",
       "interval_days": 1,
-      "repetitions": 0,
-      "easiness_factor": 2.5,
-      "consecutive_correct": 0,
+      "repetitions": 1,
+      "easiness_factor": 2.36,
+      "consecutive_correct": 1,
       "consecutive_incorrect": 0,
       "last_reviewed": "2026-12-27",
       "last_quality": 3,
       "mastery_level": 0,
-      "total_reviews": 0,
-      "priority": "high"
+      "total_reviews": 1,
+      "priority": "high",
+      "review_history": [
+        {
+          "date": "2026-12-27",
+          "quality": 3,
+          "score": 0
+        }
+      ]
     },
     "cv_mitbringen": {
       "id": "cv_mitbringen",
@@ -9669,15 +9722,22 @@
       "created_date": "2026-12-27",
       "due_date": "2026-12-28",
       "interval_days": 1,
-      "repetitions": 0,
-      "easiness_factor": 2.5,
-      "consecutive_correct": 0,
+      "repetitions": 1,
+      "easiness_factor": 2.6,
+      "consecutive_correct": 1,
       "consecutive_incorrect": 0,
       "last_reviewed": "2026-12-27",
-      "last_quality": 4,
+      "last_quality": 5,
       "mastery_level": 0,
-      "total_reviews": 0,
-      "priority": "high"
+      "total_reviews": 1,
+      "priority": "high",
+      "review_history": [
+        {
+          "date": "2026-12-27",
+          "quality": 5,
+          "score": 0
+        }
+      ]
     },
     "umsetzen_vs_uebersetzen": {
       "id": "umsetzen_vs_uebersetzen",
@@ -9725,6 +9785,146 @@
       "content": "sich aergn über / bezweifgeln",
       "answer": "sich ärgern über / bezweifeln",
       "category": "spelling",
+      "difficulty": "",
+      "created_date": "2026-12-27",
+      "due_date": "2026-12-28",
+      "interval_days": 1,
+      "repetitions": 0,
+      "easiness_factor": 2.5,
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 1,
+      "last_reviewed": "2026-12-27",
+      "last_quality": 2,
+      "mastery_level": 0,
+      "total_reviews": 0,
+      "priority": "high"
+    },
+    "cv_antworten": {
+      "id": "cv_antworten",
+      "type": "vocabulary",
+      "content": "antworten + Dat. / auf + Akk. (hat geantwortet) / die Antwort",
+      "answer": "cevap vermek / cevap",
+      "category": "verb_curriculum_A2",
+      "difficulty": "A2",
+      "created_date": "2026-12-27",
+      "due_date": "2026-12-28",
+      "interval_days": 1,
+      "repetitions": 0,
+      "easiness_factor": 2.5,
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 0,
+      "last_reviewed": "2026-12-27",
+      "last_quality": 5,
+      "mastery_level": 0,
+      "total_reviews": 0,
+      "priority": "low"
+    },
+    "cv_sich_herausstellen": {
+      "id": "cv_sich_herausstellen",
+      "type": "vocabulary",
+      "content": "sich herausstellen (stellt sich … heraus, hat sich herausgestellt) — Es stellte sich heraus, dass …",
+      "answer": "ortaya çıkmak, anlaşılmak (≠ herausfinden)",
+      "category": "verb_curriculum_B2",
+      "difficulty": "B2",
+      "created_date": "2026-12-27",
+      "due_date": "2026-12-28",
+      "interval_days": 1,
+      "repetitions": 0,
+      "easiness_factor": 2.5,
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 0,
+      "last_reviewed": "2026-12-27",
+      "last_quality": 2,
+      "mastery_level": 0,
+      "total_reviews": 0,
+      "priority": "high"
+    },
+    "cv_ueberwiegen": {
+      "id": "cv_ueberwiegen",
+      "type": "vocabulary",
+      "content": "überwiegen (hat überwogen) — Die Vorteile überwiegen die Nachteile.",
+      "answer": "ağır basmak",
+      "category": "verb_curriculum_B2",
+      "difficulty": "B2",
+      "created_date": "2026-12-27",
+      "due_date": "2026-12-28",
+      "interval_days": 1,
+      "repetitions": 0,
+      "easiness_factor": 2.5,
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 0,
+      "last_reviewed": "2026-12-27",
+      "last_quality": 4,
+      "mastery_level": 0,
+      "total_reviews": 0,
+      "priority": "high"
+    },
+    "cv_einkaufen": {
+      "id": "cv_einkaufen",
+      "type": "vocabulary",
+      "content": "einkaufen (kauft … ein, hat eingekauft) vs kaufen / einkaufen gehen",
+      "answer": "alışveriş yapmak vs satın almak",
+      "category": "verb_curriculum_A2",
+      "difficulty": "A2",
+      "created_date": "2026-12-27",
+      "due_date": "2026-12-28",
+      "interval_days": 1,
+      "repetitions": 0,
+      "easiness_factor": 2.5,
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 0,
+      "last_reviewed": "2026-12-27",
+      "last_quality": 3,
+      "mastery_level": 0,
+      "total_reviews": 0,
+      "priority": "medium"
+    },
+    "cv_vertreten": {
+      "id": "cv_vertreten",
+      "type": "vocabulary",
+      "content": "vertreten (vertritt, hat vertreten) — die Meinung vertreten, dass …",
+      "answer": "(görüş) savunmak / temsil etmek",
+      "category": "verb_curriculum_B2",
+      "difficulty": "B2",
+      "created_date": "2026-12-27",
+      "due_date": "2026-12-28",
+      "interval_days": 1,
+      "repetitions": 0,
+      "easiness_factor": 2.5,
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 0,
+      "last_reviewed": "2026-12-27",
+      "last_quality": 3,
+      "mastery_level": 0,
+      "total_reviews": 0,
+      "priority": "high"
+    },
+    "herausfinden_vs_sich_herausstellen": {
+      "id": "herausfinden_vs_sich_herausstellen",
+      "type": "error_pattern",
+      "content": "sich herausstellen = ortaya çıkarmak (×2)",
+      "answer": "sich herausstellen = ortaya çıkmak (reflexive, by itself); herausfinden = ortaya çıkarmak",
+      "category": "vocabulary",
+      "difficulty": "",
+      "created_date": "2026-12-27",
+      "due_date": "2026-12-28",
+      "interval_days": 1,
+      "repetitions": 0,
+      "easiness_factor": 2.5,
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 1,
+      "last_reviewed": "2026-12-27",
+      "last_quality": 2,
+      "mastery_level": 0,
+      "total_reviews": 0,
+      "priority": "high"
+    },
+    "kaufen_vs_einkaufen": {
+      "id": "kaufen_vs_einkaufen",
+      "type": "error_pattern",
+      "content": "kaufen (for alışveriş yapmak)",
+      "answer": "einkaufen",
+      "category": "vocabulary",
       "difficulty": "",
       "created_date": "2026-12-27",
       "due_date": "2026-12-28",

@@ -118,8 +118,8 @@
       "verb": "einkaufen",
       "perfekt": "hat eingekauft",
       "tr": "alışveriş yapmak",
-      "introduced": false,
-      "introduced_on": null
+      "introduced": true,
+      "introduced_on": "2026-12-27"
     },
     {
       "level": "A2",
@@ -174,8 +174,8 @@
       "verb": "antworten",
       "perfekt": "hat geantwortet",
       "tr": "cevap vermek (+Dat.)",
-      "introduced": false,
-      "introduced_on": null
+      "introduced": true,
+      "introduced_on": "2026-12-27"
     },
     {
       "level": "A2",
@@ -494,16 +494,16 @@
       "verb": "sich herausstellen",
       "perfekt": "hat sich herausgestellt",
       "tr": "ortaya çıkmak (anlaşılmak)",
-      "introduced": false,
-      "introduced_on": null
+      "introduced": true,
+      "introduced_on": "2026-12-27"
     },
     {
       "level": "B2",
       "verb": "überwiegen",
       "perfekt": "hat überwogen",
       "tr": "ağır basmak",
-      "introduced": false,
-      "introduced_on": null
+      "introduced": true,
+      "introduced_on": "2026-12-27"
     },
     {
       "level": "B2",
@@ -542,8 +542,8 @@
       "verb": "vertreten",
       "perfekt": "hat vertreten",
       "tr": "(görüş) savunmak, temsil etmek",
-      "introduced": false,
-      "introduced_on": null
+      "introduced": true,
+      "introduced_on": "2026-12-27"
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "metadata": {
     "last_updated": "2026-12-27",
-    "total_patterns_tracked": 136,
+    "total_patterns_tracked": 139,
     "language": "German"
   },
   "error_patterns": {
@@ -3578,6 +3578,75 @@
           "incorrect": "sich aergn über / bezweifgeln",
           "correct": "sich ärgern über / bezweifeln",
           "context": "Chill round 17 #11, #17",
+          "date": "2026-12-27"
+        }
+      ],
+      "notes": ""
+    },
+    "herausfinden_vs_sich_herausstellen": {
+      "category": "vocabulary",
+      "subcategory": "verb_confusion",
+      "description": "",
+      "severity": "moderate",
+      "frequency": 1,
+      "mastery_level": 0,
+      "difficulty_score": 0.5,
+      "last_seen": "2026-12-27",
+      "last_occurred": "2026-12-27",
+      "next_review": "2026-12-28",
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 1,
+      "examples": [
+        {
+          "incorrect": "sich herausstellen = ortaya çıkarmak (×2)",
+          "correct": "sich herausstellen = ortaya çıkmak (reflexive, by itself); herausfinden = ortaya çıkarmak",
+          "context": "Chill round 18 #4, #11 (✅ DE at #18)",
+          "date": "2026-12-27"
+        }
+      ],
+      "notes": ""
+    },
+    "cv_vertreten": {
+      "category": "vocabulary",
+      "subcategory": "verb_curriculum",
+      "description": "",
+      "severity": "minor",
+      "frequency": 1,
+      "mastery_level": 0,
+      "difficulty_score": 0.4,
+      "last_seen": "2026-12-27",
+      "last_occurred": "2026-12-27",
+      "next_review": "2026-12-28",
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 1,
+      "examples": [
+        {
+          "incorrect": "belirtmek",
+          "correct": "vertreten = (görüş) savunmak / temsil etmek",
+          "context": "Chill round 18 #17 (temsil etmek ✅ at #10)",
+          "date": "2026-12-27"
+        }
+      ],
+      "notes": ""
+    },
+    "kaufen_vs_einkaufen": {
+      "category": "vocabulary",
+      "subcategory": "verb_prefixes",
+      "description": "",
+      "severity": "minor",
+      "frequency": 1,
+      "mastery_level": 0,
+      "difficulty_score": 0.3,
+      "last_seen": "2026-12-27",
+      "last_occurred": "2026-12-27",
+      "next_review": "2026-12-28",
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 1,
+      "examples": [
+        {
+          "incorrect": "kaufen (for alışveriş yapmak)",
+          "correct": "einkaufen",
+          "context": "Chill round 18 #16",
           "date": "2026-12-27"
         }
       ],
