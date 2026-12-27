@@ -142,8 +142,8 @@
       "verb": "mitbringen",
       "perfekt": "hat mitgebracht",
       "tr": "yanında getirmek",
-      "introduced": false,
-      "introduced_on": null
+      "introduced": true,
+      "introduced_on": "2026-12-27"
     },
     {
       "level": "A2",
@@ -238,8 +238,8 @@
       "verb": "sich ärgern über",
       "perfekt": "hat sich geärgert",
       "tr": "…e kızmak",
-      "introduced": false,
-      "introduced_on": null
+      "introduced": true,
+      "introduced_on": "2026-12-27"
     },
     {
       "level": "B1",
@@ -414,8 +414,8 @@
       "verb": "bezweifeln",
       "perfekt": "hat bezweifelt",
       "tr": "şüphe etmek",
-      "introduced": false,
-      "introduced_on": null
+      "introduced": true,
+      "introduced_on": "2026-12-27"
     },
     {
       "level": "B2",
@@ -518,16 +518,16 @@
       "verb": "umsetzen",
       "perfekt": "hat umgesetzt",
       "tr": "uygulamaya koymak",
-      "introduced": false,
-      "introduced_on": null
+      "introduced": true,
+      "introduced_on": "2026-12-27"
     },
     {
       "level": "B2",
       "verb": "bewältigen",
       "perfekt": "hat bewältigt",
       "tr": "üstesinden gelmek",
-      "introduced": false,
-      "introduced_on": null
+      "introduced": true,
+      "introduced_on": "2026-12-27"
     },
     {
       "level": "B2",

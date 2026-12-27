@@ -15,10 +15,10 @@
     "study_plan": "Sprachschule in Duisburg → DSH → BWL-Studium in Deutschland; wants to work in Germany afterwards"
   },
   "profile_created": "2026-11-09",
-  "last_updated": "2026-12-26",
-  "current_streak_days": 1,
-  "total_sessions": 44,
-  "total_study_minutes": 1083,
+  "last_updated": "2026-12-27",
+  "current_streak_days": 2,
+  "total_sessions": 45,
+  "total_study_minutes": 1108,
   "skills": {
     "writing": {
       "current_level": 1,
@@ -35,8 +35,8 @@
     "vocabulary": {
       "current_level": 1,
       "confidence": 79,
-      "last_practiced": "2026-12-26",
-      "total_practice_time": 728
+      "last_practiced": "2026-12-27",
+      "total_practice_time": 753
     },
     "reading": {
       "current_level": 1,
@@ -225,6 +225,12 @@
       "name": "Verb curriculum 40/68",
       "earned_date": "2026-12-22",
       "description": "Verb curriculum 40/68"
+    },
+    {
+      "id": "session_session-045_0_verb_curriculum_50_68",
+      "name": "Verb curriculum 50/68",
+      "earned_date": "2026-12-27",
+      "description": "Verb curriculum 50/68"
     }
   ],
   "preferences": {

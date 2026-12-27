@@ -2,7 +2,7 @@
   "metadata": {
     "language": "German",
     "learner_name": "Hazar",
-    "total_sessions": 44
+    "total_sessions": 45
   },
   "sessions": [
     {
@@ -1655,6 +1655,41 @@
         "best_review_round"
       ],
       "streak_day": 1
+    },
+    {
+      "session_id": "session-045",
+      "date": "2026-12-27",
+      "duration_minutes": 25,
+      "skills_practiced": [
+        "vocabulary"
+      ],
+      "command_used": "/fluent-vocab",
+      "exercises_completed": 20,
+      "accuracy": 0.8,
+      "score_breakdown": {
+        "vocabulary": 0.8
+      },
+      "topics_covered": [
+        "chill_flashcards",
+        "verb_curriculum",
+        "b2_verbs"
+      ],
+      "breakthroughs": [
+        "fördern correct (yesterday 'büyümek')",
+        "vermeiden spelled correctly (v + ei)",
+        "bewältigen (B2) guessed and recalled with no hint, ae correct",
+        "bezweifeln, umsetzen guessed from word parts",
+        "gelten als: passive meaning correct"
+      ],
+      "focus_next_session": [
+        "entwickeln vs fördern",
+        "glauben (sanmak)",
+        "umsetzen vs übersetzen",
+        "sich auswirken auf"
+      ],
+      "notes": "Consecutive day → streak 2. Chill round 17: 16/20. Curriculum 50/68 (3 of 5 new were B2).",
+      "achievements_earned": [],
+      "streak_day": 2
     }
   ],
   "milestones": [
@@ -1792,6 +1827,11 @@
       "date": "2026-12-22",
       "milestone": "Verb curriculum 40/68",
       "session_id": "session-041"
+    },
+    {
+      "date": "2026-12-27",
+      "milestone": "Verb curriculum 50/68",
+      "session_id": "session-045"
     }
   ]
 }
