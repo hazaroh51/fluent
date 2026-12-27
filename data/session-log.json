@@ -2,7 +2,7 @@
   "metadata": {
     "language": "German",
     "learner_name": "Hazar",
-    "total_sessions": 48
+    "total_sessions": 49
   },
   "sessions": [
     {
@@ -1797,6 +1797,39 @@
         "verbs + prepositions"
       ],
       "notes": "Text 4 (Arbeiten neben dem Studium). 5/7, avg 7.7. Learner supplied 5 unknown words and asked to always add such words to cards. Duration is an estimate.",
+      "achievements_earned": [],
+      "streak_day": 2
+    },
+    {
+      "session_id": "session-049",
+      "date": "2026-12-27",
+      "duration_minutes": 20,
+      "skills_practiced": [
+        "vocabulary"
+      ],
+      "command_used": "/fluent-vocab",
+      "exercises_completed": 20,
+      "accuracy": 0.85,
+      "score_breakdown": {
+        "vocabulary": 0.85
+      },
+      "topics_covered": [
+        "chill_flashcards",
+        "verb_curriculum",
+        "b2_verbs"
+      ],
+      "breakthroughs": [
+        "voraussetzen guessed from die Voraussetzung",
+        "verdeutlichen produced with no hint",
+        "zurückführen auf produced with its preposition",
+        "absagen vs ablehnen kept apart"
+      ],
+      "focus_next_session": [
+        "voraussetzen spelling (ss + tz)",
+        "sich lohnen",
+        "betragen"
+      ],
+      "notes": "Chill round 19 (3rd today). 17/20. Curriculum 60/68. Learner objected to long sentence cards; switched to the single-word emoji style. Duration is an estimate.",
       "achievements_earned": [],
       "streak_day": 2
     }

@@ -1,7 +1,7 @@
 {
   "metadata": {
     "last_updated": "2026-12-27",
-    "total_patterns_tracked": 142,
+    "total_patterns_tracked": 145,
     "language": "German"
   },
   "error_patterns": {
@@ -3746,6 +3746,75 @@
           "incorrect": "Ich habe von zu Hause verlassen",
           "correct": "Ich habe das Haus verlassen",
           "context": "verlassen + Akkusativ",
+          "date": "2026-12-27"
+        }
+      ],
+      "notes": ""
+    },
+    "cv_sich_lohnen": {
+      "category": "vocabulary",
+      "subcategory": "meaning",
+      "description": "",
+      "severity": "minor",
+      "frequency": 1,
+      "mastery_level": 0,
+      "difficulty_score": 0.4,
+      "last_seen": "2026-12-27",
+      "last_occurred": "2026-12-27",
+      "next_review": "2026-12-28",
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 1,
+      "examples": [
+        {
+          "incorrect": "bunu bilmiyorum",
+          "correct": "sich lohnen = değmek",
+          "context": "Chill round 19 #3 (✅ #7, #20)",
+          "date": "2026-12-27"
+        }
+      ],
+      "notes": ""
+    },
+    "vocab_betragen": {
+      "category": "vocabulary",
+      "subcategory": "meaning",
+      "description": "",
+      "severity": "minor",
+      "frequency": 1,
+      "mastery_level": 0,
+      "difficulty_score": 0.4,
+      "last_seen": "2026-12-27",
+      "last_occurred": "2026-12-27",
+      "next_review": "2026-12-28",
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 1,
+      "examples": [
+        {
+          "incorrect": "miktar",
+          "correct": "betragen = (miktar) tutmak",
+          "context": "Chill round 19 #8 (✅ #13)",
+          "date": "2026-12-27"
+        }
+      ],
+      "notes": ""
+    },
+    "cv_voraussetzen": {
+      "category": "vocabulary",
+      "subcategory": "spelling",
+      "description": "",
+      "severity": "minor",
+      "frequency": 1,
+      "mastery_level": 0,
+      "difficulty_score": 0.4,
+      "last_seen": "2026-12-27",
+      "last_occurred": "2026-12-27",
+      "next_review": "2026-12-28",
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 1,
+      "examples": [
+        {
+          "incorrect": "vorauszetsen",
+          "correct": "voraussetzen",
+          "context": "Chill round 19 #15",
           "date": "2026-12-27"
         }
       ],

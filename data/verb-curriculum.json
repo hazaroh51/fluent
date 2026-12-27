@@ -14,8 +14,8 @@
       "verb": "brauchen",
       "perfekt": "hat gebraucht",
       "tr": "ihtiyaç duymak",
-      "introduced": false,
-      "introduced_on": null
+      "introduced": true,
+      "introduced_on": "2026-12-27"
     },
     {
       "level": "A2",
@@ -150,8 +150,8 @@
       "verb": "benutzen",
       "perfekt": "hat benutzt",
       "tr": "kullanmak",
-      "introduced": false,
-      "introduced_on": null
+      "introduced": true,
+      "introduced_on": "2026-12-27"
     },
     {
       "level": "A2",
@@ -478,16 +478,16 @@
       "verb": "voraussetzen",
       "perfekt": "hat vorausgesetzt",
       "tr": "şart koşmak, varsaymak",
-      "introduced": false,
-      "introduced_on": null
+      "introduced": true,
+      "introduced_on": "2026-12-27"
     },
     {
       "level": "B2",
       "verb": "zurückführen auf",
       "perfekt": "hat zurückgeführt",
       "tr": "(nedenini) …e bağlamak",
-      "introduced": false,
-      "introduced_on": null
+      "introduced": true,
+      "introduced_on": "2026-12-27"
     },
     {
       "level": "B2",
@@ -510,8 +510,8 @@
       "verb": "verdeutlichen",
       "perfekt": "hat verdeutlicht",
       "tr": "açıklığa kavuşturmak",
-      "introduced": false,
-      "introduced_on": null
+      "introduced": true,
+      "introduced_on": "2026-12-27"
     },
     {
       "level": "B2",

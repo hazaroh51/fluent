@@ -2,7 +2,7 @@
   "metadata": {
     "algorithm": "SM-2",
     "last_updated": "2026-12-27",
-    "total_items_tracked": 334,
+    "total_items_tracked": 339,
     "language": "German"
   },
   "review_queue": {
@@ -102,7 +102,6 @@
       "inversion_wrong_after_comma",
       "universitaet_spelling",
       "verb_feststellen",
-      "verb_vergleichen",
       "verb_behaupten",
       "verb_darstellen",
       "verb_erklaeren_verstehen",
@@ -199,13 +198,9 @@
       "cv_zeigen",
       "cv_erledigen",
       "cv_helfen",
-      "cv_bestaetigen",
-      "cv_sich_lohnen",
       "helfen_dativ",
       "cv_kennen",
       "cv_wissen",
-      "cv_ablehnen",
-      "vocab_absagen",
       "kennen_vs_kennenlernen",
       "cv_bleiben",
       "cv_sich_verabreden",
@@ -215,18 +210,15 @@
       "cv_beitragen",
       "vocab_praeteritum_hatte_war",
       "vocab_bevor",
-      "vocab_vermissen",
       "vocab_der_mitbewohner",
       "vocab_konto_eroeffnen",
-      "vocab_betragen",
       "praeteritum_hatte",
       "lesen_haben",
       "cv_verhindern",
       "cv_herausfinden",
       "cv_ueberlegen",
       "annehmen_vs_bestaetigen",
-      "cv_sich_bedanken_fuer",
-      "vocab_wachsen"
+      "cv_sich_bedanken_fuer"
     ],
     "tomorrow": [
       "nebensatz_verb_final",
@@ -234,6 +226,7 @@
       "inversion_after_nebensatz",
       "reading_detail_tips",
       "modal_plus_infinitive",
+      "verb_vergleichen",
       "infinitive_instead_of_finite",
       "tense_mismatch_perfekt",
       "rule_partizip_equals_infinitiv",
@@ -246,13 +239,19 @@
       "umziehen_vs_ausziehen",
       "erreichen_vs_ankommen",
       "cv_leihen",
+      "cv_bestaetigen",
+      "cv_sich_lohnen",
+      "vocab_absagen",
       "cv_erfahren",
+      "vocab_vermissen",
+      "vocab_betragen",
       "cv_vermeiden",
       "cv_sich_auswirken_auf",
       "cv_entwickeln",
       "cv_erwaehnen",
       "cv_gelten_als",
       "cv_glauben",
+      "vocab_wachsen",
       "cv_sich_aergern_ueber",
       "cv_bewaeltigen",
       "cv_umsetzen",
@@ -274,7 +273,12 @@
       "read_merken",
       "read_die_mitternacht",
       "read_das_ergebnis",
-      "read_der_durchschnitt"
+      "read_der_durchschnitt",
+      "cv_brauchen",
+      "cv_verdeutlichen",
+      "cv_voraussetzen",
+      "cv_benutzen",
+      "cv_zurueckfuehren_auf"
     ],
     "this_week": [
       "nvv_frage_stellen",
@@ -303,6 +307,7 @@
       "cv_foerdern",
       "cv_verlaengern",
       "cv_verlassen",
+      "cv_ablehnen",
       "cv_annehmen",
       "cv_erfordern",
       "cv_beitragen_zu"
@@ -4790,16 +4795,16 @@
       "category": "academic_verbs",
       "difficulty": "B1",
       "created_date": "2026-11-21",
-      "due_date": "2026-12-27",
+      "due_date": "2026-12-28",
       "interval_days": 1,
-      "repetitions": 0,
-      "easiness_factor": 1.76,
-      "consecutive_correct": 0,
-      "consecutive_incorrect": 1,
-      "last_reviewed": "2026-12-26",
-      "last_quality": 2,
+      "repetitions": 1,
+      "easiness_factor": 1.86,
+      "consecutive_correct": 1,
+      "consecutive_incorrect": 0,
+      "last_reviewed": "2026-12-27",
+      "last_quality": 5,
       "mastery_level": 0,
-      "total_reviews": 4,
+      "total_reviews": 5,
       "priority": "high",
       "review_history": [
         {
@@ -4820,6 +4825,11 @@
         {
           "date": "2026-12-26",
           "quality": 2,
+          "score": 0
+        },
+        {
+          "date": "2026-12-27",
+          "quality": 5,
           "score": 0
         }
       ]
@@ -8775,16 +8785,16 @@
       "category": "verb_curriculum_B2",
       "difficulty": "B2",
       "created_date": "2026-12-17",
-      "due_date": "2026-12-27",
+      "due_date": "2026-12-28",
       "interval_days": 1,
-      "repetitions": 0,
-      "easiness_factor": 1.36,
-      "consecutive_correct": 0,
-      "consecutive_incorrect": 1,
-      "last_reviewed": "2026-12-26",
-      "last_quality": 2,
+      "repetitions": 1,
+      "easiness_factor": 1.46,
+      "consecutive_correct": 1,
+      "consecutive_incorrect": 0,
+      "last_reviewed": "2026-12-27",
+      "last_quality": 5,
       "mastery_level": 0,
-      "total_reviews": 4,
+      "total_reviews": 5,
       "priority": "high",
       "review_history": [
         {
@@ -8806,6 +8816,11 @@
           "date": "2026-12-26",
           "quality": 2,
           "score": 0
+        },
+        {
+          "date": "2026-12-27",
+          "quality": 5,
+          "score": 0
         }
       ]
     },
@@ -8817,21 +8832,26 @@
       "category": "verb_curriculum_B1",
       "difficulty": "B1",
       "created_date": "2026-12-17",
-      "due_date": "2026-12-19",
+      "due_date": "2026-12-28",
       "interval_days": 1,
-      "repetitions": 1,
-      "easiness_factor": 2.36,
-      "consecutive_correct": 1,
-      "consecutive_incorrect": 0,
-      "last_reviewed": "2026-12-18",
-      "last_quality": 3,
+      "repetitions": 0,
+      "easiness_factor": 2.04,
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 1,
+      "last_reviewed": "2026-12-27",
+      "last_quality": 2,
       "mastery_level": 0,
-      "total_reviews": 1,
+      "total_reviews": 2,
       "priority": "medium",
       "review_history": [
         {
           "date": "2026-12-18",
           "quality": 3,
+          "score": 0
+        },
+        {
+          "date": "2026-12-27",
+          "quality": 2,
           "score": 0
         }
       ]
@@ -8950,20 +8970,25 @@
       "category": "verb_curriculum_B1",
       "difficulty": "B1",
       "created_date": "2026-12-18",
-      "due_date": "2026-12-21",
-      "interval_days": 1,
-      "repetitions": 1,
-      "easiness_factor": 2.36,
-      "consecutive_correct": 1,
+      "due_date": "2027-01-02",
+      "interval_days": 6,
+      "repetitions": 2,
+      "easiness_factor": 2.22,
+      "consecutive_correct": 2,
       "consecutive_incorrect": 0,
-      "last_reviewed": "2026-12-20",
+      "last_reviewed": "2026-12-27",
       "last_quality": 3,
       "mastery_level": 0,
-      "total_reviews": 1,
+      "total_reviews": 2,
       "priority": "medium",
       "review_history": [
         {
           "date": "2026-12-20",
+          "quality": 3,
+          "score": 0
+        },
+        {
+          "date": "2026-12-27",
           "quality": 3,
           "score": 0
         }
@@ -9066,17 +9091,24 @@
       "category": "everyday_verbs",
       "difficulty": "B1",
       "created_date": "2026-12-18",
-      "due_date": "2026-12-19",
+      "due_date": "2026-12-28",
       "interval_days": 1,
-      "repetitions": 0,
-      "easiness_factor": 2.5,
-      "consecutive_correct": 0,
+      "repetitions": 1,
+      "easiness_factor": 2.6,
+      "consecutive_correct": 1,
       "consecutive_incorrect": 0,
-      "last_reviewed": "2026-12-18",
-      "last_quality": 3,
+      "last_reviewed": "2026-12-27",
+      "last_quality": 5,
       "mastery_level": 0,
-      "total_reviews": 0,
-      "priority": "low"
+      "total_reviews": 1,
+      "priority": "low",
+      "review_history": [
+        {
+          "date": "2026-12-27",
+          "quality": 5,
+          "score": 0
+        }
+      ]
     },
     "kennen_vs_kennenlernen": {
       "id": "kennen_vs_kennenlernen",
@@ -9337,17 +9369,24 @@
       "category": "feelings",
       "difficulty": "B1",
       "created_date": "2026-12-20",
-      "due_date": "2026-12-21",
+      "due_date": "2026-12-28",
       "interval_days": 1,
-      "repetitions": 0,
-      "easiness_factor": 2.5,
-      "consecutive_correct": 0,
+      "repetitions": 1,
+      "easiness_factor": 2.6,
+      "consecutive_correct": 1,
       "consecutive_incorrect": 0,
-      "last_reviewed": "2026-12-20",
-      "last_quality": 2,
+      "last_reviewed": "2026-12-27",
+      "last_quality": 5,
       "mastery_level": 0,
-      "total_reviews": 0,
-      "priority": "medium"
+      "total_reviews": 1,
+      "priority": "medium",
+      "review_history": [
+        {
+          "date": "2026-12-27",
+          "quality": 5,
+          "score": 0
+        }
+      ]
     },
     "vocab_der_mitbewohner": {
       "id": "vocab_der_mitbewohner",
@@ -9397,17 +9436,24 @@
       "category": "housing",
       "difficulty": "B1",
       "created_date": "2026-12-20",
-      "due_date": "2026-12-21",
+      "due_date": "2026-12-28",
       "interval_days": 1,
       "repetitions": 0,
-      "easiness_factor": 2.5,
+      "easiness_factor": 2.18,
       "consecutive_correct": 0,
-      "consecutive_incorrect": 0,
-      "last_reviewed": "2026-12-20",
+      "consecutive_incorrect": 1,
+      "last_reviewed": "2026-12-27",
       "last_quality": 2,
       "mastery_level": 0,
-      "total_reviews": 0,
-      "priority": "medium"
+      "total_reviews": 1,
+      "priority": "medium",
+      "review_history": [
+        {
+          "date": "2026-12-27",
+          "quality": 2,
+          "score": 0
+        }
+      ]
     },
     "praeteritum_hatte": {
       "id": "praeteritum_hatte",
@@ -9770,17 +9816,24 @@
       "category": "everyday_verbs",
       "difficulty": "A2",
       "created_date": "2026-12-26",
-      "due_date": "2026-12-27",
+      "due_date": "2026-12-28",
       "interval_days": 1,
-      "repetitions": 0,
-      "easiness_factor": 2.5,
-      "consecutive_correct": 0,
+      "repetitions": 1,
+      "easiness_factor": 2.6,
+      "consecutive_correct": 1,
       "consecutive_incorrect": 0,
-      "last_reviewed": "2026-12-26",
-      "last_quality": 3,
+      "last_reviewed": "2026-12-27",
+      "last_quality": 5,
       "mastery_level": 0,
-      "total_reviews": 0,
-      "priority": "low"
+      "total_reviews": 1,
+      "priority": "low",
+      "review_history": [
+        {
+          "date": "2026-12-27",
+          "quality": 5,
+          "score": 0
+        }
+      ]
     },
     "cv_sich_aergern_ueber": {
       "id": "cv_sich_aergern_ueber",
@@ -10246,6 +10299,106 @@
       "consecutive_incorrect": 0,
       "last_reviewed": "2026-12-27",
       "last_quality": 2,
+      "mastery_level": 0,
+      "total_reviews": 0,
+      "priority": "high"
+    },
+    "cv_brauchen": {
+      "id": "cv_brauchen",
+      "type": "vocabulary",
+      "content": "brauchen + Akk. (hat gebraucht) — Ich brauche deine Hilfe.",
+      "answer": "ihtiyaç duymak",
+      "category": "verb_curriculum_A2",
+      "difficulty": "A2",
+      "created_date": "2026-12-27",
+      "due_date": "2026-12-28",
+      "interval_days": 1,
+      "repetitions": 0,
+      "easiness_factor": 2.5,
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 0,
+      "last_reviewed": "2026-12-27",
+      "last_quality": 5,
+      "mastery_level": 0,
+      "total_reviews": 0,
+      "priority": "medium"
+    },
+    "cv_verdeutlichen": {
+      "id": "cv_verdeutlichen",
+      "type": "vocabulary",
+      "content": "verdeutlichen (hat verdeutlicht) ← deutlich — Die Grafik verdeutlicht das Problem.",
+      "answer": "açıklığa kavuşturmak",
+      "category": "verb_curriculum_B2",
+      "difficulty": "B2",
+      "created_date": "2026-12-27",
+      "due_date": "2026-12-28",
+      "interval_days": 1,
+      "repetitions": 0,
+      "easiness_factor": 2.5,
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 0,
+      "last_reviewed": "2026-12-27",
+      "last_quality": 4,
+      "mastery_level": 0,
+      "total_reviews": 0,
+      "priority": "high"
+    },
+    "cv_voraussetzen": {
+      "id": "cv_voraussetzen",
+      "type": "vocabulary",
+      "content": "voraussetzen (setzt … voraus, hat vorausgesetzt) / die Voraussetzung",
+      "answer": "şart koşmak, gerektirmek, varsaymak",
+      "category": "verb_curriculum_B2",
+      "difficulty": "B2",
+      "created_date": "2026-12-27",
+      "due_date": "2026-12-28",
+      "interval_days": 1,
+      "repetitions": 0,
+      "easiness_factor": 2.5,
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 0,
+      "last_reviewed": "2026-12-27",
+      "last_quality": 3,
+      "mastery_level": 0,
+      "total_reviews": 0,
+      "priority": "high"
+    },
+    "cv_benutzen": {
+      "id": "cv_benutzen",
+      "type": "vocabulary",
+      "content": "benutzen (hat benutzt)",
+      "answer": "kullanmak",
+      "category": "verb_curriculum_A2",
+      "difficulty": "A2",
+      "created_date": "2026-12-27",
+      "due_date": "2026-12-28",
+      "interval_days": 1,
+      "repetitions": 0,
+      "easiness_factor": 2.5,
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 0,
+      "last_reviewed": "2026-12-27",
+      "last_quality": 5,
+      "mastery_level": 0,
+      "total_reviews": 0,
+      "priority": "medium"
+    },
+    "cv_zurueckfuehren_auf": {
+      "id": "cv_zurueckfuehren_auf",
+      "type": "vocabulary",
+      "content": "zurückführen auf + Akk. (führt … zurück, hat zurückgeführt)",
+      "answer": "(nedenini) …e bağlamak",
+      "category": "verb_curriculum_B2",
+      "difficulty": "B2",
+      "created_date": "2026-12-27",
+      "due_date": "2026-12-28",
+      "interval_days": 1,
+      "repetitions": 0,
+      "easiness_factor": 2.5,
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 0,
+      "last_reviewed": "2026-12-27",
+      "last_quality": 4,
       "mastery_level": 0,
       "total_reviews": 0,
       "priority": "high"
