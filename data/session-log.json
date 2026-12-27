@@ -2,7 +2,7 @@
   "metadata": {
     "language": "German",
     "learner_name": "Hazar",
-    "total_sessions": 47
+    "total_sessions": 48
   },
   "sessions": [
     {
@@ -1763,6 +1763,40 @@
         "weil … Infinitiv + möchte at the end"
       ],
       "notes": "Review of oldest high-priority cards: 11/20 ≥7, avg 7.3. Hints on empfehlen, vermieten, ist. Learner says his prepositions are weak: small verb+preposition sets with a clear explanation help. duration is an estimate.",
+      "achievements_earned": [],
+      "streak_day": 2
+    },
+    {
+      "session_id": "session-048",
+      "date": "2026-12-27",
+      "duration_minutes": 20,
+      "skills_practiced": [
+        "reading"
+      ],
+      "command_used": "/fluent-reading",
+      "exercises_completed": 7,
+      "accuracy": 0.714,
+      "score_breakdown": {
+        "reading": 0.714
+      },
+      "topics_covered": [
+        "reading_b1_b2",
+        "student_jobs",
+        "prepositional_verbs",
+        "vocab_in_context"
+      ],
+      "breakthroughs": [
+        "weil-clause verb-final right after missing it in session-047",
+        "4/4 verb + preposition hunt (auf, auf, zum, mit)",
+        "Inference about Jonas without help",
+        "deutlich guessed from context"
+      ],
+      "focus_next_session": [
+        "richtig/falsch: evidence and small words (von Anfang an, nur, erst)",
+        "find the question verb in the text first",
+        "verbs + prepositions"
+      ],
+      "notes": "Text 4 (Arbeiten neben dem Studium). 5/7, avg 7.7. Learner supplied 5 unknown words and asked to always add such words to cards. Duration is an estimate.",
       "achievements_earned": [],
       "streak_day": 2
     }

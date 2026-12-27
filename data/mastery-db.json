@@ -30,11 +30,11 @@
     },
     "reading": {
       "mastery_level": 2,
-      "confidence_score": 0.952,
-      "total_practice_time": 70,
-      "last_practiced": "2026-12-20",
-      "practice_count": 21,
-      "avg_accuracy": 0.952
+      "confidence_score": 0.893,
+      "total_practice_time": 90,
+      "last_practiced": "2026-12-27",
+      "practice_count": 28,
+      "avg_accuracy": 0.893
     },
     "listening": {
       "mastery_level": 0,

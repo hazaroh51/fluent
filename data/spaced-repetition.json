@@ -2,7 +2,7 @@
   "metadata": {
     "algorithm": "SM-2",
     "last_updated": "2026-12-27",
-    "total_items_tracked": 330,
+    "total_items_tracked": 334,
     "language": "German"
   },
   "review_queue": {
@@ -34,8 +34,6 @@
       "vocab_einsam",
       "vocab_das_hindernis",
       "vocab_semesterbeitrag",
-      "reading_inference",
-      "reading_justify_answer",
       "vocab_meiner_meinung_nach",
       "vocab_erhalten",
       "vocab_ausbildung_bildung",
@@ -73,7 +71,6 @@
       "vocab_befolgen_merken_unterschied",
       "vocab_sich_austauschen",
       "reading_partial_answers",
-      "reading_detail_tips",
       "rule_dativ_prepositions",
       "rule_ung_plural",
       "rule_passiv_plural_werden",
@@ -233,7 +230,9 @@
     ],
     "tomorrow": [
       "nebensatz_verb_final",
+      "reading_justify_answer",
       "inversion_after_nebensatz",
+      "reading_detail_tips",
       "modal_plus_infinitive",
       "infinitive_instead_of_finite",
       "tense_mismatch_perfekt",
@@ -249,6 +248,7 @@
       "cv_leihen",
       "cv_erfahren",
       "cv_vermeiden",
+      "cv_sich_auswirken_auf",
       "cv_entwickeln",
       "cv_erwaehnen",
       "cv_gelten_als",
@@ -270,7 +270,11 @@
       "kaufen_vs_einkaufen",
       "city_no_article",
       "stem_change_e_ie",
-      "verlassen_akkusativ"
+      "verlassen_akkusativ",
+      "read_merken",
+      "read_die_mitternacht",
+      "read_das_ergebnis",
+      "read_der_durchschnitt"
     ],
     "this_week": [
       "nvv_frage_stellen",
@@ -301,8 +305,7 @@
       "cv_verlassen",
       "cv_annehmen",
       "cv_erfordern",
-      "cv_beitragen_zu",
-      "cv_sich_auswirken_auf"
+      "cv_beitragen_zu"
     ],
     "later": [
       "nvv_entscheidung_treffen",
@@ -325,6 +328,7 @@
       "vocab_ruf",
       "vocab_erst_wenn",
       "vocab_nicht_nur_sondern_auch",
+      "reading_inference",
       "vocab_es_schwierig_finden_zu",
       "vocab_beeinflussen",
       "adjective_declension",
@@ -2375,16 +2379,16 @@
       "category": "reading",
       "difficulty": "",
       "created_date": "2026-11-10",
-      "due_date": "2026-12-26",
-      "interval_days": 6,
-      "repetitions": 2,
+      "due_date": "2027-01-10",
+      "interval_days": 14,
+      "repetitions": 3,
       "easiness_factor": 2.22,
-      "consecutive_correct": 2,
+      "consecutive_correct": 3,
       "consecutive_incorrect": 0,
-      "last_reviewed": "2026-12-20",
-      "last_quality": 3,
-      "mastery_level": 0,
-      "total_reviews": 2,
+      "last_reviewed": "2026-12-27",
+      "last_quality": 4,
+      "mastery_level": 1,
+      "total_reviews": 3,
       "priority": "high",
       "review_history": [
         {
@@ -2396,6 +2400,11 @@
           "date": "2026-12-20",
           "quality": 3,
           "score": 0
+        },
+        {
+          "date": "2026-12-27",
+          "quality": 4,
+          "score": 9
         }
       ]
     },
@@ -2407,16 +2416,16 @@
       "category": "reading",
       "difficulty": "",
       "created_date": "2026-11-10",
-      "due_date": "2026-12-26",
-      "interval_days": 6,
-      "repetitions": 2,
-      "easiness_factor": 2.36,
-      "consecutive_correct": 2,
-      "consecutive_incorrect": 0,
-      "last_reviewed": "2026-12-20",
-      "last_quality": 4,
+      "due_date": "2026-12-28",
+      "interval_days": 1,
+      "repetitions": 0,
+      "easiness_factor": 1.82,
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 1,
+      "last_reviewed": "2026-12-27",
+      "last_quality": 1,
       "mastery_level": 1,
-      "total_reviews": 2,
+      "total_reviews": 3,
       "priority": "high",
       "review_history": [
         {
@@ -2428,6 +2437,11 @@
           "date": "2026-12-20",
           "quality": 4,
           "score": 0
+        },
+        {
+          "date": "2026-12-27",
+          "quality": 1,
+          "score": 2
         }
       ]
     },
@@ -3931,17 +3945,24 @@
       "category": "reading",
       "difficulty": "",
       "created_date": "2026-11-12",
-      "due_date": "2026-11-13",
+      "due_date": "2026-12-28",
       "interval_days": 1,
-      "repetitions": 0,
-      "easiness_factor": 2.5,
-      "consecutive_correct": 0,
-      "consecutive_incorrect": 1,
-      "last_reviewed": "2026-11-12",
-      "last_quality": 2,
+      "repetitions": 1,
+      "easiness_factor": 2.36,
+      "consecutive_correct": 1,
+      "consecutive_incorrect": 0,
+      "last_reviewed": "2026-12-27",
+      "last_quality": 3,
       "mastery_level": 0,
-      "total_reviews": 0,
-      "priority": "high"
+      "total_reviews": 1,
+      "priority": "high",
+      "review_history": [
+        {
+          "date": "2026-12-27",
+          "quality": 3,
+          "score": 6
+        }
+      ]
     },
     "rule_dativ_prepositions": {
       "id": "rule_dativ_prepositions",
@@ -9500,16 +9521,16 @@
       "category": "verb_curriculum_B2",
       "difficulty": "B2",
       "created_date": "2026-12-22",
-      "due_date": "2027-01-02",
-      "interval_days": 6,
-      "repetitions": 2,
-      "easiness_factor": 2.36,
-      "consecutive_correct": 2,
-      "consecutive_incorrect": 0,
+      "due_date": "2026-12-28",
+      "interval_days": 1,
+      "repetitions": 0,
+      "easiness_factor": 2.04,
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 1,
       "last_reviewed": "2026-12-27",
-      "last_quality": 3,
+      "last_quality": 2,
       "mastery_level": 0,
-      "total_reviews": 2,
+      "total_reviews": 3,
       "priority": "high",
       "review_history": [
         {
@@ -9521,6 +9542,11 @@
           "date": "2026-12-27",
           "quality": 3,
           "score": 0
+        },
+        {
+          "date": "2026-12-27",
+          "quality": 2,
+          "score": 4
         }
       ]
     },
@@ -10138,6 +10164,86 @@
       "easiness_factor": 2.5,
       "consecutive_correct": 0,
       "consecutive_incorrect": 1,
+      "last_reviewed": "2026-12-27",
+      "last_quality": 2,
+      "mastery_level": 0,
+      "total_reviews": 0,
+      "priority": "high"
+    },
+    "read_merken": {
+      "id": "read_merken",
+      "type": "vocabulary",
+      "content": "merken (hat gemerkt): Ich habe gemerkt, dass …",
+      "answer": "fark etmek",
+      "category": "reading_vocab",
+      "difficulty": "B1",
+      "created_date": "2026-12-27",
+      "due_date": "2026-12-28",
+      "interval_days": 1,
+      "repetitions": 0,
+      "easiness_factor": 2.5,
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 0,
+      "last_reviewed": "2026-12-27",
+      "last_quality": 2,
+      "mastery_level": 0,
+      "total_reviews": 0,
+      "priority": "high"
+    },
+    "read_die_mitternacht": {
+      "id": "read_die_mitternacht",
+      "type": "vocabulary",
+      "content": "die Mitternacht (um Mitternacht)",
+      "answer": "gece yarısı",
+      "category": "reading_vocab",
+      "difficulty": "B1",
+      "created_date": "2026-12-27",
+      "due_date": "2026-12-28",
+      "interval_days": 1,
+      "repetitions": 0,
+      "easiness_factor": 2.5,
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 0,
+      "last_reviewed": "2026-12-27",
+      "last_quality": 2,
+      "mastery_level": 0,
+      "total_reviews": 0,
+      "priority": "high"
+    },
+    "read_das_ergebnis": {
+      "id": "read_das_ergebnis",
+      "type": "vocabulary",
+      "content": "das Ergebnis (die Ergebnisse)",
+      "answer": "sonuç",
+      "category": "reading_vocab",
+      "difficulty": "B1",
+      "created_date": "2026-12-27",
+      "due_date": "2026-12-28",
+      "interval_days": 1,
+      "repetitions": 0,
+      "easiness_factor": 2.5,
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 0,
+      "last_reviewed": "2026-12-27",
+      "last_quality": 2,
+      "mastery_level": 0,
+      "total_reviews": 0,
+      "priority": "high"
+    },
+    "read_der_durchschnitt": {
+      "id": "read_der_durchschnitt",
+      "type": "vocabulary",
+      "content": "der Durchschnitt (im Durchschnitt)",
+      "answer": "ortalama (ortalama olarak)",
+      "category": "reading_vocab",
+      "difficulty": "B2",
+      "created_date": "2026-12-27",
+      "due_date": "2026-12-28",
+      "interval_days": 1,
+      "repetitions": 0,
+      "easiness_factor": 2.5,
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 0,
       "last_reviewed": "2026-12-27",
       "last_quality": 2,
       "mastery_level": 0,

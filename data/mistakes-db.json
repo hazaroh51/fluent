@@ -672,14 +672,14 @@
       "subcategory": "exam_strategy",
       "description": "",
       "severity": "minor",
-      "frequency": 2,
+      "frequency": 3,
       "mastery_level": 0,
       "difficulty_score": 0.3,
-      "last_seen": "2026-11-12",
-      "last_occurred": "2026-11-12",
-      "next_review": "2026-11-13",
+      "last_seen": "2026-12-27",
+      "last_occurred": "2026-12-27",
+      "next_review": "2026-12-28",
       "consecutive_correct": 0,
-      "consecutive_incorrect": 2,
+      "consecutive_incorrect": 3,
       "examples": [
         {
           "incorrect": "falsch (no evidence cited)",
@@ -692,6 +692,12 @@
           "correct": "Falsch — 'dauert es etwa 20 Minuten, bis man wieder voll konzentriert ist'",
           "context": "Text 2 Q3",
           "date": "2026-11-12"
+        },
+        {
+          "incorrect": "r (no evidence)",
+          "correct": "falsch: Am Anfang wollte ich nur Geld verdienen. Aber dann …",
+          "context": "richtig/falsch: von Anfang an trap",
+          "date": "2026-12-27"
         }
       ],
       "notes": "2nd reading session in a row without citing evidence; gave it after prompt."
@@ -1239,20 +1245,26 @@
       "subcategory": "locating_information",
       "description": "",
       "severity": "minor",
-      "frequency": 1,
+      "frequency": 2,
       "mastery_level": 0,
       "difficulty_score": 0.5,
-      "last_seen": "2026-11-12",
-      "last_occurred": "2026-11-12",
-      "next_review": "2026-11-13",
+      "last_seen": "2026-12-27",
+      "last_occurred": "2026-12-27",
+      "next_review": "2026-12-28",
       "consecutive_correct": 0,
-      "consecutive_incorrect": 1,
+      "consecutive_incorrect": 2,
       "examples": [
         {
           "incorrect": "(could not find tips without scaffolding)",
           "correct": "Handy in anderen Raum legen; feste Zeiten für soziale Medien planen",
           "context": "Text 2 Q5",
           "date": "2026-11-12"
+        },
+        {
+          "incorrect": "15 Stunden arbeiten pro Woche und 20 Stunden",
+          "correct": "Job, der zum Studienfach passt; früh mit dem Chef sprechen",
+          "context": "mixed study results with expert tips",
+          "date": "2026-12-27"
         }
       ],
       "notes": ""
