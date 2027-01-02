@@ -2,7 +2,7 @@
   "metadata": {
     "language": "German",
     "learner_name": "Hazar",
-    "total_sessions": 50
+    "total_sessions": 51
   },
   "sessions": [
     {
@@ -1869,6 +1869,47 @@
         "zum vs zur (-heit/-keit/-ung = die)"
       ],
       "notes": "20 cards, 15/20 ≥7, avg 7.8. Hints on vorbereiten, Hindernis, teilnehmen, Entscheidung, berücksichtigen, beitragen. Retries: vermieten 9, herausgefunden/herausgestellt 10, vorbereiten 8 without hint. Duration is an estimate.",
+      "achievements_earned": [],
+      "streak_day": 1
+    },
+    {
+      "session_id": "session-051",
+      "date": "2027-01-02",
+      "duration_minutes": 25,
+      "skills_practiced": [
+        "vocabulary",
+        "writing"
+      ],
+      "command_used": "/fluent-review",
+      "exercises_completed": 20,
+      "accuracy": 0.6,
+      "score_breakdown": {
+        "vocabulary": 0.588,
+        "writing": 0.667
+      },
+      "topics_covered": [
+        "spaced_review",
+        "verbs",
+        "reflexive_verbs",
+        "prepositional_verbs",
+        "perfekt",
+        "behoerde",
+        "dsh_grafik"
+      ],
+      "breakthroughs": [
+        "sind … geblieben correct without hint after two misses today",
+        "im Durchschnitt: from unknown to produced in 10 cards",
+        "absagen vs ablehnen separated",
+        "helfen + dir without hint",
+        "die Mitternacht with article, no hint"
+      ],
+      "focus_next_session": [
+        "ei spelling (vermeiden, bereiten)",
+        "-ung nouns = die",
+        "die Meinung vertreten = savunmak",
+        "ich-form -e (ärgere, erinnere)"
+      ],
+      "notes": "Second review round of the day. 20 cards, 12/20 ≥7, avg 7.2. Hints on Rückgang, lohnen, Formular, erinnern, gelten als, ärgern, verlängern, vermeiden. Duration is an estimate.",
       "achievements_earned": [],
       "streak_day": 1
     }

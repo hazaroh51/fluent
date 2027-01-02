@@ -1,7 +1,7 @@
 {
   "metadata": {
     "last_updated": "2027-01-02",
-    "total_patterns_tracked": 147,
+    "total_patterns_tracked": 150,
     "language": "German"
   },
   "error_patterns": {
@@ -1731,20 +1731,26 @@
       "subcategory": "verb_conjugation",
       "description": "",
       "severity": "moderate",
-      "frequency": 1,
+      "frequency": 2,
       "mastery_level": 0,
       "difficulty_score": 0.4,
-      "last_seen": "2026-11-21",
-      "last_occurred": "2026-11-21",
-      "next_review": "2026-11-22",
+      "last_seen": "2027-01-02",
+      "last_occurred": "2027-01-02",
+      "next_review": "2027-01-03",
       "consecutive_correct": 0,
-      "consecutive_incorrect": 1,
+      "consecutive_incorrect": 2,
       "examples": [
         {
           "incorrect": "er nennet / du befolgest",
           "correct": "er nennt / du befolgst",
           "context": "Verb cards 7 + 14",
           "date": "2026-11-21"
+        },
+        {
+          "incorrect": "Ich aergern mich",
+          "correct": "Ich ärgere mich",
+          "context": "ich → -e",
+          "date": "2027-01-02"
         }
       ],
       "notes": "-et/-est only after stem in -t/-d."
@@ -2938,20 +2944,26 @@
       "subcategory": "new_words",
       "description": "",
       "severity": "minor",
-      "frequency": 1,
+      "frequency": 2,
       "mastery_level": 0,
       "difficulty_score": 0.2,
-      "last_seen": "2026-12-16",
-      "last_occurred": "2026-12-16",
-      "next_review": "2026-12-17",
+      "last_seen": "2027-01-02",
+      "last_occurred": "2027-01-02",
+      "next_review": "2027-01-03",
       "consecutive_correct": 0,
-      "consecutive_incorrect": 1,
+      "consecutive_incorrect": 2,
       "examples": [
         {
           "incorrect": "sich errinern an",
           "correct": "sich erinnern an",
           "context": "Chill round 8 #10",
           "date": "2026-12-16"
+        },
+        {
+          "incorrect": "Ich errinere mich",
+          "correct": "Ich erinnere mich",
+          "context": "one r, double n",
+          "date": "2027-01-02"
         }
       ],
       "notes": ""
@@ -3348,14 +3360,14 @@
       "subcategory": "perfekt",
       "description": "",
       "severity": "minor",
-      "frequency": 2,
+      "frequency": 3,
       "mastery_level": 0,
       "difficulty_score": 0.4,
       "last_seen": "2027-01-02",
       "last_occurred": "2027-01-02",
       "next_review": "2027-01-03",
       "consecutive_correct": 0,
-      "consecutive_incorrect": 2,
+      "consecutive_incorrect": 3,
       "examples": [
         {
           "incorrect": "bliebt",
@@ -3367,6 +3379,12 @@
           "incorrect": "bin zu Hause gebleibt",
           "correct": "bin zu Hause geblieben",
           "context": "Partizip II, ei→ie + -en",
+          "date": "2027-01-02"
+        },
+        {
+          "incorrect": "habe ich im Wohnheim bliebt",
+          "correct": "bin ich im Wohnheim geblieben",
+          "context": "card 8; correct without hint on card 20",
           "date": "2027-01-02"
         }
       ],
@@ -3855,19 +3873,25 @@
       "subcategory": "",
       "description": "",
       "severity": "minor",
-      "frequency": 1,
+      "frequency": 2,
       "mastery_level": 0,
       "difficulty_score": 0.5,
       "last_seen": "2027-01-02",
       "last_occurred": "2027-01-02",
       "next_review": "2027-01-03",
       "consecutive_correct": 0,
-      "consecutive_incorrect": 1,
+      "consecutive_incorrect": 2,
       "examples": [
         {
           "incorrect": "beraite (×2) / informeiren",
           "correct": "bereite / informieren",
           "context": "ei = ay, ie = ii",
+          "date": "2027-01-02"
+        },
+        {
+          "incorrect": "vermaiden",
+          "correct": "vermeiden",
+          "context": "ay sound = ei",
           "date": "2027-01-02"
         }
       ],
@@ -3891,6 +3915,75 @@
           "incorrect": "zum Gesundheit",
           "correct": "zur Gesundheit",
           "context": "zu + Dativ: feminine → zur; -heit/-keit/-ung are die",
+          "date": "2027-01-02"
+        }
+      ],
+      "notes": ""
+    },
+    "absagen_vs_ablehnen": {
+      "category": "vocabulary",
+      "subcategory": "",
+      "description": "",
+      "severity": "moderate",
+      "frequency": 1,
+      "mastery_level": 0,
+      "difficulty_score": 0.5,
+      "last_seen": "2027-01-02",
+      "last_occurred": "2027-01-02",
+      "next_review": "2027-01-03",
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 1,
+      "examples": [
+        {
+          "incorrect": "ablehnen = iptal etmek",
+          "correct": "ablehnen = reddetmek (absagen = iptal etmek)",
+          "context": "card 5; pair correct on card 10",
+          "date": "2027-01-02"
+        }
+      ],
+      "notes": ""
+    },
+    "ung_nouns_die": {
+      "category": "articles",
+      "subcategory": "",
+      "description": "",
+      "severity": "moderate",
+      "frequency": 1,
+      "mastery_level": 0,
+      "difficulty_score": 0.5,
+      "last_seen": "2027-01-02",
+      "last_occurred": "2027-01-02",
+      "next_review": "2027-01-03",
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 1,
+      "examples": [
+        {
+          "incorrect": "Der Anmeldung",
+          "correct": "die Anmeldung",
+          "context": "-ung/-heit/-keit nouns are always die",
+          "date": "2027-01-02"
+        }
+      ],
+      "notes": ""
+    },
+    "vertreten_vs_sagen": {
+      "category": "vocabulary",
+      "subcategory": "",
+      "description": "",
+      "severity": "moderate",
+      "frequency": 1,
+      "mastery_level": 0,
+      "difficulty_score": 0.5,
+      "last_seen": "2027-01-02",
+      "last_occurred": "2027-01-02",
+      "next_review": "2027-01-03",
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 1,
+      "examples": [
+        {
+          "incorrect": "die Meinung vertreten = fikrini söylemek",
+          "correct": "die Meinung vertreten = bir görüşü savunmak",
+          "context": "DSH text phrase",
           "date": "2027-01-02"
         }
       ],

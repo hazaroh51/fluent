@@ -5,12 +5,12 @@
     "tracking_started": "2026-11-09"
   },
   "overall_stats": {
-    "total_sessions": 50,
-    "total_exercises": 766,
-    "total_correct": 577,
-    "total_incorrect": 189,
-    "accuracy_rate": 0.753,
-    "total_study_minutes": 1223,
+    "total_sessions": 51,
+    "total_exercises": 786,
+    "total_correct": 589,
+    "total_incorrect": 197,
+    "accuracy_rate": 0.749,
+    "total_study_minutes": 1248,
     "average_session_duration": 24
   },
   "accuracy_trend": [
@@ -111,18 +111,18 @@
     },
     {
       "date": "2027-01-02",
-      "accuracy": 0.75,
-      "exercises": 20
+      "accuracy": 0.6,
+      "exercises": 40
     }
   ],
   "skill_progress": {
     "writing": {
-      "sessions": 19,
-      "accuracy": 0.683,
+      "sessions": 20,
+      "accuracy": 0.682,
       "last_practiced": "2027-01-02",
-      "exercises_completed": 106,
-      "correct_count": 72,
-      "incorrect_count": 34
+      "exercises_completed": 109,
+      "correct_count": 74,
+      "incorrect_count": 35
     },
     "speaking": {
       "sessions": 2,
@@ -133,12 +133,12 @@
       "incorrect_count": 6
     },
     "vocabulary": {
-      "sessions": 40,
-      "accuracy": 0.728,
+      "sessions": 41,
+      "accuracy": 0.725,
       "last_practiced": "2027-01-02",
-      "exercises_completed": 619,
-      "correct_count": 473,
-      "incorrect_count": 146
+      "exercises_completed": 636,
+      "correct_count": 483,
+      "incorrect_count": 153
     },
     "reading": {
       "sessions": 4,
@@ -199,9 +199,9 @@
     },
     {
       "week_start": "2026-12-28",
-      "sessions": 1,
-      "total_minutes": 25,
-      "accuracy": 0.75
+      "sessions": 2,
+      "total_minutes": 50,
+      "accuracy": 0.675
     }
   ]
 }
