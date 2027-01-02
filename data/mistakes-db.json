@@ -1,7 +1,7 @@
 {
   "metadata": {
     "last_updated": "2027-01-02",
-    "total_patterns_tracked": 154,
+    "total_patterns_tracked": 155,
     "language": "German"
   },
   "error_patterns": {
@@ -10,14 +10,14 @@
       "subcategory": "word_order",
       "description": "",
       "severity": "critical",
-      "frequency": 3,
+      "frequency": 4,
       "mastery_level": 0,
       "difficulty_score": 0.6,
-      "last_seen": "2026-12-27",
-      "last_occurred": "2026-12-27",
-      "next_review": "2026-12-28",
+      "last_seen": "2027-01-02",
+      "last_occurred": "2027-01-02",
+      "next_review": "2027-01-03",
       "consecutive_correct": 0,
-      "consecutive_incorrect": 3,
+      "consecutive_incorrect": 4,
       "examples": [
         {
           "incorrect": "obwohl habe ich wenig Zeit",
@@ -36,6 +36,12 @@
           "correct": "weil ich in Deutschland studieren möchte",
           "context": "weil + modal",
           "date": "2026-12-27"
+        },
+        {
+          "incorrect": "dass man kann mehr Geld verdienen",
+          "correct": "dass man mehr Geld verdienen kann",
+          "context": "dass-clause with modal",
+          "date": "2027-01-02"
         }
       ],
       "notes": "Fixed on retype immediately; later applied correctly in wenn-clause."
@@ -214,21 +220,15 @@
       "subcategory": "word_order",
       "description": "",
       "severity": "moderate",
-      "frequency": 6,
+      "frequency": 7,
       "mastery_level": 0,
       "difficulty_score": 0.5,
-      "last_seen": "2026-12-27",
-      "last_occurred": "2026-12-27",
-      "next_review": "2026-12-28",
+      "last_seen": "2027-01-02",
+      "last_occurred": "2027-01-02",
+      "next_review": "2027-01-03",
       "consecutive_correct": 0,
-      "consecutive_incorrect": 6,
+      "consecutive_incorrect": 7,
       "examples": [
-        {
-          "incorrect": "Zum Beispiel ich finde ... in der Türkei die Preise sind hoch",
-          "correct": "Zum Beispiel finde ich ... in der Türkei sind die Preise hoch",
-          "context": "Speaking Q3c",
-          "date": "2026-11-09"
-        },
         {
           "incorrect": "Jetzt ich lerne Deutsch in Duisburg.",
           "correct": "Jetzt lerne ich Deutsch in Duisburg.",
@@ -252,6 +252,12 @@
           "correct": "Letztes Jahr habe ich Deutsch gelernt",
           "context": "time expression first",
           "date": "2026-12-27"
+        },
+        {
+          "incorrect": "Zuerst ich muss",
+          "correct": "Zuerst muss ich",
+          "context": "Studienberatung role-play",
+          "date": "2027-01-02"
         }
       ],
       "notes": "V2 still fails after longer opening phrases (Meiner Meinung nach)."
@@ -284,20 +290,26 @@
       "subcategory": "articles",
       "description": "",
       "severity": "moderate",
-      "frequency": 1,
+      "frequency": 2,
       "mastery_level": 0,
       "difficulty_score": 0.3,
-      "last_seen": "2026-11-09",
-      "last_occurred": "2026-11-09",
-      "next_review": "2026-11-10",
+      "last_seen": "2027-01-02",
+      "last_occurred": "2027-01-02",
+      "next_review": "2027-01-03",
       "consecutive_correct": 0,
-      "consecutive_incorrect": 1,
+      "consecutive_incorrect": 2,
       "examples": [
         {
           "incorrect": "in den Deutschland",
           "correct": "in Deutschland / in der Türkei",
           "context": "Speaking Q2",
           "date": "2026-11-09"
+        },
+        {
+          "incorrect": "aus Türkei",
+          "correct": "aus der Türkei",
+          "context": "die Türkei",
+          "date": "2027-01-02"
         }
       ],
       "notes": ""
@@ -336,20 +348,26 @@
       "subcategory": "sentence_structure",
       "description": "",
       "severity": "moderate",
-      "frequency": 1,
+      "frequency": 2,
       "mastery_level": 0,
       "difficulty_score": 0.5,
-      "last_seen": "2026-11-09",
-      "last_occurred": "2026-11-09",
-      "next_review": "2026-11-10",
+      "last_seen": "2027-01-02",
+      "last_occurred": "2027-01-02",
+      "next_review": "2027-01-03",
       "consecutive_correct": 0,
-      "consecutive_incorrect": 1,
+      "consecutive_incorrect": 2,
       "examples": [
         {
           "incorrect": "ich finde Die Preise günstig sind",
           "correct": "Ich finde die Preise günstig. / Ich finde, dass die Preise günstig sind.",
           "context": "Speaking Q3c",
           "date": "2026-11-09"
+        },
+        {
+          "incorrect": "Ich finde Deutsch sehr schwierig ist",
+          "correct": "Ich finde Deutsch sehr schwierig",
+          "context": "finden + adjective",
+          "date": "2027-01-02"
         }
       ],
       "notes": ""
@@ -951,14 +969,14 @@
       "subcategory": "word_order",
       "description": "",
       "severity": "moderate",
-      "frequency": 2,
+      "frequency": 3,
       "mastery_level": 0,
       "difficulty_score": 0.5,
-      "last_seen": "2026-11-12",
-      "last_occurred": "2026-11-12",
-      "next_review": "2026-11-13",
+      "last_seen": "2027-01-02",
+      "last_occurred": "2027-01-02",
+      "next_review": "2027-01-03",
       "consecutive_correct": 0,
-      "consecutive_incorrect": 2,
+      "consecutive_incorrect": 3,
       "examples": [
         {
           "incorrect": "und verbringe ich 4 stunde / oder michte ich mehr Bücher lesen",
@@ -971,6 +989,12 @@
           "correct": "a + c correct",
           "context": "Review card 4",
           "date": "2026-11-12"
+        },
+        {
+          "incorrect": "und haben wir ein Film angeschaut",
+          "correct": "und wir haben einen Film angeschaut",
+          "context": "correct earlier in the session (und ich werde)",
+          "date": "2027-01-02"
         }
       ],
       "notes": "Over-applies V2 inversion after und/oder (Position 0 conjunctions)."
@@ -1413,14 +1437,14 @@
       "subcategory": "modal_verbs",
       "description": "",
       "severity": "critical",
-      "frequency": 2,
+      "frequency": 3,
       "mastery_level": 0,
       "difficulty_score": 0.4,
-      "last_seen": "2026-12-27",
-      "last_occurred": "2026-12-27",
-      "next_review": "2026-12-28",
+      "last_seen": "2027-01-02",
+      "last_occurred": "2027-01-02",
+      "next_review": "2027-01-03",
       "consecutive_correct": 0,
-      "consecutive_incorrect": 2,
+      "consecutive_incorrect": 3,
       "examples": [
         {
           "incorrect": "dass man sich schnell informiert kann",
@@ -1433,6 +1457,12 @@
           "correct": "dass man sich schnell informieren kann",
           "context": "error correction",
           "date": "2026-12-27"
+        },
+        {
+          "incorrect": "ich muss die DSH-Prüfung bestanden",
+          "correct": "ich muss die DSH-Prüfung bestehen",
+          "context": "modal + Infinitiv, not Partizip",
+          "date": "2027-01-02"
         }
       ],
       "notes": ""
@@ -4059,19 +4089,25 @@
       "subcategory": "",
       "description": "",
       "severity": "moderate",
-      "frequency": 1,
+      "frequency": 2,
       "mastery_level": 0,
       "difficulty_score": 0.5,
       "last_seen": "2027-01-02",
       "last_occurred": "2027-01-02",
       "next_review": "2027-01-03",
       "consecutive_correct": 0,
-      "consecutive_incorrect": 1,
+      "consecutive_incorrect": 2,
       "examples": [
         {
           "incorrect": "Erst wenn man Deutsch lernen",
           "correct": "Erst wenn man Deutsch lernt",
           "context": "man → er-form; finite verb at the end is still conjugated",
+          "date": "2027-01-02"
+        },
+        {
+          "incorrect": "dass man weniger Zeit haben",
+          "correct": "dass man weniger Zeit hat",
+          "context": "position right, verb not conjugated",
           "date": "2027-01-02"
         }
       ],
@@ -4118,6 +4154,29 @@
           "incorrect": "ist die Bücher wichtig",
           "correct": "sind Bücher wichtig",
           "context": "plural subject → sind",
+          "date": "2027-01-02"
+        }
+      ],
+      "notes": ""
+    },
+    "nur_vs_erst": {
+      "category": "vocabulary",
+      "subcategory": "",
+      "description": "",
+      "severity": "moderate",
+      "frequency": 1,
+      "mastery_level": 0,
+      "difficulty_score": 0.5,
+      "last_seen": "2027-01-02",
+      "last_occurred": "2027-01-02",
+      "next_review": "2027-01-03",
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 1,
+      "examples": [
+        {
+          "incorrect": "nur seit 1 Jahr",
+          "correct": "erst seit einem Jahr",
+          "context": "erst for time, nur for amount",
           "date": "2027-01-02"
         }
       ],

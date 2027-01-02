@@ -2,7 +2,7 @@
   "metadata": {
     "language": "German",
     "learner_name": "Hazar",
-    "total_sessions": 52
+    "total_sessions": 53
   },
   "sessions": [
     {
@@ -1951,6 +1951,43 @@
         "hinweisen auf"
       ],
       "notes": "Third review round of the day. 20 cards, 10/20 ≥7, avg 7.0. Accuracy fell over the day (75 → 60 → 50%): cards got harder and fatigue is likely. Suggest at most 2 rounds per day. Duration is an estimate.",
+      "achievements_earned": [],
+      "streak_day": 1
+    },
+    {
+      "session_id": "session-053",
+      "date": "2027-01-02",
+      "duration_minutes": 20,
+      "skills_practiced": [
+        "speaking"
+      ],
+      "command_used": "/fluent-speaking",
+      "exercises_completed": 8,
+      "accuracy": 0.75,
+      "score_breakdown": {
+        "speaking": 0.75
+      },
+      "topics_covered": [
+        "role_play",
+        "studienberatung",
+        "self_introduction",
+        "opinion",
+        "vorteil_nachteil",
+        "perfekt_narrative"
+      ],
+      "breakthroughs": [
+        "First speaking session in seven weeks: 8 questions, no hints asked",
+        "weil ich Wirtschaft mag: verb-final while speaking",
+        "Jeden Tag lerne ich … und ich werde: V2 and und-position both right",
+        "Leading wenn-clause + inversion (natürlich kann ich)",
+        "Vorteil + Nachteil in one answer"
+      ],
+      "focus_next_session": [
+        "dass/wenn clauses: conjugated verb last (bestehe, hat, verdienen kann)",
+        "answer every part of the question + Begründung",
+        "formal farewell phrases"
+      ],
+      "notes": "Role-play with a study adviser. 6/8 ≥7, avg 7.4, communication 35/40. Main recurring issue: infinitive left unconjugated in subordinate clauses. Duration is an estimate.",
       "achievements_earned": [],
       "streak_day": 1
     }

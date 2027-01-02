@@ -13,12 +13,12 @@
       "avg_accuracy": 0.665
     },
     "speaking": {
-      "mastery_level": 1,
-      "confidence_score": 0.548,
-      "total_practice_time": 55,
-      "last_practiced": "2026-11-12",
-      "practice_count": 13,
-      "avg_accuracy": 0.548
+      "mastery_level": 2,
+      "confidence_score": 0.615,
+      "total_practice_time": 75,
+      "last_practiced": "2027-01-02",
+      "practice_count": 21,
+      "avg_accuracy": 0.615
     },
     "vocabulary": {
       "mastery_level": 3,

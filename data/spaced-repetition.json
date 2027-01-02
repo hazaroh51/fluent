@@ -2,7 +2,7 @@
   "metadata": {
     "algorithm": "SM-2",
     "last_updated": "2027-01-02",
-    "total_items_tracked": 346,
+    "total_items_tracked": 347,
     "language": "German"
   },
   "review_queue": {
@@ -306,7 +306,8 @@
       "vertreten_vs_sagen",
       "man_third_person",
       "beantragen_vs_ausfuellen",
-      "plural_subject_sind"
+      "plural_subject_sind",
+      "nur_vs_erst"
     ],
     "this_week": [
       "nvv_einfluss_nehmen",
@@ -10888,6 +10889,26 @@
       "content": "ist die Bücher wichtig",
       "answer": "sind Bücher wichtig",
       "category": "grammar",
+      "difficulty": "",
+      "created_date": "2027-01-02",
+      "due_date": "2027-01-03",
+      "interval_days": 1,
+      "repetitions": 0,
+      "easiness_factor": 2.5,
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 1,
+      "last_reviewed": "2027-01-02",
+      "last_quality": 2,
+      "mastery_level": 0,
+      "total_reviews": 0,
+      "priority": "high"
+    },
+    "nur_vs_erst": {
+      "id": "nur_vs_erst",
+      "type": "error_pattern",
+      "content": "nur seit 1 Jahr",
+      "answer": "erst seit einem Jahr",
+      "category": "vocabulary",
       "difficulty": "",
       "created_date": "2027-01-02",
       "due_date": "2027-01-03",
