@@ -1,7 +1,7 @@
 {
   "metadata": {
     "last_updated": "2027-01-02",
-    "total_patterns_tracked": 150,
+    "total_patterns_tracked": 154,
     "language": "German"
   },
   "error_patterns": {
@@ -811,14 +811,14 @@
       "subcategory": "separable_verbs",
       "description": "",
       "severity": "moderate",
-      "frequency": 3,
+      "frequency": 4,
       "mastery_level": 0,
       "difficulty_score": 0.5,
-      "last_seen": "2026-11-26",
-      "last_occurred": "2026-11-26",
-      "next_review": "2026-11-27",
+      "last_seen": "2027-01-02",
+      "last_occurred": "2027-01-02",
+      "next_review": "2027-01-03",
       "consecutive_correct": 0,
-      "consecutive_incorrect": 3,
+      "consecutive_incorrect": 4,
       "examples": [
         {
           "incorrect": "sondern auch neue Leute kennenlernen",
@@ -837,6 +837,12 @@
           "correct": "lerne … kennen",
           "context": "Review card 13 (Perfekt kennengelernt correct)",
           "date": "2026-11-26"
+        },
+        {
+          "incorrect": "Samstags einkaufen (infinitive only)",
+          "correct": "Samstags kaufe ich immer ein",
+          "context": "separable verb in present",
+          "date": "2027-01-02"
         }
       ],
       "notes": ""
@@ -1436,20 +1442,26 @@
       "subcategory": "sentence_structure",
       "description": "",
       "severity": "critical",
-      "frequency": 1,
+      "frequency": 2,
       "mastery_level": 0,
       "difficulty_score": 0.5,
-      "last_seen": "2026-11-14",
-      "last_occurred": "2026-11-14",
-      "next_review": "2026-11-15",
+      "last_seen": "2027-01-02",
+      "last_occurred": "2027-01-02",
+      "next_review": "2027-01-03",
       "consecutive_correct": 0,
-      "consecutive_incorrect": 1,
+      "consecutive_incorrect": 2,
       "examples": [
         {
           "incorrect": "Meiner Meinung nach sind Soziale Medien ist nützlich / andere Vorteile ist kann man",
           "correct": "Meiner Meinung nach sind soziale Medien nützlich / Ein anderer Vorteil ist, dass man …",
           "context": "Writing 2",
           "date": "2026-11-14"
+        },
+        {
+          "incorrect": "Meiner Meinung soziale Medien ist nützlich",
+          "correct": "Meiner Meinung nach sind soziale Medien nützlich",
+          "context": "verb in position 2, nach required",
+          "date": "2027-01-02"
         }
       ],
       "notes": "Two finite verbs in one clause."
@@ -2777,20 +2789,26 @@
       "subcategory": "verb_choice",
       "description": "",
       "severity": "moderate",
-      "frequency": 1,
+      "frequency": 2,
       "mastery_level": 0,
       "difficulty_score": 0.4,
-      "last_seen": "2026-12-15",
-      "last_occurred": "2026-12-15",
-      "next_review": "2026-12-16",
+      "last_seen": "2027-01-02",
+      "last_occurred": "2027-01-02",
+      "next_review": "2027-01-03",
       "consecutive_correct": 0,
-      "consecutive_incorrect": 1,
+      "consecutive_incorrect": 2,
       "examples": [
         {
           "incorrect": "meine Meldebescheinigung genohmen",
           "correct": "bekommen / erhalten (receive) vs nehmen (take)",
           "context": "Review 12-15 #7",
           "date": "2026-12-15"
+        },
+        {
+          "incorrect": "Meldebescheinigung genohmen",
+          "correct": "Meldebescheinigung bekommen",
+          "context": "card 4; pair correct on card 8",
+          "date": "2027-01-02"
         }
       ],
       "notes": ""
@@ -3008,20 +3026,26 @@
       "subcategory": "verb_confusion",
       "description": "",
       "severity": "minor",
-      "frequency": 1,
+      "frequency": 2,
       "mastery_level": 0,
       "difficulty_score": 0.3,
-      "last_seen": "2026-12-16",
-      "last_occurred": "2026-12-16",
-      "next_review": "2026-12-17",
+      "last_seen": "2027-01-02",
+      "last_occurred": "2027-01-02",
+      "next_review": "2027-01-03",
       "consecutive_correct": 0,
-      "consecutive_incorrect": 1,
+      "consecutive_incorrect": 2,
       "examples": [
         {
           "incorrect": "hinweisen auf = vurgulamak",
           "correct": "hinweisen auf = dikkat çekmek (betonen = vurgulamak)",
           "context": "Chill round 9 #6 (✅ on re-ask)",
           "date": "2026-12-16"
+        },
+        {
+          "incorrect": "hinweisen auf = etkilemek",
+          "correct": "hinweisen auf = dikkat çekmek",
+          "context": "confused with sich auswirken auf",
+          "date": "2027-01-02"
         }
       ],
       "notes": ""
@@ -3418,20 +3442,26 @@
       "subcategory": "verb_conjugation",
       "description": "",
       "severity": "minor",
-      "frequency": 1,
+      "frequency": 2,
       "mastery_level": 0,
       "difficulty_score": 0.3,
-      "last_seen": "2026-12-20",
-      "last_occurred": "2026-12-20",
-      "next_review": "2026-12-21",
+      "last_seen": "2027-01-02",
+      "last_occurred": "2027-01-02",
+      "next_review": "2027-01-03",
       "consecutive_correct": 0,
-      "consecutive_incorrect": 1,
+      "consecutive_incorrect": 2,
       "examples": [
         {
           "incorrect": "weil er noch keinen Job hatten",
           "correct": "weil er noch keinen Job hatte",
           "context": "Reading 3 Q2 (fixed immediately in Q5)",
           "date": "2026-12-20"
+        },
+        {
+          "incorrect": "keinen Job heatte",
+          "correct": "keinen Job hatte",
+          "context": "hatte (fact) vs hätte (hypothetical)",
+          "date": "2027-01-02"
         }
       ],
       "notes": ""
@@ -3729,20 +3759,26 @@
       "subcategory": "articles",
       "description": "",
       "severity": "moderate",
-      "frequency": 1,
+      "frequency": 2,
       "mastery_level": 0,
       "difficulty_score": 0.6,
-      "last_seen": "2026-12-27",
-      "last_occurred": "2026-12-27",
-      "next_review": "2026-12-28",
+      "last_seen": "2027-01-02",
+      "last_occurred": "2027-01-02",
+      "next_review": "2027-01-03",
       "consecutive_correct": 0,
-      "consecutive_incorrect": 1,
+      "consecutive_incorrect": 2,
       "examples": [
         {
           "incorrect": "in der Duisburg",
           "correct": "in Duisburg",
           "context": "city names take no article",
           "date": "2026-12-27"
+        },
+        {
+          "incorrect": "im Duisburg",
+          "correct": "in Duisburg",
+          "context": "card 5; correct on card 10",
+          "date": "2027-01-02"
         }
       ],
       "notes": ""
@@ -3781,20 +3817,26 @@
       "subcategory": "verb_object",
       "description": "",
       "severity": "moderate",
-      "frequency": 1,
+      "frequency": 2,
       "mastery_level": 0,
       "difficulty_score": 0.6,
-      "last_seen": "2026-12-27",
-      "last_occurred": "2026-12-27",
-      "next_review": "2026-12-28",
+      "last_seen": "2027-01-02",
+      "last_occurred": "2027-01-02",
+      "next_review": "2027-01-03",
       "consecutive_correct": 0,
-      "consecutive_incorrect": 1,
+      "consecutive_incorrect": 2,
       "examples": [
         {
           "incorrect": "Ich habe von zu Hause verlassen",
           "correct": "Ich habe das Haus verlassen",
           "context": "verlassen + Akkusativ",
           "date": "2026-12-27"
+        },
+        {
+          "incorrect": "der Huse verlassen",
+          "correct": "das Haus verlassen",
+          "context": "Partizip right; article + spelling wrong",
+          "date": "2027-01-02"
         }
       ],
       "notes": ""
@@ -3984,6 +4026,98 @@
           "incorrect": "die Meinung vertreten = fikrini söylemek",
           "correct": "die Meinung vertreten = bir görüşü savunmak",
           "context": "DSH text phrase",
+          "date": "2027-01-02"
+        }
+      ],
+      "notes": ""
+    },
+    "rule_ablaut_ei_ie_i_u": {
+      "category": "grammar",
+      "subcategory": "",
+      "description": "",
+      "severity": "moderate",
+      "frequency": 1,
+      "mastery_level": 0,
+      "difficulty_score": 0.5,
+      "last_seen": "2027-01-02",
+      "last_occurred": "2027-01-02",
+      "next_review": "2027-01-03",
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 1,
+      "examples": [
+        {
+          "incorrect": "ist gesteigen",
+          "correct": "ist gestiegen",
+          "context": "Partizip ei→ie",
+          "date": "2027-01-02"
+        }
+      ],
+      "notes": ""
+    },
+    "man_third_person": {
+      "category": "grammar",
+      "subcategory": "",
+      "description": "",
+      "severity": "moderate",
+      "frequency": 1,
+      "mastery_level": 0,
+      "difficulty_score": 0.5,
+      "last_seen": "2027-01-02",
+      "last_occurred": "2027-01-02",
+      "next_review": "2027-01-03",
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 1,
+      "examples": [
+        {
+          "incorrect": "Erst wenn man Deutsch lernen",
+          "correct": "Erst wenn man Deutsch lernt",
+          "context": "man → er-form; finite verb at the end is still conjugated",
+          "date": "2027-01-02"
+        }
+      ],
+      "notes": ""
+    },
+    "beantragen_vs_ausfuellen": {
+      "category": "vocabulary",
+      "subcategory": "",
+      "description": "",
+      "severity": "moderate",
+      "frequency": 1,
+      "mastery_level": 0,
+      "difficulty_score": 0.5,
+      "last_seen": "2027-01-02",
+      "last_occurred": "2027-01-02",
+      "next_review": "2027-01-03",
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 1,
+      "examples": [
+        {
+          "incorrect": "beantragen = doldurmak",
+          "correct": "beantragen = başvurmak (ausfüllen = doldurmak)",
+          "context": "card 16; produced correctly on card 19",
+          "date": "2027-01-02"
+        }
+      ],
+      "notes": ""
+    },
+    "plural_subject_sind": {
+      "category": "grammar",
+      "subcategory": "",
+      "description": "",
+      "severity": "critical",
+      "frequency": 1,
+      "mastery_level": 0,
+      "difficulty_score": 0.5,
+      "last_seen": "2027-01-02",
+      "last_occurred": "2027-01-02",
+      "next_review": "2027-01-03",
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 1,
+      "examples": [
+        {
+          "incorrect": "ist die Bücher wichtig",
+          "correct": "sind Bücher wichtig",
+          "context": "plural subject → sind",
           "date": "2027-01-02"
         }
       ],

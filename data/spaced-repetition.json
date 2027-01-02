@@ -2,7 +2,7 @@
   "metadata": {
     "algorithm": "SM-2",
     "last_updated": "2027-01-02",
-    "total_items_tracked": 343,
+    "total_items_tracked": 346,
     "language": "German"
   },
   "review_queue": {
@@ -31,7 +31,6 @@
       "vocab_puenktlichkeit",
       "es_gibt_akkusativ",
       "komparativ_umlaut",
-      "regel_vs_regal",
       "vocab_abschluss",
       "vocab_bezahlbar",
       "vocab_einsam",
@@ -85,7 +84,6 @@
       "vocab_klimawandel",
       "vocab_ablenkung",
       "vocab_nuetzlich",
-      "double_finite_verb",
       "writing_structure_order",
       "vocab_gab_es",
       "rule_stehen_standen",
@@ -122,12 +120,8 @@
       "vocab_erklaeren",
       "vocab_word_meaning_line",
       "rule_perfekt_definition",
-      "rule_ablaut_ei_ie_i_u",
       "phrase_zusammenfassend",
-      "phrase_im_vergleich_zu",
       "phrase_grafik_stellt_dar",
-      "infinitive_instead_of_finite",
-      "ae_typing_order",
       "phrase_im_gegensatz_dazu",
       "phrase_von_auf",
       "vocab_wohnheim_anteil",
@@ -141,7 +135,6 @@
       "st_sp_spelling",
       "tense_mismatch_perfekt",
       "rule_three_forms_steigen_sinken",
-      "rule_partizip_equals_infinitiv",
       "rule_modal_keeps_separable_joined",
       "present_vs_partizip_vowel",
       "pverb_abhaengen_von",
@@ -179,16 +172,12 @@
       "user_der_pilz_spelling",
       "new_die_nebenkosten",
       "new_braten",
-      "new_beantragen",
       "new_die_anmeldung",
       "new_das_gewuerz",
       "new_betonen",
       "new_meldebescheinigung",
-      "rule_nehmen_vs_bekommen",
       "vocab_der_schlaf",
       "rule_vom",
-      "erst_wenn_structure",
-      "nehmen_vs_bekommen",
       "comma_before_dass_position",
       "aux_conjugation_perfekt",
       "new_schneiden",
@@ -212,7 +201,6 @@
       "cv_beruecksichtigen",
       "cv_ausgeben",
       "vocab_der_hinweis",
-      "hinweisen_vs_betonen",
       "cv_sparen",
       "cv_bezahlen",
       "cv_sich_entschuldigen",
@@ -231,7 +219,6 @@
       "cv_annehmen",
       "cv_erfordern",
       "vocab_absagen",
-      "kennen_vs_kennenlernen",
       "cv_erfahren",
       "cv_bleiben",
       "cv_beitragen_zu",
@@ -243,12 +230,9 @@
       "vocab_vermissen",
       "vocab_der_mitbewohner",
       "vocab_konto_eroeffnen",
-      "praeteritum_hatte",
-      "lesen_haben",
       "cv_verhindern",
       "cv_herausfinden",
       "cv_ueberlegen",
-      "annehmen_vs_bestaetigen",
       "cv_sich_bedanken_fuer",
       "cv_entwickeln",
       "cv_glauben",
@@ -256,16 +240,11 @@
       "cv_bewaeltigen",
       "cv_mitbringen",
       "cv_bezweifeln",
-      "foerdern_vs_entwickeln",
       "cv_spelling_misc",
       "cv_antworten",
       "cv_ueberwiegen",
-      "cv_einkaufen",
       "herausfinden_vs_sich_herausstellen",
-      "kaufen_vs_einkaufen",
-      "city_no_article",
       "stem_change_e_ie",
-      "verlassen_akkusativ",
       "cv_brauchen",
       "cv_verdeutlichen",
       "cv_voraussetzen",
@@ -275,28 +254,48 @@
     "tomorrow": [
       "nvv_frage_stellen",
       "nebensatz_verb_final",
+      "regel_vs_regal",
       "weil_logic_reversed",
       "vocab_entscheidung_spelling",
       "modal_plus_infinitive",
+      "double_finite_verb",
       "vocab_der_rueckgang",
       "vocab_hindernis_vs_problem",
+      "rule_ablaut_ei_ie_i_u",
+      "phrase_im_vergleich_zu",
+      "ae_typing_order",
+      "rule_partizip_equals_infinitiv",
       "pverb_sich_vorbereiten_auf",
       "verb_mieten_vermieten",
+      "new_beantragen",
       "new_anmeldung_spelling",
+      "rule_nehmen_vs_bekommen",
+      "erst_wenn_structure",
+      "nehmen_vs_bekommen",
       "new_formular_spelling",
       "cv_erinnern_spelling",
+      "hinweisen_vs_betonen",
       "cv_berucksichtigen",
       "aufstehen_vs_aufwachen",
       "cv_sich_lohnen",
       "helfen_dativ",
       "cv_ablehnen",
+      "kennen_vs_kennenlernen",
       "cv_bleiben_perfekt",
       "cv_beitragen",
       "vocab_betragen",
+      "praeteritum_hatte",
+      "lesen_haben",
       "cv_sich_auswirken_auf",
+      "annehmen_vs_bestaetigen",
       "umsetzen_vs_uebersetzen",
+      "foerdern_vs_entwickeln",
       "cv_sich_herausstellen",
+      "cv_einkaufen",
       "cv_vertreten",
+      "kaufen_vs_einkaufen",
+      "city_no_article",
+      "verlassen_akkusativ",
       "read_merken",
       "read_die_mitternacht",
       "read_das_ergebnis",
@@ -304,7 +303,10 @@
       "zum_vs_zur",
       "absagen_vs_ablehnen",
       "ung_nouns_die",
-      "vertreten_vs_sagen"
+      "vertreten_vs_sagen",
+      "man_third_person",
+      "beantragen_vs_ausfuellen",
+      "plural_subject_sind"
     ],
     "this_week": [
       "nvv_einfluss_nehmen",
@@ -317,6 +319,7 @@
       "vocab_nicht_nur_sondern_auch",
       "adjective_declension",
       "verb_steigen_sinken",
+      "infinitive_instead_of_finite",
       "new_der_vermieter",
       "new_die_behoerde",
       "new_der_termin",
@@ -2074,17 +2077,24 @@
       "category": "spelling",
       "difficulty": "",
       "created_date": "2026-11-10",
-      "due_date": "2026-11-11",
+      "due_date": "2027-01-03",
       "interval_days": 1,
-      "repetitions": 0,
-      "easiness_factor": 2.5,
-      "consecutive_correct": 0,
-      "consecutive_incorrect": 1,
-      "last_reviewed": "2026-11-10",
-      "last_quality": 2,
+      "repetitions": 1,
+      "easiness_factor": 2.6,
+      "consecutive_correct": 1,
+      "consecutive_incorrect": 0,
+      "last_reviewed": "2027-01-02",
+      "last_quality": 5,
       "mastery_level": 0,
-      "total_reviews": 0,
-      "priority": "high"
+      "total_reviews": 1,
+      "priority": "high",
+      "review_history": [
+        {
+          "date": "2027-01-02",
+          "quality": 5,
+          "score": 0
+        }
+      ]
     },
     "vocab_ruf": {
       "id": "vocab_ruf",
@@ -4209,17 +4219,24 @@
       "category": "grammar",
       "difficulty": "",
       "created_date": "2026-11-14",
-      "due_date": "2026-11-15",
+      "due_date": "2027-01-03",
       "interval_days": 1,
       "repetitions": 0,
-      "easiness_factor": 2.5,
+      "easiness_factor": 2.18,
       "consecutive_correct": 0,
-      "consecutive_incorrect": 1,
-      "last_reviewed": "2026-11-14",
+      "consecutive_incorrect": 2,
+      "last_reviewed": "2027-01-02",
       "last_quality": 2,
       "mastery_level": 0,
-      "total_reviews": 0,
-      "priority": "high"
+      "total_reviews": 1,
+      "priority": "high",
+      "review_history": [
+        {
+          "date": "2027-01-02",
+          "quality": 2,
+          "score": 0
+        }
+      ]
     },
     "writing_structure_order": {
       "id": "writing_structure_order",
@@ -5393,16 +5410,16 @@
       "category": "perfekt",
       "difficulty": "B1",
       "created_date": "2026-11-26",
-      "due_date": "2026-12-27",
+      "due_date": "2027-01-03",
       "interval_days": 1,
-      "repetitions": 0,
+      "repetitions": 1,
       "easiness_factor": 1.3,
-      "consecutive_correct": 0,
-      "consecutive_incorrect": 1,
-      "last_reviewed": "2026-12-26",
-      "last_quality": 2,
+      "consecutive_correct": 1,
+      "consecutive_incorrect": 0,
+      "last_reviewed": "2027-01-02",
+      "last_quality": 3,
       "mastery_level": 0,
-      "total_reviews": 6,
+      "total_reviews": 7,
       "priority": "high",
       "review_history": [
         {
@@ -5433,6 +5450,11 @@
         {
           "date": "2026-12-26",
           "quality": 2,
+          "score": 0
+        },
+        {
+          "date": "2027-01-02",
+          "quality": 3,
           "score": 0
         }
       ]
@@ -5472,17 +5494,24 @@
       "category": "graph_description",
       "difficulty": "B2",
       "created_date": "2026-11-26",
-      "due_date": "2026-11-27",
+      "due_date": "2027-01-03",
       "interval_days": 1,
-      "repetitions": 0,
-      "easiness_factor": 2.5,
-      "consecutive_correct": 0,
+      "repetitions": 1,
+      "easiness_factor": 2.36,
+      "consecutive_correct": 1,
       "consecutive_incorrect": 0,
-      "last_reviewed": "2026-11-26",
+      "last_reviewed": "2027-01-02",
       "last_quality": 3,
       "mastery_level": 0,
-      "total_reviews": 0,
-      "priority": "high"
+      "total_reviews": 1,
+      "priority": "high",
+      "review_history": [
+        {
+          "date": "2027-01-02",
+          "quality": 3,
+          "score": 0
+        }
+      ]
     },
     "phrase_grafik_stellt_dar": {
       "id": "phrase_grafik_stellt_dar",
@@ -5524,22 +5553,27 @@
       "category": "grammar",
       "difficulty": "",
       "created_date": "2026-11-26",
-      "due_date": "2026-12-28",
-      "interval_days": 1,
-      "repetitions": 1,
-      "easiness_factor": 2.36,
-      "consecutive_correct": 1,
+      "due_date": "2027-01-08",
+      "interval_days": 6,
+      "repetitions": 2,
+      "easiness_factor": 2.46,
+      "consecutive_correct": 2,
       "consecutive_incorrect": 0,
-      "last_reviewed": "2026-12-27",
-      "last_quality": 3,
-      "mastery_level": 0,
-      "total_reviews": 1,
+      "last_reviewed": "2027-01-02",
+      "last_quality": 5,
+      "mastery_level": 1,
+      "total_reviews": 2,
       "priority": "high",
       "review_history": [
         {
           "date": "2026-12-27",
           "quality": 3,
           "score": 6
+        },
+        {
+          "date": "2027-01-02",
+          "quality": 5,
+          "score": 0
         }
       ]
     },
@@ -5551,17 +5585,24 @@
       "category": "spelling",
       "difficulty": "",
       "created_date": "2026-11-26",
-      "due_date": "2026-11-27",
+      "due_date": "2027-01-03",
       "interval_days": 1,
-      "repetitions": 0,
-      "easiness_factor": 2.5,
-      "consecutive_correct": 0,
-      "consecutive_incorrect": 1,
-      "last_reviewed": "2026-11-26",
-      "last_quality": 2,
+      "repetitions": 1,
+      "easiness_factor": 2.6,
+      "consecutive_correct": 1,
+      "consecutive_incorrect": 0,
+      "last_reviewed": "2027-01-02",
+      "last_quality": 5,
       "mastery_level": 0,
-      "total_reviews": 0,
-      "priority": "high"
+      "total_reviews": 1,
+      "priority": "high",
+      "review_history": [
+        {
+          "date": "2027-01-02",
+          "quality": 5,
+          "score": 0
+        }
+      ]
     },
     "phrase_im_gegensatz_dazu": {
       "id": "phrase_im_gegensatz_dazu",
@@ -5857,22 +5898,27 @@
       "category": "perfekt",
       "difficulty": "B1",
       "created_date": "2026-12-01",
-      "due_date": "2026-12-28",
+      "due_date": "2027-01-03",
       "interval_days": 1,
-      "repetitions": 0,
-      "easiness_factor": 2.18,
-      "consecutive_correct": 0,
-      "consecutive_incorrect": 1,
-      "last_reviewed": "2026-12-27",
-      "last_quality": 2,
+      "repetitions": 1,
+      "easiness_factor": 2.04,
+      "consecutive_correct": 1,
+      "consecutive_incorrect": 0,
+      "last_reviewed": "2027-01-02",
+      "last_quality": 3,
       "mastery_level": 0,
-      "total_reviews": 1,
+      "total_reviews": 2,
       "priority": "high",
       "review_history": [
         {
           "date": "2026-12-27",
           "quality": 2,
           "score": 4
+        },
+        {
+          "date": "2027-01-02",
+          "quality": 3,
+          "score": 0
         }
       ]
     },
@@ -7258,16 +7304,16 @@
       "category": "official",
       "difficulty": "B1",
       "created_date": "2026-12-15",
-      "due_date": "2026-12-27",
+      "due_date": "2027-01-03",
       "interval_days": 1,
-      "repetitions": 1,
-      "easiness_factor": 2.14,
-      "consecutive_correct": 1,
-      "consecutive_incorrect": 0,
-      "last_reviewed": "2026-12-26",
-      "last_quality": 3,
+      "repetitions": 0,
+      "easiness_factor": 1.6,
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 1,
+      "last_reviewed": "2027-01-02",
+      "last_quality": 1,
       "mastery_level": 0,
-      "total_reviews": 3,
+      "total_reviews": 4,
       "priority": "high",
       "review_history": [
         {
@@ -7283,6 +7329,11 @@
         {
           "date": "2026-12-26",
           "quality": 3,
+          "score": 0
+        },
+        {
+          "date": "2027-01-02",
+          "quality": 1,
           "score": 0
         }
       ]
@@ -7426,17 +7477,24 @@
       "category": "verb_choice",
       "difficulty": "A2",
       "created_date": "2026-12-15",
-      "due_date": "2026-12-16",
+      "due_date": "2027-01-03",
       "interval_days": 1,
       "repetitions": 0,
-      "easiness_factor": 2.5,
+      "easiness_factor": 1.96,
       "consecutive_correct": 0,
-      "consecutive_incorrect": 0,
-      "last_reviewed": "2026-12-15",
-      "last_quality": 2,
+      "consecutive_incorrect": 1,
+      "last_reviewed": "2027-01-02",
+      "last_quality": 1,
       "mastery_level": 0,
-      "total_reviews": 0,
-      "priority": "high"
+      "total_reviews": 1,
+      "priority": "high",
+      "review_history": [
+        {
+          "date": "2027-01-02",
+          "quality": 1,
+          "score": 0
+        }
+      ]
     },
     "vocab_der_schlaf": {
       "id": "vocab_der_schlaf",
@@ -7486,17 +7544,24 @@
       "category": "grammar",
       "difficulty": "",
       "created_date": "2026-12-15",
-      "due_date": "2026-12-16",
+      "due_date": "2027-01-03",
       "interval_days": 1,
-      "repetitions": 0,
-      "easiness_factor": 2.5,
-      "consecutive_correct": 0,
-      "consecutive_incorrect": 1,
-      "last_reviewed": "2026-12-15",
-      "last_quality": 2,
+      "repetitions": 1,
+      "easiness_factor": 2.36,
+      "consecutive_correct": 1,
+      "consecutive_incorrect": 0,
+      "last_reviewed": "2027-01-02",
+      "last_quality": 3,
       "mastery_level": 0,
-      "total_reviews": 0,
-      "priority": "high"
+      "total_reviews": 1,
+      "priority": "high",
+      "review_history": [
+        {
+          "date": "2027-01-02",
+          "quality": 3,
+          "score": 0
+        }
+      ]
     },
     "nehmen_vs_bekommen": {
       "id": "nehmen_vs_bekommen",
@@ -7506,17 +7571,24 @@
       "category": "vocabulary",
       "difficulty": "",
       "created_date": "2026-12-15",
-      "due_date": "2026-12-16",
+      "due_date": "2027-01-03",
       "interval_days": 1,
       "repetitions": 0,
-      "easiness_factor": 2.5,
+      "easiness_factor": 1.96,
       "consecutive_correct": 0,
-      "consecutive_incorrect": 1,
-      "last_reviewed": "2026-12-15",
-      "last_quality": 2,
+      "consecutive_incorrect": 2,
+      "last_reviewed": "2027-01-02",
+      "last_quality": 1,
       "mastery_level": 0,
-      "total_reviews": 0,
-      "priority": "high"
+      "total_reviews": 1,
+      "priority": "high",
+      "review_history": [
+        {
+          "date": "2027-01-02",
+          "quality": 1,
+          "score": 0
+        }
+      ]
     },
     "comma_before_dass_position": {
       "id": "comma_before_dass_position",
@@ -8423,17 +8495,24 @@
       "category": "vocabulary",
       "difficulty": "",
       "created_date": "2026-12-16",
-      "due_date": "2026-12-17",
+      "due_date": "2027-01-03",
       "interval_days": 1,
       "repetitions": 0,
-      "easiness_factor": 2.5,
+      "easiness_factor": 2.18,
       "consecutive_correct": 0,
-      "consecutive_incorrect": 1,
-      "last_reviewed": "2026-12-16",
+      "consecutive_incorrect": 2,
+      "last_reviewed": "2027-01-02",
       "last_quality": 2,
       "mastery_level": 0,
-      "total_reviews": 0,
-      "priority": "high"
+      "total_reviews": 1,
+      "priority": "high",
+      "review_history": [
+        {
+          "date": "2027-01-02",
+          "quality": 2,
+          "score": 0
+        }
+      ]
     },
     "cv_berucksichtigen": {
       "id": "cv_berucksichtigen",
@@ -9237,17 +9316,24 @@
       "category": "vocabulary",
       "difficulty": "",
       "created_date": "2026-12-18",
-      "due_date": "2026-12-19",
+      "due_date": "2027-01-03",
       "interval_days": 1,
-      "repetitions": 0,
+      "repetitions": 1,
       "easiness_factor": 2.5,
-      "consecutive_correct": 0,
-      "consecutive_incorrect": 1,
-      "last_reviewed": "2026-12-18",
-      "last_quality": 2,
+      "consecutive_correct": 1,
+      "consecutive_incorrect": 0,
+      "last_reviewed": "2027-01-02",
+      "last_quality": 4,
       "mastery_level": 0,
-      "total_reviews": 0,
-      "priority": "high"
+      "total_reviews": 1,
+      "priority": "high",
+      "review_history": [
+        {
+          "date": "2027-01-02",
+          "quality": 4,
+          "score": 0
+        }
+      ]
     },
     "cv_erfahren": {
       "id": "cv_erfahren",
@@ -9601,17 +9687,24 @@
       "category": "grammar",
       "difficulty": "",
       "created_date": "2026-12-20",
-      "due_date": "2026-12-21",
+      "due_date": "2027-01-03",
       "interval_days": 1,
       "repetitions": 0,
-      "easiness_factor": 2.5,
+      "easiness_factor": 2.18,
       "consecutive_correct": 0,
-      "consecutive_incorrect": 1,
-      "last_reviewed": "2026-12-20",
+      "consecutive_incorrect": 2,
+      "last_reviewed": "2027-01-02",
       "last_quality": 2,
       "mastery_level": 0,
-      "total_reviews": 0,
-      "priority": "high"
+      "total_reviews": 1,
+      "priority": "high",
+      "review_history": [
+        {
+          "date": "2027-01-02",
+          "quality": 2,
+          "score": 0
+        }
+      ]
     },
     "lesen_haben": {
       "id": "lesen_haben",
@@ -9621,17 +9714,24 @@
       "category": "grammar",
       "difficulty": "",
       "created_date": "2026-12-20",
-      "due_date": "2026-12-21",
+      "due_date": "2027-01-03",
       "interval_days": 1,
-      "repetitions": 0,
-      "easiness_factor": 2.5,
-      "consecutive_correct": 0,
-      "consecutive_incorrect": 1,
-      "last_reviewed": "2026-12-20",
-      "last_quality": 2,
+      "repetitions": 1,
+      "easiness_factor": 2.6,
+      "consecutive_correct": 1,
+      "consecutive_incorrect": 0,
+      "last_reviewed": "2027-01-02",
+      "last_quality": 5,
       "mastery_level": 0,
-      "total_reviews": 0,
-      "priority": "high"
+      "total_reviews": 1,
+      "priority": "high",
+      "review_history": [
+        {
+          "date": "2027-01-02",
+          "quality": 5,
+          "score": 0
+        }
+      ]
     },
     "cv_vermeiden": {
       "id": "cv_vermeiden",
@@ -9806,17 +9906,24 @@
       "category": "vocabulary",
       "difficulty": "",
       "created_date": "2026-12-22",
-      "due_date": "2026-12-23",
+      "due_date": "2027-01-03",
       "interval_days": 1,
-      "repetitions": 0,
-      "easiness_factor": 2.5,
-      "consecutive_correct": 0,
-      "consecutive_incorrect": 1,
-      "last_reviewed": "2026-12-22",
-      "last_quality": 2,
+      "repetitions": 1,
+      "easiness_factor": 2.6,
+      "consecutive_correct": 1,
+      "consecutive_incorrect": 0,
+      "last_reviewed": "2027-01-02",
+      "last_quality": 5,
       "mastery_level": 0,
-      "total_reviews": 0,
-      "priority": "high"
+      "total_reviews": 1,
+      "priority": "high",
+      "review_history": [
+        {
+          "date": "2027-01-02",
+          "quality": 5,
+          "score": 0
+        }
+      ]
     },
     "cv_sich_bedanken_fuer": {
       "id": "cv_sich_bedanken_fuer",
@@ -10166,17 +10273,24 @@
       "category": "vocabulary",
       "difficulty": "",
       "created_date": "2026-12-27",
-      "due_date": "2026-12-28",
+      "due_date": "2027-01-03",
       "interval_days": 1,
-      "repetitions": 0,
-      "easiness_factor": 2.5,
-      "consecutive_correct": 0,
-      "consecutive_incorrect": 1,
-      "last_reviewed": "2026-12-27",
-      "last_quality": 2,
+      "repetitions": 1,
+      "easiness_factor": 2.6,
+      "consecutive_correct": 1,
+      "consecutive_incorrect": 0,
+      "last_reviewed": "2027-01-02",
+      "last_quality": 5,
       "mastery_level": 0,
-      "total_reviews": 0,
-      "priority": "high"
+      "total_reviews": 1,
+      "priority": "high",
+      "review_history": [
+        {
+          "date": "2027-01-02",
+          "quality": 5,
+          "score": 0
+        }
+      ]
     },
     "cv_spelling_misc": {
       "id": "cv_spelling_misc",
@@ -10273,17 +10387,24 @@
       "category": "verb_curriculum_A2",
       "difficulty": "A2",
       "created_date": "2026-12-27",
-      "due_date": "2026-12-28",
+      "due_date": "2027-01-03",
       "interval_days": 1,
-      "repetitions": 0,
-      "easiness_factor": 2.5,
-      "consecutive_correct": 0,
+      "repetitions": 1,
+      "easiness_factor": 2.36,
+      "consecutive_correct": 1,
       "consecutive_incorrect": 0,
-      "last_reviewed": "2026-12-27",
+      "last_reviewed": "2027-01-02",
       "last_quality": 3,
       "mastery_level": 0,
-      "total_reviews": 0,
-      "priority": "medium"
+      "total_reviews": 1,
+      "priority": "medium",
+      "review_history": [
+        {
+          "date": "2027-01-02",
+          "quality": 3,
+          "score": 0
+        }
+      ]
     },
     "cv_vertreten": {
       "id": "cv_vertreten",
@@ -10340,17 +10461,24 @@
       "category": "vocabulary",
       "difficulty": "",
       "created_date": "2026-12-27",
-      "due_date": "2026-12-28",
+      "due_date": "2027-01-03",
       "interval_days": 1,
-      "repetitions": 0,
-      "easiness_factor": 2.5,
-      "consecutive_correct": 0,
-      "consecutive_incorrect": 1,
-      "last_reviewed": "2026-12-27",
-      "last_quality": 2,
+      "repetitions": 1,
+      "easiness_factor": 2.36,
+      "consecutive_correct": 1,
+      "consecutive_incorrect": 0,
+      "last_reviewed": "2027-01-02",
+      "last_quality": 3,
       "mastery_level": 0,
-      "total_reviews": 0,
-      "priority": "high"
+      "total_reviews": 1,
+      "priority": "high",
+      "review_history": [
+        {
+          "date": "2027-01-02",
+          "quality": 3,
+          "score": 0
+        }
+      ]
     },
     "city_no_article": {
       "id": "city_no_article",
@@ -10360,17 +10488,24 @@
       "category": "grammar",
       "difficulty": "",
       "created_date": "2026-12-27",
-      "due_date": "2026-12-28",
+      "due_date": "2027-01-03",
       "interval_days": 1,
       "repetitions": 0,
-      "easiness_factor": 2.5,
+      "easiness_factor": 2.18,
       "consecutive_correct": 0,
-      "consecutive_incorrect": 1,
-      "last_reviewed": "2026-12-27",
+      "consecutive_incorrect": 2,
+      "last_reviewed": "2027-01-02",
       "last_quality": 2,
       "mastery_level": 0,
-      "total_reviews": 0,
-      "priority": "high"
+      "total_reviews": 1,
+      "priority": "high",
+      "review_history": [
+        {
+          "date": "2027-01-02",
+          "quality": 2,
+          "score": 0
+        }
+      ]
     },
     "stem_change_e_ie": {
       "id": "stem_change_e_ie",
@@ -10400,17 +10535,24 @@
       "category": "grammar",
       "difficulty": "",
       "created_date": "2026-12-27",
-      "due_date": "2026-12-28",
+      "due_date": "2027-01-03",
       "interval_days": 1,
       "repetitions": 0,
-      "easiness_factor": 2.5,
+      "easiness_factor": 2.18,
       "consecutive_correct": 0,
-      "consecutive_incorrect": 1,
-      "last_reviewed": "2026-12-27",
+      "consecutive_incorrect": 2,
+      "last_reviewed": "2027-01-02",
       "last_quality": 2,
       "mastery_level": 0,
-      "total_reviews": 0,
-      "priority": "high"
+      "total_reviews": 1,
+      "priority": "high",
+      "review_history": [
+        {
+          "date": "2027-01-02",
+          "quality": 2,
+          "score": 0
+        }
+      ]
     },
     "read_merken": {
       "id": "read_merken",
@@ -10686,6 +10828,66 @@
       "content": "die Meinung vertreten = fikrini söylemek",
       "answer": "die Meinung vertreten = bir görüşü savunmak",
       "category": "vocabulary",
+      "difficulty": "",
+      "created_date": "2027-01-02",
+      "due_date": "2027-01-03",
+      "interval_days": 1,
+      "repetitions": 0,
+      "easiness_factor": 2.5,
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 1,
+      "last_reviewed": "2027-01-02",
+      "last_quality": 2,
+      "mastery_level": 0,
+      "total_reviews": 0,
+      "priority": "high"
+    },
+    "man_third_person": {
+      "id": "man_third_person",
+      "type": "error_pattern",
+      "content": "Erst wenn man Deutsch lernen",
+      "answer": "Erst wenn man Deutsch lernt",
+      "category": "grammar",
+      "difficulty": "",
+      "created_date": "2027-01-02",
+      "due_date": "2027-01-03",
+      "interval_days": 1,
+      "repetitions": 0,
+      "easiness_factor": 2.5,
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 1,
+      "last_reviewed": "2027-01-02",
+      "last_quality": 2,
+      "mastery_level": 0,
+      "total_reviews": 0,
+      "priority": "high"
+    },
+    "beantragen_vs_ausfuellen": {
+      "id": "beantragen_vs_ausfuellen",
+      "type": "error_pattern",
+      "content": "beantragen = doldurmak",
+      "answer": "beantragen = başvurmak (ausfüllen = doldurmak)",
+      "category": "vocabulary",
+      "difficulty": "",
+      "created_date": "2027-01-02",
+      "due_date": "2027-01-03",
+      "interval_days": 1,
+      "repetitions": 0,
+      "easiness_factor": 2.5,
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 1,
+      "last_reviewed": "2027-01-02",
+      "last_quality": 2,
+      "mastery_level": 0,
+      "total_reviews": 0,
+      "priority": "high"
+    },
+    "plural_subject_sind": {
+      "id": "plural_subject_sind",
+      "type": "error_pattern",
+      "content": "ist die Bücher wichtig",
+      "answer": "sind Bücher wichtig",
+      "category": "grammar",
       "difficulty": "",
       "created_date": "2027-01-02",
       "due_date": "2027-01-03",

@@ -6,11 +6,11 @@
   "skills": {
     "writing": {
       "mastery_level": 3,
-      "confidence_score": 0.682,
-      "total_practice_time": 247,
+      "confidence_score": 0.665,
+      "total_practice_time": 258,
       "last_practiced": "2027-01-02",
-      "practice_count": 109,
-      "avg_accuracy": 0.682
+      "practice_count": 118,
+      "avg_accuracy": 0.665
     },
     "speaking": {
       "mastery_level": 1,
@@ -22,11 +22,11 @@
     },
     "vocabulary": {
       "mastery_level": 3,
-      "confidence_score": 0.725,
-      "total_practice_time": 856,
+      "confidence_score": 0.723,
+      "total_practice_time": 870,
       "last_practiced": "2027-01-02",
-      "practice_count": 636,
-      "avg_accuracy": 0.725
+      "practice_count": 647,
+      "avg_accuracy": 0.723
     },
     "reading": {
       "mastery_level": 2,

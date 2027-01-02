@@ -2,7 +2,7 @@
   "metadata": {
     "language": "German",
     "learner_name": "Hazar",
-    "total_sessions": 51
+    "total_sessions": 52
   },
   "sessions": [
     {
@@ -1910,6 +1910,47 @@
         "ich-form -e (ärgere, erinnere)"
       ],
       "notes": "Second review round of the day. 20 cards, 12/20 ≥7, avg 7.2. Hints on Rückgang, lohnen, Formular, erinnern, gelten als, ärgern, verlängern, vermeiden. Duration is an estimate.",
+      "achievements_earned": [],
+      "streak_day": 1
+    },
+    {
+      "session_id": "session-052",
+      "date": "2027-01-02",
+      "duration_minutes": 25,
+      "skills_practiced": [
+        "vocabulary",
+        "writing"
+      ],
+      "command_used": "/fluent-review",
+      "exercises_completed": 20,
+      "accuracy": 0.5,
+      "score_breakdown": {
+        "vocabulary": 0.636,
+        "writing": 0.333
+      },
+      "topics_covered": [
+        "spaced_review",
+        "confusable_pairs",
+        "perfekt",
+        "word_order",
+        "prepositions",
+        "dsh_phrases"
+      ],
+      "breakthroughs": [
+        "nehmen vs bekommen separated after four cards",
+        "Die Regel wird erklärt: all three old errors gone",
+        "kennen/kennenlernen with kennengelernt",
+        "entwickeln/fördern and annehmen/bestätigen with no hint",
+        "Meiner Meinung nach + verb second"
+      ],
+      "focus_next_session": [
+        "plural subject → sind",
+        "man + er-form (man lernt)",
+        "hatte vs hätte",
+        "Partizip ei→ie",
+        "hinweisen auf"
+      ],
+      "notes": "Third review round of the day. 20 cards, 10/20 ≥7, avg 7.0. Accuracy fell over the day (75 → 60 → 50%): cards got harder and fatigue is likely. Suggest at most 2 rounds per day. Duration is an estimate.",
       "achievements_earned": [],
       "streak_day": 1
     }
