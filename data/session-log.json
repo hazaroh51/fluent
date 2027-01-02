@@ -2,7 +2,7 @@
   "metadata": {
     "language": "German",
     "learner_name": "Hazar",
-    "total_sessions": 53
+    "total_sessions": 54
   },
   "sessions": [
     {
@@ -1988,6 +1988,43 @@
         "formal farewell phrases"
       ],
       "notes": "Role-play with a study adviser. 6/8 ≥7, avg 7.4, communication 35/40. Main recurring issue: infinitive left unconjugated in subordinate clauses. Duration is an estimate.",
+      "achievements_earned": [],
+      "streak_day": 1
+    },
+    {
+      "session_id": "session-054",
+      "date": "2027-01-02",
+      "duration_minutes": 20,
+      "skills_practiced": [
+        "vocabulary",
+        "writing"
+      ],
+      "command_used": "/fluent-review",
+      "exercises_completed": 20,
+      "accuracy": 0.7,
+      "score_breakdown": {
+        "vocabulary": 0.688,
+        "writing": 0.75
+      },
+      "topics_covered": [
+        "spaced_review",
+        "verbs",
+        "dsh_grafik",
+        "partizip",
+        "komparativ"
+      ],
+      "breakthroughs": [
+        "gesunken vs gesungen separated",
+        "verursachen and sich gewöhnen an with no hint",
+        "Der Sprachkurs with the right article",
+        "zunehmen/abnehmen applied to numbers correctly after mixing them up"
+      ],
+      "focus_next_session": [
+        "überwiegen = ağır basmak",
+        "zurückführen auf = …e bağlamak",
+        "Partizip without ge-: erhalten, bekommen, verlassen"
+      ],
+      "notes": "Fourth review round of the day. 20 cards, 14/20 ≥7, avg 7.1. Dropped to 50% by card 10 with verb meanings swapped (fatigue), so cards 11-20 were made easier; card 19 was multiple choice. Duration is an estimate.",
       "achievements_earned": [],
       "streak_day": 1
     }

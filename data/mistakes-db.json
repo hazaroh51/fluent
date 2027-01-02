@@ -1,7 +1,7 @@
 {
   "metadata": {
     "last_updated": "2027-01-02",
-    "total_patterns_tracked": 155,
+    "total_patterns_tracked": 158,
     "language": "German"
   },
   "error_patterns": {
@@ -621,20 +621,26 @@
       "subcategory": "comparison",
       "description": "",
       "severity": "minor",
-      "frequency": 1,
+      "frequency": 2,
       "mastery_level": 0,
       "difficulty_score": 0.3,
-      "last_seen": "2026-11-10",
-      "last_occurred": "2026-11-10",
-      "next_review": "2026-11-11",
+      "last_seen": "2027-01-02",
+      "last_occurred": "2027-01-02",
+      "next_review": "2027-01-03",
       "consecutive_correct": 0,
-      "consecutive_incorrect": 1,
+      "consecutive_incorrect": 2,
       "examples": [
         {
           "incorrect": "Grosser",
           "correct": "größer",
           "context": "Review card 7",
           "date": "2026-11-10"
+        },
+        {
+          "incorrect": "Grosser",
+          "correct": "größer",
+          "context": "o → ö",
+          "date": "2027-01-02"
         }
       ],
       "notes": ""
@@ -1703,21 +1709,15 @@
       "subcategory": "perfekt",
       "description": "",
       "severity": "moderate",
-      "frequency": 11,
+      "frequency": 12,
       "mastery_level": 0,
       "difficulty_score": 0.5,
-      "last_seen": "2026-12-27",
-      "last_occurred": "2026-12-27",
-      "next_review": "2026-12-28",
+      "last_seen": "2027-01-02",
+      "last_occurred": "2027-01-02",
+      "next_review": "2027-01-03",
       "consecutive_correct": 0,
-      "consecutive_incorrect": 11,
+      "consecutive_incorrect": 12,
       "examples": [
-        {
-          "incorrect": "ist gesteigen / sind gestunken → gesteigen / gesunken → gestlegen",
-          "correct": "gestiegen / gesunken",
-          "context": "Review 12-15 #4 — gestiegen still not stable (6th miss); gesunken ok on retype",
-          "date": "2026-12-15"
-        },
         {
           "incorrect": "gesteigen (×3 today, also 'ge steig en', phonetic 'geştiigen')",
           "correct": "gestiegen",
@@ -1741,6 +1741,12 @@
           "correct": "Ich habe eine E-Mail erhalten / bekommen",
           "context": "Partizip = Infinitiv",
           "date": "2026-12-27"
+        },
+        {
+          "incorrect": "erhaltet / ergehaltet",
+          "correct": "erhalten",
+          "context": "card 4; correct with hint on card 8",
+          "date": "2027-01-02"
         }
       ],
       "notes": "Also gave fallback for DSH: haben zugenommen / abgenommen."
@@ -2271,20 +2277,26 @@
       "subcategory": "verb_conjugation",
       "description": "",
       "severity": "minor",
-      "frequency": 1,
+      "frequency": 2,
       "mastery_level": 0,
       "difficulty_score": 0.3,
-      "last_seen": "2026-12-01",
-      "last_occurred": "2026-12-01",
-      "next_review": "2026-12-02",
+      "last_seen": "2027-01-02",
+      "last_occurred": "2027-01-02",
+      "next_review": "2027-01-03",
       "consecutive_correct": 0,
-      "consecutive_incorrect": 1,
+      "consecutive_incorrect": 2,
       "examples": [
         {
           "incorrect": "Die Studie bewiest",
           "correct": "Die Studie beweist (ie only in Partizip)",
           "context": "Review card 6",
           "date": "2026-12-01"
+        },
+        {
+          "incorrect": "Die Studie bewissen",
+          "correct": "Die Studie beweist",
+          "context": "infinitive form + ei spelling",
+          "date": "2027-01-02"
         }
       ],
       "notes": ""
@@ -4177,6 +4189,75 @@
           "incorrect": "nur seit 1 Jahr",
           "correct": "erst seit einem Jahr",
           "context": "erst for time, nur for amount",
+          "date": "2027-01-02"
+        }
+      ],
+      "notes": ""
+    },
+    "ueberwiegen_meaning": {
+      "category": "vocabulary",
+      "subcategory": "",
+      "description": "",
+      "severity": "moderate",
+      "frequency": 1,
+      "mastery_level": 0,
+      "difficulty_score": 0.5,
+      "last_seen": "2027-01-02",
+      "last_occurred": "2027-01-02",
+      "next_review": "2027-01-03",
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 1,
+      "examples": [
+        {
+          "incorrect": "überwiegen = karşılaştırmak / üstesinden gelmek",
+          "correct": "überwiegen = ağır basmak",
+          "context": "missed twice (cards 5 and 10)",
+          "date": "2027-01-02"
+        }
+      ],
+      "notes": ""
+    },
+    "zurueckfuehren_auf_meaning": {
+      "category": "vocabulary",
+      "subcategory": "",
+      "description": "",
+      "severity": "moderate",
+      "frequency": 1,
+      "mastery_level": 0,
+      "difficulty_score": 0.5,
+      "last_seen": "2027-01-02",
+      "last_occurred": "2027-01-02",
+      "next_review": "2027-01-03",
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 1,
+      "examples": [
+        {
+          "incorrect": "zurückführen auf = başa çıkmak",
+          "correct": "zurückführen auf = (nedenini) …e bağlamak",
+          "context": "card 9; recognised in multiple choice on card 19",
+          "date": "2027-01-02"
+        }
+      ],
+      "notes": ""
+    },
+    "zunehmen_abnehmen_reversed": {
+      "category": "vocabulary",
+      "subcategory": "",
+      "description": "",
+      "severity": "moderate",
+      "frequency": 1,
+      "mastery_level": 0,
+      "difficulty_score": 0.5,
+      "last_seen": "2027-01-02",
+      "last_occurred": "2027-01-02",
+      "next_review": "2027-01-03",
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 1,
+      "examples": [
+        {
+          "incorrect": "zunehmen = azalmak, abnehmen = artmak",
+          "correct": "zunehmen = artmak, abnehmen = azalmak",
+          "context": "card 17; correct on card 20",
           "date": "2027-01-02"
         }
       ],
