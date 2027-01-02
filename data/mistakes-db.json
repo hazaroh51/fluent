@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "last_updated": "2026-12-27",
-    "total_patterns_tracked": 145,
+    "last_updated": "2027-01-02",
+    "total_patterns_tracked": 147,
     "language": "German"
   },
   "error_patterns": {
@@ -997,20 +997,26 @@
       "subcategory": "similar_words",
       "description": "",
       "severity": "minor",
-      "frequency": 1,
+      "frequency": 2,
       "mastery_level": 0,
       "difficulty_score": 0.2,
-      "last_seen": "2026-11-12",
-      "last_occurred": "2026-11-12",
-      "next_review": "2026-11-13",
+      "last_seen": "2027-01-02",
+      "last_occurred": "2027-01-02",
+      "next_review": "2027-01-03",
       "consecutive_correct": 0,
-      "consecutive_incorrect": 1,
+      "consecutive_incorrect": 2,
       "examples": [
         {
           "incorrect": "dass Mann sich schnell informieren kann",
           "correct": "dass man sich schnell informieren kann",
           "context": "Speaking Q2",
           "date": "2026-11-12"
+        },
+        {
+          "incorrect": "dass mann sich",
+          "correct": "dass man sich",
+          "context": "generic subject",
+          "date": "2027-01-02"
         }
       ],
       "notes": ""
@@ -2367,14 +2373,14 @@
       "subcategory": "verb_confusion",
       "description": "",
       "severity": "minor",
-      "frequency": 2,
+      "frequency": 3,
       "mastery_level": 0,
       "difficulty_score": 0.3,
-      "last_seen": "2026-12-27",
-      "last_occurred": "2026-12-27",
-      "next_review": "2026-12-28",
+      "last_seen": "2027-01-02",
+      "last_occurred": "2027-01-02",
+      "next_review": "2027-01-03",
       "consecutive_correct": 0,
-      "consecutive_incorrect": 2,
+      "consecutive_incorrect": 3,
       "examples": [
         {
           "incorrect": "vermieten (for kiralamak)",
@@ -2387,6 +2393,12 @@
           "correct": "Ich möchte in Duisburg eine Wohnung mieten",
           "context": "tenant, TR→DE",
           "date": "2026-12-27"
+        },
+        {
+          "incorrect": "seine Wohnung mieten (kiraya vermek)",
+          "correct": "seine Wohnung vermieten",
+          "context": "card 5; correct (vermietet) on card 10",
+          "date": "2027-01-02"
         }
       ],
       "notes": ""
@@ -3336,20 +3348,26 @@
       "subcategory": "perfekt",
       "description": "",
       "severity": "minor",
-      "frequency": 1,
+      "frequency": 2,
       "mastery_level": 0,
       "difficulty_score": 0.4,
-      "last_seen": "2026-12-20",
-      "last_occurred": "2026-12-20",
-      "next_review": "2026-12-21",
+      "last_seen": "2027-01-02",
+      "last_occurred": "2027-01-02",
+      "next_review": "2027-01-03",
       "consecutive_correct": 0,
-      "consecutive_incorrect": 1,
+      "consecutive_incorrect": 2,
       "examples": [
         {
           "incorrect": "bliebt",
           "correct": "ist geblieben (✅ retyped)",
           "context": "Chill round 14 #13",
           "date": "2026-12-20"
+        },
+        {
+          "incorrect": "bin zu Hause gebleibt",
+          "correct": "bin zu Hause geblieben",
+          "context": "Partizip II, ei→ie + -en",
+          "date": "2027-01-02"
         }
       ],
       "notes": ""
@@ -3618,20 +3636,26 @@
       "subcategory": "verb_confusion",
       "description": "",
       "severity": "moderate",
-      "frequency": 1,
+      "frequency": 2,
       "mastery_level": 0,
       "difficulty_score": 0.5,
-      "last_seen": "2026-12-27",
-      "last_occurred": "2026-12-27",
-      "next_review": "2026-12-28",
+      "last_seen": "2027-01-02",
+      "last_occurred": "2027-01-02",
+      "next_review": "2027-01-03",
       "consecutive_correct": 0,
-      "consecutive_incorrect": 1,
+      "consecutive_incorrect": 2,
       "examples": [
         {
           "incorrect": "sich herausstellen = ortaya çıkarmak (×2)",
           "correct": "sich herausstellen = ortaya çıkmak (reflexive, by itself); herausfinden = ortaya çıkarmak",
           "context": "Chill round 18 #4, #11 (✅ DE at #18)",
           "date": "2026-12-27"
+        },
+        {
+          "incorrect": "sich herausstellen = ortaya çıkarmak",
+          "correct": "sich herausstellen = ortaya çıkmak",
+          "context": "card 6; pair correct on card 13",
+          "date": "2027-01-02"
         }
       ],
       "notes": ""
@@ -3710,20 +3734,26 @@
       "subcategory": "verb_conjugation",
       "description": "",
       "severity": "moderate",
-      "frequency": 1,
+      "frequency": 2,
       "mastery_level": 0,
       "difficulty_score": 0.6,
-      "last_seen": "2026-12-27",
-      "last_occurred": "2026-12-27",
-      "next_review": "2026-12-28",
+      "last_seen": "2027-01-02",
+      "last_occurred": "2027-01-02",
+      "next_review": "2027-01-03",
       "consecutive_correct": 0,
-      "consecutive_incorrect": 1,
+      "consecutive_incorrect": 2,
       "examples": [
         {
           "incorrect": "Mein Lehrer empfehlt",
           "correct": "Mein Lehrer empfiehlt",
           "context": "er/sie/es e→ie",
           "date": "2026-12-27"
+        },
+        {
+          "incorrect": "Mein Lehrer empfiehlst",
+          "correct": "Mein Lehrer empfiehlt",
+          "context": "stem change right, du-ending on er-form",
+          "date": "2027-01-02"
         }
       ],
       "notes": ""
@@ -3816,6 +3846,52 @@
           "correct": "voraussetzen",
           "context": "Chill round 19 #15",
           "date": "2026-12-27"
+        }
+      ],
+      "notes": ""
+    },
+    "rule_ei_vs_ie_sound": {
+      "category": "spelling",
+      "subcategory": "",
+      "description": "",
+      "severity": "minor",
+      "frequency": 1,
+      "mastery_level": 0,
+      "difficulty_score": 0.5,
+      "last_seen": "2027-01-02",
+      "last_occurred": "2027-01-02",
+      "next_review": "2027-01-03",
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 1,
+      "examples": [
+        {
+          "incorrect": "beraite (×2) / informeiren",
+          "correct": "bereite / informieren",
+          "context": "ei = ay, ie = ii",
+          "date": "2027-01-02"
+        }
+      ],
+      "notes": ""
+    },
+    "zum_vs_zur": {
+      "category": "articles",
+      "subcategory": "",
+      "description": "",
+      "severity": "moderate",
+      "frequency": 1,
+      "mastery_level": 0,
+      "difficulty_score": 0.5,
+      "last_seen": "2027-01-02",
+      "last_occurred": "2027-01-02",
+      "next_review": "2027-01-03",
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 1,
+      "examples": [
+        {
+          "incorrect": "zum Gesundheit",
+          "correct": "zur Gesundheit",
+          "context": "zu + Dativ: feminine → zur; -heit/-keit/-ung are die",
+          "date": "2027-01-02"
         }
       ],
       "notes": ""

@@ -2,7 +2,7 @@
   "metadata": {
     "language": "German",
     "learner_name": "Hazar",
-    "total_sessions": 49
+    "total_sessions": 50
   },
   "sessions": [
     {
@@ -1832,6 +1832,45 @@
       "notes": "Chill round 19 (3rd today). 17/20. Curriculum 60/68. Learner objected to long sentence cards; switched to the single-word emoji style. Duration is an estimate.",
       "achievements_earned": [],
       "streak_day": 2
+    },
+    {
+      "session_id": "session-050",
+      "date": "2027-01-02",
+      "duration_minutes": 25,
+      "skills_practiced": [
+        "vocabulary",
+        "writing"
+      ],
+      "command_used": "/fluent-review",
+      "exercises_completed": 20,
+      "accuracy": 0.75,
+      "score_breakdown": {
+        "vocabulary": 0.765,
+        "writing": 0.667
+      },
+      "topics_covered": [
+        "spaced_review",
+        "verbs",
+        "separable_verbs",
+        "prepositional_verbs",
+        "perfekt",
+        "nebensatz"
+      ],
+      "breakthroughs": [
+        "sich vorbereiten auf: from 'yapamadım' to a full sentence with no hint",
+        "informieren kann: modal + Infinitiv order right",
+        "umsetzen no longer confused with übersetzen",
+        "Entscheidung spelled correctly",
+        "weil … krank bin, verb final"
+      ],
+      "focus_next_session": [
+        "ei vs ie spelling (bereite, informieren)",
+        "Partizip ei→ie: geblieben, geschrieben, gestiegen",
+        "zum vs zur (-heit/-keit/-ung = die)"
+      ],
+      "notes": "20 cards, 15/20 ≥7, avg 7.8. Hints on vorbereiten, Hindernis, teilnehmen, Entscheidung, berücksichtigen, beitragen. Retries: vermieten 9, herausgefunden/herausgestellt 10, vorbereiten 8 without hint. Duration is an estimate.",
+      "achievements_earned": [],
+      "streak_day": 1
     }
   ],
   "milestones": [
